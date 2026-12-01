@@ -266,3 +266,10 @@ button, a { touch-action: manipulation; }
 }
 @media(max-width:374px) { .hero h1 { font-size:30px; } .hero-buttons a { padding-inline:11px; font-size:10px; } .hero { min-height:685px; } .section-heading h2 {font-size:19px;} .section-heading a {font-size:8px;} .header-actions {gap:2px;} .product-info h3 {font-size:11px;} }
 @media(prefers-reduced-motion:reduce) { *,*:before,*:after { animation:none!important; transition:none!important; scroll-behavior:auto!important; } }
+/* Accessibility and responsive navigation refinements */
+:where(a,button,input,select,summary):focus-visible { outline: 3px solid oklch(0.78 0.12 245); outline-offset: 3px; }
+@media(max-width:767px) {
+ .mobile-menu .nav-dropdown-content { display:grid; position:static; width:auto; padding:5px 0 8px 14px; border:0; border-radius:0; box-shadow:none; background:transparent; }
+ .mobile-menu .nav-dropdown-content a { font-size:12px; padding:8px 10px; opacity:.85; }
+ .mobile-menu .nav-dropdown > a { display:flex; justify-content:space-between; }
+}
