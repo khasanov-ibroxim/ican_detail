@@ -12,7 +12,8 @@ const studio = '/images/detail-studio.png';
 export default function Index() {
     const {t, local} = useStore();
     const [tab, setTab] = useState('');
-    const [slide, setSlide] = useState(0);\n    const [touchStart, setTouchStart] = useState<number | null>(null);
+    const [slide, setSlide] = useState(0);
+    const [touchStart, setTouchStart] = useState<number | null>(null);
     const slides = [{
         title: t('Avtomobil parvarishi va detailing uchun', 'Всё для ухода за автомобилем и детейлинга'),
         end: t('barchasi bir joyda.', 'в одном месте.'),
