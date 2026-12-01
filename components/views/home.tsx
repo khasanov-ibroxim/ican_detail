@@ -13,6 +13,7 @@ export default function Index() {
     const {t, local} = useStore();
     const [tab, setTab] = useState('');
     const [slide, setSlide] = useState(0);
+    const [touchStart, setTouchStart] = useState<number | null>(null);
     const slides = [{
         title: t('Avtomobil parvarishi va detailing uchun', 'Всё для ухода за автомобилем и детейлинга'),
         end: t('barchasi bir joyda.', 'в одном месте.'),
@@ -46,7 +47,7 @@ export default function Index() {
         copy: t('To‘g‘ri tanlov uchun yordam', 'Помощь с правильным выбором')
     }];
     return <main className="page-enter">
-        <section className="hero"><img className="hero-photo" src={hero}
+        <section className="hero" onTouchStart={e=>setTouchStart(e.changedTouches[0]?.clientX ?? null)} onTouchEnd={e=>{const end=e.changedTouches[0]?.clientX;if(touchStart!==null&&end!==undefined){const delta=end-touchStart;if(Math.abs(delta)>45)setSlide(s=>(s+(delta<0?1:slides.length-1))%slides.length);}setTouchStart(null);}}><img className="hero-photo" src={hero}
                                        alt={t('Ko‘k sport avtomobili va detailing uskunalari', 'Синий спортивный автомобиль и оборудование для детейлинга')}
                                        width={1920} height={1024} fetchPriority="high"/>
             <div className="shell hero-content">
