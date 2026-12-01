@@ -6,7 +6,7 @@ import {useStore} from './store-context';
 
 const studio = '/images/detail-studio.png';
 
-export function InfoView({kind}: { kind: 'about' | 'delivery' | 'faq' | 'contact' | 'privacy' }) {
+export function InfoView({kind,inquiry}: { kind: 'about' | 'delivery' | 'faq' | 'contact' | 'privacy'; inquiry?:string }) {
     const {t} = useStore();
     const titles = {
         about: t('Har bir detal — biz uchun muhim.', 'Для нас важна каждая деталь.'),
@@ -65,7 +65,7 @@ export function InfoView({kind}: { kind: 'about' | 'delivery' | 'faq' | 'contact
                 <summary>{f.q}</summary>
                 <p>{f.a}</p></details>)}</>}{kind === 'contact' && <><p
             className="page-intro">{t('Mahsulot haqida savolingiz bormi? Biz sizga to‘g‘ri vositani tanlashda yordam berishga tayyormiz.', 'Есть вопрос о товаре? Мы готовы помочь выбрать подходящее средство.')}</p>
-            <div className="contact-note"><Headphones size={32} className="mb-5"/><h2
+            <div className="contact-note">{inquiry && <div className="inquiry-product"><strong>{t('So‘ralayotgan mahsulot:', 'Интересующий товар:')}</strong><p>{inquiry}</p></div>}<Headphones size={32} className="mb-5"/><h2
                 className="text-xl font-bold mb-3">{t('Aloqa ma’lumotlari tez orada', 'Контактные данные появятся скоро')}</h2>
                 <p>{t('Telefon, Telegram, Instagram va do‘kon manzili tasdiqlangandan keyin shu yerda ko‘rsatiladi.', 'Телефон, Telegram, Instagram и адрес магазина будут указаны после подтверждения.')}</p>
             </div>
@@ -77,7 +77,7 @@ export function InfoView({kind}: { kind: 'about' | 'delivery' | 'faq' | 'contact
                     <p>{t('Saytda ro‘yxatdan o‘tish, shaxsiy kabinet yoki ma’lumot yuborish shakllari mavjud emas. Sayt ilovasi foydalanuvchining shaxsiy ma’lumotlarini yig‘maydi va saqlamaydi.', 'На сайте нет регистрации, личного кабинета или форм отправки данных. Приложение сайта не собирает и не сохраняет персональные данные пользователей.')}</p>
                 </section>
                 <section><h2>{t('Til va qidirish', 'Язык и поиск')}</h2>
-                    <p>{t('Til tanlovi, qidiruv va filtrlar faqat joriy sahifa seansida ishlaydi. Ular doimiy xotiraga yozilmaydi.', 'Выбор языка, поиск и фильтры действуют только в текущем сеансе страницы. Они не сохраняются в постоянном хранилище.')}</p>
+                    <p>{t('Til tanlovi qurilmangiz brauzerida saqlanadi. Qidiruv va filtrlar sahifa URL manzilida ko‘rinishi mumkin.', 'Выбор языка сохраняется в браузере. Поиск и фильтры могут отображаться в адресе страницы.')}</p>
                 </section>
             </div>
         </>}</div>
