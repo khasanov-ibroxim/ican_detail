@@ -28,7 +28,7 @@ export default function Product({p}: { p: ProductType }) {
                     <div className="spec-row">
                         <span>{t('Hajm / o‘lcham', 'Объём / размер')}</span><strong>{p.size}</strong></div>
                     <Button variant="hero" asChild className="mt-7"><Link
-                        to="/contact">{t('Mahsulot haqida so‘rash', 'Узнать о товаре')}<ArrowRight/></Link></Button>
+                        to={`/contact?product=${encodeURIComponent(p.name)}`}>{t('Mahsulot haqida so‘rash', 'Узнать о товаре')}<ArrowRight/></Link></Button>
                 </div>
             </div>
             <details className="faq-item" open>
