@@ -10,4 +10,4 @@ export const metadata:Metadata={
  metadataBase:new URL(siteUrl),
  icons:{icon:'/favicon.svg'},
 };
-export default function RootLayout({children}:{children:ReactNode}){return <html lang="uz"><head><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"/></head><body><StoreProvider><StoreHeader/>{children}<StoreFooter/></StoreProvider></body></html>}
+export default function RootLayout({children}:{children:ReactNode}){return <html suppressHydrationWarning lang="uz"><head><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"/></head><body><StoreProvider><StoreHeader/>{children}<StoreFooter/></StoreProvider></body></html>}
