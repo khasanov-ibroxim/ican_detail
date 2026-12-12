@@ -86,13 +86,27 @@ export function InfoView({kind,inquiry}: { kind: 'about' | 'delivery' | 'faq' | 
                     event.preventDefault();
                     if (contactSubmitting) return;
                     const formElement = event.currentTarget;
+                    const data = new FormData(formElement);
+                    const name = String(data.get('name') ?? '').trim();
+                    const phone = String(data.get('phone') ?? '').trim();
+                    const cleanName = name.replace(/\\s+/g, '');
+
+                    if (/\\d/.test(name) || cleanName.length < 3) {
+                        setContactStatus('error');
+                        return;
+                    }
+                    const cleanPhone = phone.replace(/\\s+/g, '');
+                    if (!/^\\+?\\d+$/.test(cleanPhone) || cleanPhone.replace(/\\+/g, '').length < 8) {
+                        setContactStatus('error');
+                        return;
+                    }
+
                     setContactSubmitting(true);
                     setContactStatus(null);
-                    const data = new FormData(event.currentTarget);
                     const payload = {
-                        name: String(data.get('name') ?? '').trim(),
-                        phone: String(data.get('phone') ?? '').trim(),
-                        company: String(data.get('company') ?? '').trim(),
+                        name,
+                        phone: cleanPhone,
+                        company: String(data.get('enterprise') ?? '').trim(),
                         location: String(data.get('location') ?? '').trim(),
                         message: String(data.get('message') ?? '').trim(),
                         product: inquiry ?? ''
@@ -105,7 +119,7 @@ export function InfoView({kind,inquiry}: { kind: 'about' | 'delivery' | 'faq' | 
                             headers: {'Content-Type': 'application/json'},
                             body: JSON.stringify(payload)
                         });
-                        if (!response.ok) throw new Error('Request failed');
+                        if (!response.ok) throw new Error('Telegram delivery failed');
                         formElement.reset();
                         setContactStatus('success');
                     } catch {
@@ -115,27 +129,27 @@ export function InfoView({kind,inquiry}: { kind: 'about' | 'delivery' | 'faq' | 
                     }
                 }}>
                     <label>{t('Ismingiz', 'Ваше имя')}
-                        <input name="name" type="text" autoComplete="name" placeholder={t('Ismingizni kiriting', 'Введите ваше имя')} required />
+                        <input name="name" type="text" autoComplete="name" placeholder={t('Ismingizni kiriting', 'Введите ваше имя')} required disabled={contactSubmitting} />
                     </label>
                     <label>{t('Telefon raqamingiz', 'Ваш номер телефона')}
-                        <input name="phone" type="tel" autoComplete="tel" inputMode="tel" placeholder="+998 __ ___ __ __" required />
+                        <input name="phone" type="tel" autoComplete="tel" inputMode="tel" placeholder="+998 __ ___ __ __" required disabled={contactSubmitting} />
                     </label>
-                    <label>{t('Kompaniya / do‘kon', 'Компания / магазин')}
-                        <input name="company" type="text" autoComplete="organization" placeholder={t('Kompaniya nomi (ixtiyoriy)', 'Название компании (необязательно)')} />
+                    <label>{t('Korxona / do‘kon', 'Предприятие / магазин')}
+                        <input name="enterprise" type="text" autoComplete="organization" placeholder={t('Korxona yoki do‘kon nomi', 'Название предприятия или магазина')} required disabled={contactSubmitting} />
                     </label>
-                    <label>{t('Manzil / joylashuv', 'Адрес / местоположение')}
-                        <input name="location" type="text" autoComplete="street-address" placeholder={t('Shahar yoki manzil', 'Город или адрес')} />
+                    <label>{t('Joylashuv', 'Местоположение')}
+                        <input name="location" type="text" autoComplete="street-address" placeholder={t('Shahar yoki manzil', 'Город или адрес')} required disabled={contactSubmitting} />
                     </label>
                     <label className="contact-form-message">{t('Xabar', 'Сообщение')}
-                        <textarea name="message" rows={4} placeholder={t('Sizga qanday yordam bera olamiz?', 'Чем мы можем вам помочь?')} />
+                        <textarea name="message" rows={4} placeholder={t('Xabaringizni yozing', 'Напишите ваше сообщение')} disabled={contactSubmitting} />
                     </label>
                     <button className="contact-form-submit" type="submit" disabled={contactSubmitting}>
-                        {contactSubmitting ? t('Yuborilmoqda...', 'Отправка...') : t('Telegram orqali yuborish', 'Отправить через Telegram')}
+                        {contactSubmitting ? t('Yuborilmoqda...', 'Отправка...') : t('Yuborish', 'Отправить')}
                         {!contactSubmitting && <ArrowRight size={17}/>}
                     </button>
-                    {contactStatus === 'success' && <p className="contact-form-status success" role="status">{t('Murojaatingiz yuborildi. Tez orada siz bilan bog‘lanamiz.', 'Ваше обращение отправлено. Скоро мы с вами свяжемся.')}</p>}
-                    {contactStatus === 'error' && <p className="contact-form-status error" role="alert">{t('Yuborishda xatolik yuz berdi. Keyinroq qayta urinib ko‘ring yoki telefon orqali bog‘laning.', 'Не удалось отправить сообщение. Попробуйте позже или свяжитесь с нами по телефону.')}</p>}
-                    <p className="contact-form-hint">{t('Ma’lumotlar xavfsiz server orqali Telegram guruhiga yuboriladi.', 'Данные отправляются в Telegram-группу через защищённый сервер.')}</p>
+                    {contactStatus === 'success' && <p className="contact-form-status success" role="status">{t('Murojaatingiz Telegram orqali yuborildi.', 'Ваше обращение отправлено в Telegram.')}</p>}
+                    {contactStatus === 'error' && <p className="contact-form-status error" role="alert">{t('Ma’lumotlarni tekshiring yoki keyinroq qayta urinib ko‘ring.', 'Проверьте данные или попробуйте отправить позже.')}</p>}
+                    <p className="contact-form-hint">{t('Murojaatingiz Telegram guruhiga yuboriladi.', 'Ваше обращение будет отправлено в группу Telegram.')}</p>
                 </form>
             </section>
             <p className="contact-caption">{t('Qo‘ng‘iroq qiling yoki email orqali murojaat yuboring. Manzilni xaritada ochish uchun manzil kartasini bosing.', 'Позвоните нам или напишите на email. Нажмите на карточку адреса, чтобы открыть его на карте.')}</p>
