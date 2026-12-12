@@ -1,4 +1,5 @@
 'use client';
+import {useState} from 'react';
 import {Link} from '@/components/link';
 import {ArrowRight, ShieldCheck, Gem, Headphones, Truck, MapPin, Clock, Phone, Mail} from 'lucide-react';
 import {contactInfo} from '@/lib/store/contact-info';
@@ -9,6 +10,8 @@ const studio = '/images/detail-studio.png';
 
 export function InfoView({kind,inquiry}: { kind: 'about' | 'delivery' | 'faq' | 'contact' | 'privacy'; inquiry?:string }) {
     const {t} = useStore();
+    const [contactSubmitting, setContactSubmitting] = useState(false);
+    const [contactStatus, setContactStatus] = useState<'success' | 'error' | null>(null);
     const titles = {
         about: t('Har bir detal — biz uchun muhim.', 'Для нас важна каждая деталь.'),
         delivery: t('Yetkazib berish', 'Доставка'),
@@ -77,18 +80,38 @@ export function InfoView({kind,inquiry}: { kind: 'about' | 'delivery' | 'faq' | 
                 <div className="contact-form-heading">
                     <p className="eyebrow">{t('Qayta aloqa', 'Обратная связь')}</p>
                     <h2 id="contact-form-title">{t('Biz sizga qo‘ng‘iroq qilamiz', 'Мы вам перезвоним')}</h2>
-                    <p>{t('Ma’lumotlaringizni qoldiring — murojaatingizni WhatsApp orqali yuborishingiz mumkin.', 'Оставьте свои данные — обращение будет отправлено через WhatsApp.')}</p>
+                    <p>{t('Ma’lumotlaringizni qoldiring — murojaatingiz Telegram orqali yuboriladi.', 'Оставьте свои данные — обращение будет отправлено в Telegram.')}</p>
                 </div>
-                <form className="contact-form" onSubmit={(event) => {
+                <form className="contact-form" onSubmit={async (event) => {
                     event.preventDefault();
+                    if (contactSubmitting) return;
+                    setContactSubmitting(true);
+                    setContactStatus(null);
                     const data = new FormData(event.currentTarget);
-                    const message = [
-                        t('Sayt orqali qayta aloqa so‘rovi', 'Запрос обратного звонка с сайта'),
-                        `${t('Ism', 'Имя')}: ${String(data.get('name') ?? '')}`,
-                        `${t('Telefon', 'Телефон')}: ${String(data.get('phone') ?? '')}`,
-                        `${t('Xabar', 'Сообщение')}: ${String(data.get('message') ?? '') || t('Qayta qo‘ng‘iroq qiling', 'Пожалуйста, перезвоните')}`
-                    ].join('\\n');
-                    window.location.href = `https://wa.me/998773220000?text=${encodeURIComponent(message)}`;
+                    const payload = {
+                        name: String(data.get('name') ?? '').trim(),
+                        phone: String(data.get('phone') ?? '').trim(),
+                        company: String(data.get('company') ?? '').trim(),
+                        location: String(data.get('location') ?? '').trim(),
+                        message: String(data.get('message') ?? '').trim(),
+                        product: inquiry ?? ''
+                    };
+                    try {
+                        const endpoint = process.env.NEXT_PUBLIC_CONTACT_API_URL;
+                        if (!endpoint) throw new Error('Contact API URL is not configured');
+                        const response = await fetch(endpoint, {
+                            method: 'POST',
+                            headers: {'Content-Type': 'application/json'},
+                            body: JSON.stringify(payload)
+                        });
+                        if (!response.ok) throw new Error('Request failed');
+                        event.currentTarget.reset();
+                        setContactStatus('success');
+                    } catch {
+                        setContactStatus('error');
+                    } finally {
+                        setContactSubmitting(false);
+                    }
                 }}>
                     <label>{t('Ismingiz', 'Ваше имя')}
                         <input name="name" type="text" autoComplete="name" placeholder={t('Ismingizni kiriting', 'Введите ваше имя')} required />
@@ -96,11 +119,22 @@ export function InfoView({kind,inquiry}: { kind: 'about' | 'delivery' | 'faq' | 
                     <label>{t('Telefon raqamingiz', 'Ваш номер телефона')}
                         <input name="phone" type="tel" autoComplete="tel" inputMode="tel" placeholder="+998 __ ___ __ __" required />
                     </label>
-                    <label className="contact-form-message">{t('Xabar (ixtiyoriy)', 'Сообщение (необязательно)')}
+                    <label>{t('Kompaniya / do‘kon', 'Компания / магазин')}
+                        <input name="company" type="text" autoComplete="organization" placeholder={t('Kompaniya nomi (ixtiyoriy)', 'Название компании (необязательно)')} />
+                    </label>
+                    <label>{t('Manzil / joylashuv', 'Адрес / местоположение')}
+                        <input name="location" type="text" autoComplete="street-address" placeholder={t('Shahar yoki manzil', 'Город или адрес')} />
+                    </label>
+                    <label className="contact-form-message">{t('Xabar', 'Сообщение')}
                         <textarea name="message" rows={4} placeholder={t('Sizga qanday yordam bera olamiz?', 'Чем мы можем вам помочь?')} />
                     </label>
-                    <button className="contact-form-submit" type="submit">{t('WhatsApp orqali yuborish', 'Отправить через WhatsApp')}<ArrowRight size={17}/></button>
-                    <p className="contact-form-hint">{t('Tugmani bosganingizda WhatsApp ochiladi va xabar yuborishga tayyor bo‘ladi.', 'После нажатия откроется WhatsApp с подготовленным сообщением.')}</p>
+                    <button className="contact-form-submit" type="submit" disabled={contactSubmitting}>
+                        {contactSubmitting ? t('Yuborilmoqda...', 'Отправка...') : t('Telegram orqali yuborish', 'Отправить через Telegram')}
+                        {!contactSubmitting && <ArrowRight size={17}/>}
+                    </button>
+                    {contactStatus === 'success' && <p className="contact-form-status success" role="status">{t('Murojaatingiz yuborildi. Tez orada siz bilan bog‘lanamiz.', 'Ваше обращение отправлено. Скоро мы с вами свяжемся.')}</p>}
+                    {contactStatus === 'error' && <p className="contact-form-status error" role="alert">{t('Yuborishda xatolik yuz berdi. Keyinroq qayta urinib ko‘ring yoki telefon orqali bog‘laning.', 'Не удалось отправить сообщение. Попробуйте позже или свяжитесь с нами по телефону.')}</p>}
+                    <p className="contact-form-hint">{t('Ma’lumotlar xavfsiz server orqali Telegram guruhiga yuboriladi.', 'Данные отправляются в Telegram-группу через защищённый сервер.')}</p>
                 </form>
             </section>
             <p className="contact-caption">{t('Qo‘ng‘iroq qiling yoki email orqali murojaat yuboring. Manzilni xaritada ochish uchun manzil kartasini bosing.', 'Позвоните нам или напишите на email. Нажмите на карточку адреса, чтобы открыть его на карте.')}</p>
