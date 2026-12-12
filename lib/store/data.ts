@@ -13,6 +13,7 @@ export type Product = {
     category: string;
     image: string;
     images?: string[];
+    features?: LocalText[];
     description: LocalText;
     size: string;
     featured: boolean;
