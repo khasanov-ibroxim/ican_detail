@@ -58,6 +58,7 @@ export const categories = [
 export const brands = ['SONAX', "Meguiar’s", 'MOTUL', '3M', 'LIQUI MOLY', 'BOSCH', 'Koch Chemie', 'RUPES', 'iCan Detail'];
 export const brandSlug = (brand: string) => brand.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/-$/, '');
 export const products: Product[] = [
+
     {
         id: 'sonax-gloss-shampoo',
         name: 'SONAX Gloss Shampoo',
