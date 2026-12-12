@@ -80,7 +80,7 @@ export function InfoView({kind,inquiry}: { kind: 'about' | 'delivery' | 'faq' | 
                 <div className="contact-form-heading">
                     <p className="eyebrow">{t('Qayta aloqa', 'Обратная связь')}</p>
                     <h2 id="contact-form-title">{t('Biz sizga qo‘ng‘iroq qilamiz', 'Мы вам перезвоним')}</h2>
-                    <p>{t('Ma’lumotlaringizni qoldiring — murojaatingiz Telegram orqali yuboriladi.', 'Оставьте свои данные — обращение будет отправлено в Telegram.')}</p>
+                    <p>{t('Ma’lumotlaringizni qoldiring ', 'Оставьте свои данные ')}</p>
                 </div>
                 <form className="contact-form" onSubmit={async (event) => {
                     event.preventDefault();
@@ -135,7 +135,6 @@ export function InfoView({kind,inquiry}: { kind: 'about' | 'delivery' | 'faq' | 
                     </button>
                     {contactStatus === 'success' && <p className="contact-form-status success" role="status">{t('Murojaatingiz yuborildi. Tez orada siz bilan bog‘lanamiz.', 'Ваше обращение отправлено. Скоро мы с вами свяжемся.')}</p>}
                     {contactStatus === 'error' && <p className="contact-form-status error" role="alert">{t('Yuborishda xatolik yuz berdi. Keyinroq qayta urinib ko‘ring yoki telefon orqali bog‘laning.', 'Не удалось отправить сообщение. Попробуйте позже или свяжитесь с нами по телефону.')}</p>}
-                    <p className="contact-form-hint">{t('Ma’lumotlar xavfsiz server orqali Telegram guruhiga yuboriladi.', 'Данные отправляются в Telegram-группу через защищённый сервер.')}</p>
                 </form>
             </section>
             <p className="contact-caption">{t('Qo‘ng‘iroq qiling yoki email orqali murojaat yuboring. Manzilni xaritada ochish uchun manzil kartasini bosing.', 'Позвоните нам или напишите на email. Нажмите на карточку адреса, чтобы открыть его на карте.')}</p>
