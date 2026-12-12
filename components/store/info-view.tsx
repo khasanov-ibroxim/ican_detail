@@ -73,6 +73,36 @@ export function InfoView({kind,inquiry}: { kind: 'about' | 'delivery' | 'faq' | 
                 <a className="contact-card" href={contactInfo.mapUrl} target="_blank" rel="noreferrer"><MapPin size={22}/><span><small>{t('Manzil', 'Адрес')}</small><strong>{t(contactInfo.address.uz, contactInfo.address.ru)}</strong></span></a>
                 <div className="contact-card"><Clock size={22}/><span><small>{t('Ish vaqti', 'Часы работы')}</small><strong>{t(contactInfo.hours.uz, contactInfo.hours.ru)}</strong></span></div>
             </div>
+            <section className="contact-form-section" aria-labelledby="contact-form-title">
+                <div className="contact-form-heading">
+                    <p className="eyebrow">{t('Qayta aloqa', 'Обратная связь')}</p>
+                    <h2 id="contact-form-title">{t('Biz sizga qo‘ng‘iroq qilamiz', 'Мы вам перезвоним')}</h2>
+                    <p>{t('Ma’lumotlaringizni qoldiring — murojaatingizni WhatsApp orqali yuborishingiz mumkin.', 'Оставьте свои данные — обращение будет отправлено через WhatsApp.')}</p>
+                </div>
+                <form className="contact-form" onSubmit={(event) => {
+                    event.preventDefault();
+                    const data = new FormData(event.currentTarget);
+                    const message = [
+                        t('Sayt orqali qayta aloqa so‘rovi', 'Запрос обратного звонка с сайта'),
+                        `${t('Ism', 'Имя')}: ${String(data.get('name') ?? '')}`,
+                        `${t('Telefon', 'Телефон')}: ${String(data.get('phone') ?? '')}`,
+                        `${t('Xabar', 'Сообщение')}: ${String(data.get('message') ?? '') || t('Qayta qo‘ng‘iroq qiling', 'Пожалуйста, перезвоните')}`
+                    ].join('\\n');
+                    window.location.href = `https://wa.me/998773220000?text=${encodeURIComponent(message)}`;
+                }}>
+                    <label>{t('Ismingiz', 'Ваше имя')}
+                        <input name="name" type="text" autoComplete="name" placeholder={t('Ismingizni kiriting', 'Введите ваше имя')} required />
+                    </label>
+                    <label>{t('Telefon raqamingiz', 'Ваш номер телефона')}
+                        <input name="phone" type="tel" autoComplete="tel" inputMode="tel" placeholder="+998 __ ___ __ __" required />
+                    </label>
+                    <label className="contact-form-message">{t('Xabar (ixtiyoriy)', 'Сообщение (необязательно)')}
+                        <textarea name="message" rows={4} placeholder={t('Sizga qanday yordam bera olamiz?', 'Чем мы можем вам помочь?')} />
+                    </label>
+                    <button className="contact-form-submit" type="submit">{t('WhatsApp orqali yuborish', 'Отправить через WhatsApp')}<ArrowRight size={17}/></button>
+                    <p className="contact-form-hint">{t('Tugmani bosganingizda WhatsApp ochiladi va xabar yuborishga tayyor bo‘ladi.', 'После нажатия откроется WhatsApp с подготовленным сообщением.')}</p>
+                </form>
+            </section>
             <p className="contact-caption">{t('Qo‘ng‘iroq qiling yoki email orqali murojaat yuboring. Manzilni xaritada ochish uchun manzil kartasini bosing.', 'Позвоните нам или напишите на email. Нажмите на карточку адреса, чтобы открыть его на карте.')}</p>
             <Button asChild variant="hero" className="mt-8"><Link
                 to="/catalog">{t('Mahsulotlarni ko‘rish', 'Посмотреть товары')}<ArrowRight/></Link></Button></>}{kind === 'privacy' && <>

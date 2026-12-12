@@ -301,3 +301,18 @@ a.contact-card:hover { border-color:var(--primary); transform:translateY(-2px); 
 .footer-contact a { margin:0 !important; }
 .footer-contact a:hover { color:var(--foreground) !important; }
 @media(max-width:767px) { .contact-cards { grid-template-columns:1fr; } .contact-card { min-height:90px; padding:18px; } }
+
+/* Contact callback form */
+.contact-form-section { display:grid; grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr); gap:38px; max-width:900px; margin-top:48px; padding:30px; border:1px solid var(--content-border); border-radius:10px; background:var(--surface); box-shadow:var(--surface-shadow); }
+.contact-form-heading h2 { font-size:25px; line-height:1.25; font-weight:800; margin-bottom:12px; }
+.contact-form-heading > p:last-child { color:var(--content-muted); font-size:13px; line-height:1.8; }
+.contact-form { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+.contact-form label { display:grid; gap:8px; color:var(--content-ink); font-size:12px; font-weight:700; }
+.contact-form input,.contact-form textarea { width:100%; min-width:0; padding:12px 13px; border:1px solid var(--content-border); border-radius:6px; background:var(--content-background); color:var(--content-ink); font:inherit; font-size:13px; outline:none; }
+.contact-form input:focus,.contact-form textarea:focus { border-color:var(--primary); }
+.contact-form textarea { resize:vertical; }
+.contact-form-message { grid-column:1/-1; }
+.contact-form-submit { grid-column:1/-1; display:inline-flex; align-items:center; justify-content:center; gap:10px; min-height:46px; padding:12px 18px; border:0; border-radius:6px; background:var(--primary); color:white; font-size:12px; font-weight:800; cursor:pointer; transition:opacity .2s; }
+.contact-form-submit:hover { opacity:.88; }
+.contact-form-hint { grid-column:1/-1; margin-top:-7px; color:var(--content-muted); font-size:10px; line-height:1.6; }
+@media(max-width:767px) { .contact-form-section { grid-template-columns:1fr; gap:22px; padding:20px; margin-top:35px; } .contact-form-heading h2 { font-size:21px; } .contact-form { grid-template-columns:1fr; gap:13px; } .contact-form-message,.contact-form-submit,.contact-form-hint { grid-column:1; } }
