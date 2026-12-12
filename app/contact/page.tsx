@@ -1,11 +1,11 @@
-import InfoView from '@/components/views/info';
-import { pageHead } from '@/lib/seo';
+import React from 'react';
 
-export const metadata = pageHead(
-    'Aloqa',
-    'iCan Detail bilan bog‘lanish.'
-);
+const Page = () => {
+    return (
+        <div>
+            
+        </div>
+    );
+};
 
-export default function Page() {
-    return <InfoView kind="contact" />;
-}
+export default Page;
