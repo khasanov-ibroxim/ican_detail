@@ -8,7 +8,7 @@ const ceramic = '/images/ceramic.webp';
 export type LocalText = { uz: string; ru: string };
 export type Product = {
     id: string;
-    name: string;
+    name: LocalText;
     brand: string;
     category: string;
     image: string;
@@ -58,7 +58,7 @@ export const products: Product[] = [
 
     {
         id: 'ican-avtokimyo-01',
-        name: "UNION — Terini tozalagich",
+        name: {uz: "UNION — Terini tozalagich", ru: "UNION — Очиститель кожи"},
         brand: 'UNION',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_1.png",
@@ -71,7 +71,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-02',
-        name: "iCan VENUS — Kislotali shampun",
+        name: {uz: "VENUS — Kislotali shampun", ru: "VENUS — Кислотный шампунь"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_2.png",
@@ -84,7 +84,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-03',
-        name: "iCan SABRE — Salon tozalovchisi",
+        name: {uz: "SABRE — Salon tozalovchisi", ru: "SABRE — Очиститель салона"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_3.png",
@@ -97,7 +97,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-04',
-        name: "iCan NEBULA — Plastik himoyasi",
+        name: {uz: "NEBULA — Plastik himoyasi", ru: "NEBULA — Защита пластика"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_4.png",
@@ -110,7 +110,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-05',
-        name: "iCan Detail — Avtokimyo #05",
+        name: {uz: "Avtokimyo #05", ru: "Автохимия №05"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_5.png",
@@ -123,7 +123,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-06',
-        name: "iCan Detail — Avtokimyo #06",
+        name: {uz: "Avtokimyo #06", ru: "Автохимия №06"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_6.png",
@@ -136,7 +136,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-07',
-        name: "iCan Detail — Avtokimyo #07",
+        name: {uz: "Avtokimyo #07", ru: "Автохимия №07"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_7.png",
@@ -149,7 +149,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-09',
-        name: "iCan Detail — Avtokimyo #09",
+        name: {uz: "Avtokimyo #09", ru: "Автохимия №09"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_9.png",
@@ -162,7 +162,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-10',
-        name: "iCan Detail — Avtokimyo #10",
+        name: {uz: "Avtokimyo #10", ru: "Автохимия №10"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_10.png",
@@ -175,7 +175,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-11',
-        name: "iCan Detail — Avtokimyo #11",
+        name: {uz: "Avtokimyo #11", ru: "Автохимия №11"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_11.png",
@@ -188,7 +188,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-12',
-        name: "iCan Detail — Avtokimyo #12",
+        name: {uz: "Avtokimyo #12", ru: "Автохимия №12"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_12.png",
@@ -201,7 +201,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-13',
-        name: "iCan Detail — Avtokimyo #13",
+        name: {uz: "Avtokimyo #13", ru: "Автохимия №13"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_13.png",
@@ -214,7 +214,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-14',
-        name: "iCan Detail — Avtokimyo #14",
+        name: {uz: "Avtokimyo #14", ru: "Автохимия №14"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_14.png",
@@ -227,7 +227,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-15',
-        name: "iCan Detail — Avtokimyo #15",
+        name: {uz: "Avtokimyo #15", ru: "Автохимия №15"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_15.png",
@@ -240,7 +240,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-16',
-        name: "iCan Detail — Avtokimyo #16",
+        name: {uz: "Avtokimyo #16", ru: "Автохимия №16"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_16.png",
@@ -253,7 +253,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-17',
-        name: "iCan Detail — Avtokimyo #17",
+        name: {uz: "Avtokimyo #17", ru: "Автохимия №17"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_17.png",
@@ -266,7 +266,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-18',
-        name: "iCan Detail — Avtokimyo #18",
+        name: {uz: "Avtokimyo #18", ru: "Автохимия №18"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_18.png",
@@ -279,7 +279,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-20',
-        name: "iCan Detail — Avtokimyo #20",
+        name: {uz: "Avtokimyo #20", ru: "Автохимия №20"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_20.png",
@@ -292,7 +292,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-21',
-        name: "iCan Detail — Avtokimyo #21",
+        name: {uz: "Avtokimyo #21", ru: "Автохимия №21"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_21.png",
@@ -305,7 +305,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-22',
-        name: "iCan Detail — Avtokimyo #22",
+        name: {uz: "Avtokimyo #22", ru: "Автохимия №22"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_22.png",
@@ -318,7 +318,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-23',
-        name: "iCan Detail — Avtokimyo #23",
+        name: {uz: "Avtokimyo #23", ru: "Автохимия №23"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_23.png",
@@ -331,7 +331,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-24',
-        name: "iCan Detail — Avtokimyo #24",
+        name: {uz: "Avtokimyo #24", ru: "Автохимия №24"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_24.png",
@@ -344,7 +344,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-25',
-        name: "iCan Detail — Avtokimyo #25",
+        name: {uz: "Avtokimyo #25", ru: "Автохимия №25"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_25.png",
@@ -357,7 +357,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-26',
-        name: "iCan Detail — Avtokimyo #26",
+        name: {uz: "Avtokimyo #26", ru: "Автохимия №26"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_26.png",
@@ -370,7 +370,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-27',
-        name: "iCan Detail — Avtokimyo #27",
+        name: {uz: "Avtokimyo #27", ru: "Автохимия №27"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_27.png",
@@ -383,7 +383,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-30',
-        name: "iCan Detail — Avtokimyo #30",
+        name: {uz: "Avtokimyo #30", ru: "Автохимия №30"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_30.png",
@@ -396,7 +396,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-31',
-        name: "iCan Detail — Avtokimyo #31",
+        name: {uz: "Avtokimyo #31", ru: "Автохимия №31"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_31.png",
@@ -409,7 +409,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-32',
-        name: "iCan Detail — Avtokimyo #32",
+        name: {uz: "Avtokimyo #32", ru: "Автохимия №32"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_32.png",
@@ -422,7 +422,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-33',
-        name: "iCan Detail — Avtokimyo #33",
+        name: {uz: "Avtokimyo #33", ru: "Автохимия №33"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_33.png",
@@ -435,7 +435,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-35',
-        name: "iCan Detail — Avtokimyo #35",
+        name: {uz: "Avtokimyo #35", ru: "Автохимия №35"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_35.png",
@@ -448,7 +448,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-37',
-        name: "iCan Detail — Avtokimyo #37",
+        name: {uz: "Avtokimyo #37", ru: "Автохимия №37"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_37.png",
@@ -461,7 +461,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-38',
-        name: "iCan Detail — Avtokimyo #38",
+        name: {uz: "Avtokimyo #38", ru: "Автохимия №38"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_38.png",
@@ -474,7 +474,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-39',
-        name: "iCan Detail — Avtokimyo #39",
+        name: {uz: "Avtokimyo #39", ru: "Автохимия №39"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_39.png",
@@ -487,7 +487,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-40',
-        name: "iCan Detail — Avtokimyo #40",
+        name: {uz: "Avtokimyo #40", ru: "Автохимия №40"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_40.png",
@@ -500,7 +500,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-42',
-        name: "iCan Detail — Avtokimyo #42",
+        name: {uz: "Avtokimyo #42", ru: "Автохимия №42"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_42.png",
@@ -513,7 +513,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-43',
-        name: "iCan Detail — Avtokimyo #43",
+        name: {uz: "Avtokimyo #43", ru: "Автохимия №43"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_43.png",
@@ -526,7 +526,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-44',
-        name: "iCan Detail — Avtokimyo #44",
+        name: {uz: "Avtokimyo #44", ru: "Автохимия №44"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_44.png",
@@ -539,7 +539,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-45',
-        name: "iCan Detail — Avtokimyo #45",
+        name: {uz: "Avtokimyo #45", ru: "Автохимия №45"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_45.png",
@@ -552,7 +552,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-46',
-        name: "iCan Detail — Avtokimyo #46",
+        name: {uz: "Avtokimyo #46", ru: "Автохимия №46"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_46.png",
@@ -565,7 +565,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-48',
-        name: "iCan Detail — Avtokimyo #48",
+        name: {uz: "Avtokimyo #48", ru: "Автохимия №48"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_48.png",
@@ -578,7 +578,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-49',
-        name: "iCan Detail — Avtokimyo #49",
+        name: {uz: "Avtokimyo #49", ru: "Автохимия №49"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_49.png",
@@ -591,7 +591,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-53',
-        name: "iCan Detail — Avtokimyo #53",
+        name: {uz: "Avtokimyo #53", ru: "Автохимия №53"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_53.png",
@@ -604,7 +604,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-54',
-        name: "iCan Detail — Avtokimyo #54",
+        name: {uz: "Avtokimyo #54", ru: "Автохимия №54"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_54.png",
@@ -617,7 +617,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-55',
-        name: "iCan Detail — Avtokimyo #55",
+        name: {uz: "Avtokimyo #55", ru: "Автохимия №55"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_55.png",
@@ -630,7 +630,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-56',
-        name: "iCan Detail — Avtokimyo #56",
+        name: {uz: "Avtokimyo #56", ru: "Автохимия №56"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_56.png",
@@ -643,7 +643,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-57',
-        name: "iCan Detail — Avtokimyo #57",
+        name: {uz: "Avtokimyo #57", ru: "Автохимия №57"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_57.png",
@@ -656,7 +656,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-59',
-        name: "iCan Detail — Avtokimyo #59",
+        name: {uz: "Avtokimyo #59", ru: "Автохимия №59"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_59.png",
@@ -669,7 +669,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-60',
-        name: "iCan Detail — Avtokimyo #60",
+        name: {uz: "Avtokimyo #60", ru: "Автохимия №60"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_60.png",
@@ -682,7 +682,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-62',
-        name: "iCan Detail — Avtokimyo #62",
+        name: {uz: "Avtokimyo #62", ru: "Автохимия №62"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_62.png",
@@ -695,7 +695,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-65',
-        name: "iCan Detail — Avtokimyo #65",
+        name: {uz: "Avtokimyo #65", ru: "Автохимия №65"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_65.png",
@@ -708,7 +708,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-67',
-        name: "iCan Detail — Avtokimyo #67",
+        name: {uz: "Avtokimyo #67", ru: "Автохимия №67"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_67.png",
@@ -721,7 +721,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-68',
-        name: "iCan Detail — Avtokimyo #68",
+        name: {uz: "Avtokimyo #68", ru: "Автохимия №68"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_68.png",
@@ -734,7 +734,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-69',
-        name: "iCan Detail — Avtokimyo #69",
+        name: {uz: "Avtokimyo #69", ru: "Автохимия №69"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_69.png",
@@ -747,7 +747,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-polirovka-01',
-        name: "iCan Applicator Gubka",
+        name: {uz: "Applicator Gubka", ru: "Applicator Gubka"},
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_1.png",
@@ -760,7 +760,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-polirovka-03',
-        name: "iCan Detail — Polirovka #03",
+        name: {uz: "Polirovka #03", ru: "Полировка №03"},
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_3.png",
@@ -773,7 +773,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-polirovka-04',
-        name: "iCan Detail — Polirovka #04",
+        name: {uz: "Polirovka #04", ru: "Полировка №04"},
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_4.png",
@@ -786,7 +786,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-polirovka-05',
-        name: "iCan Detail — Polirovka #05",
+        name: {uz: "Polirovka #05", ru: "Полировка №05"},
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_5.png",
@@ -799,7 +799,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-polirovka-06',
-        name: "iCan Detail — Polirovka #06",
+        name: {uz: "Polirovka #06", ru: "Полировка №06"},
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_6.png",
@@ -812,7 +812,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-polirovka-07',
-        name: "iCan Detail — Polirovka #07",
+        name: {uz: "Polirovka #07", ru: "Полировка №07"},
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_7.jpg",
@@ -825,7 +825,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-polirovka-08',
-        name: "iCan Detail — Polirovka #08",
+        name: {uz: "Polirovka #08", ru: "Полировка №08"},
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_8.png",
@@ -838,7 +838,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-polirovka-09',
-        name: "iCan Detail — Polirovka #09",
+        name: {uz: "Polirovka #09", ru: "Полировка №09"},
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_9.png",
@@ -851,7 +851,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-polirovka-10',
-        name: "iCan Detail — Polirovka #10",
+        name: {uz: "Polirovka #10", ru: "Полировка №10"},
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_10.png",
@@ -864,7 +864,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-polirovka-11',
-        name: "iCan Detail — Polirovka #11",
+        name: {uz: "Polirovka #11", ru: "Полировка №11"},
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_11.png",
@@ -877,7 +877,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-polirovka-13',
-        name: "iCan Detail — Polirovka #13",
+        name: {uz: "Polirovka #13", ru: "Полировка №13"},
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_13.png",
@@ -890,7 +890,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-polirovka-14',
-        name: "iCan Detail — Polirovka #14",
+        name: {uz: "Polirovka #14", ru: "Полировка №14"},
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_14.png",
@@ -903,7 +903,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-polirovka-15',
-        name: "iCan Detail — Polirovka #15",
+        name: {uz: "Polirovka #15", ru: "Полировка №15"},
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_15.png",
@@ -916,7 +916,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-polirovka-16',
-        name: "iCan Detail — Polirovka #16",
+        name: {uz: "Polirovka #16", ru: "Полировка №16"},
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_16.png",
@@ -929,7 +929,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-polirovka-17',
-        name: "iCan Detail — Polirovka #17",
+        name: {uz: "Polirovka #17", ru: "Полировка №17"},
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_17.png",
@@ -942,7 +942,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-polirovka-18',
-        name: "iCan Detail — Polirovka #18",
+        name: {uz: "Polirovka #18", ru: "Полировка №18"},
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_18.png",
@@ -955,7 +955,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-polirovka-19',
-        name: "iCan Detail — Polirovka #19",
+        name: {uz: "Polirovka #19", ru: "Полировка №19"},
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_19.png",
@@ -968,7 +968,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-polirovka-20',
-        name: "iCan Detail — Polirovka #20",
+        name: {uz: "Polirovka #20", ru: "Полировка №20"},
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_20.png",
@@ -981,7 +981,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-polirovka-21',
-        name: "iCan Detail — Polirovka #21",
+        name: {uz: "Polirovka #21", ru: "Полировка №21"},
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_21.png",
@@ -994,7 +994,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-polirovka-22',
-        name: "iCan Detail — Polirovka #22",
+        name: {uz: "Polirovka #22", ru: "Полировка №22"},
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_22.png",
@@ -1007,7 +1007,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-polirovka-23',
-        name: "iCan Detail — Polirovka #23",
+        name: {uz: "Polirovka #23", ru: "Полировка №23"},
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_23.png",
@@ -1020,7 +1020,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-polirovka-24',
-        name: "iCan Detail — Polirovka #24",
+        name: {uz: "Polirovka #24", ru: "Полировка №24"},
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_24.png",
@@ -1033,7 +1033,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-polirovka-26',
-        name: "iCan Detail — Polirovka #26",
+        name: {uz: "Polirovka #26", ru: "Полировка №26"},
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_26.png",
@@ -1046,7 +1046,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-polirovka-27',
-        name: "iCan Detail — Polirovka #27",
+        name: {uz: "Polirovka #27", ru: "Полировка №27"},
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_27.png",
@@ -1059,7 +1059,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-polirovka-28',
-        name: "iCan Detail — Polirovka #28",
+        name: {uz: "Polirovka #28", ru: "Полировка №28"},
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_28.png",
@@ -1072,7 +1072,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-polirovka-29',
-        name: "iCan Detail — Polirovka #29",
+        name: {uz: "Polirovka #29", ru: "Полировка №29"},
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_29.png",
@@ -1085,7 +1085,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-polirovka-30',
-        name: "iCan Detail — Polirovka #30",
+        name: {uz: "Polirovka #30", ru: "Полировка №30"},
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_30.png",
@@ -1098,7 +1098,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-polirovka-31',
-        name: "iCan Detail — Polirovka #31",
+        name: {uz: "Polirovka #31", ru: "Полировка №31"},
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_31.png",
@@ -1111,7 +1111,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-polirovka-32',
-        name: "iCan Detail — Polirovka #32",
+        name: {uz: "Polirovka #32", ru: "Полировка №32"},
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_32.png",
@@ -1124,7 +1124,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-polirovka-33',
-        name: "iCan Detail — Polirovka #33",
+        name: {uz: "Polirovka #33", ru: "Полировка №33"},
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_33.png",
@@ -1137,7 +1137,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-polirovka-34',
-        name: "iCan Detail — Polirovka #34",
+        name: {uz: "Polirovka #34", ru: "Полировка №34"},
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_34.png",
@@ -1150,7 +1150,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-polirovka-35',
-        name: "iCan Detail — Polirovka #35",
+        name: {uz: "Polirovka #35", ru: "Полировка №35"},
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_35.png",
@@ -1163,7 +1163,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-polirovka-36',
-        name: "iCan Detail — Polirovka #36",
+        name: {uz: "Polirovka #36", ru: "Полировка №36"},
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_36.png",
@@ -1176,7 +1176,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-polirovka-37',
-        name: "iCan Detail — Polirovka #37",
+        name: {uz: "Polirovka #37", ru: "Полировка №37"},
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_37.png",
@@ -1189,7 +1189,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-polirovka-38',
-        name: "iCan Detail — Polirovka #38",
+        name: {uz: "Polirovka #38", ru: "Полировка №38"},
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_38.png",
@@ -1202,7 +1202,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-polirovka-39',
-        name: "iCan Detail — Polirovka #39",
+        name: {uz: "Polirovka #39", ru: "Полировка №39"},
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_39.png",
@@ -1215,7 +1215,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-polirovka-40',
-        name: "iCan Detail — Polirovka #40",
+        name: {uz: "Polirovka #40", ru: "Полировка №40"},
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_40.png",
@@ -1228,7 +1228,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-polirovka-41',
-        name: "iCan Detail — Polirovka #41",
+        name: {uz: "Polirovka #41", ru: "Полировка №41"},
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_41.png",
@@ -1241,7 +1241,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-polirovka-42',
-        name: "iCan Detail — Polirovka #42",
+        name: {uz: "Polirovka #42", ru: "Полировка №42"},
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_42.png",
@@ -1254,7 +1254,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-polirovka-43',
-        name: "iCan Detail — Polirovka #43",
+        name: {uz: "Polirovka #43", ru: "Полировка №43"},
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_43.png",
@@ -1267,7 +1267,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-polirovka-44',
-        name: "iCan Detail — Polirovka #44",
+        name: {uz: "Polirovka #44", ru: "Полировка №44"},
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_44.png",
@@ -1280,7 +1280,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-polirovka-45',
-        name: "iCan Detail — Polirovka #45",
+        name: {uz: "Polirovka #45", ru: "Полировка №45"},
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_45.png",
@@ -1293,7 +1293,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-shotkalar-01',
-        name: "iCan Avtomobil Aromatizatori",
+        name: {uz: "Avtomobil Aromatizatori", ru: "Avtomobil Aromatizatori"},
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_1.png",
@@ -1306,7 +1306,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-shotkalar-02',
-        name: "iCan Detail — Shotkalar va aksessuarlar #02",
+        name: {uz: "Shotkalar va aksessuarlar #02", ru: "Щётки и аксессуары №02"},
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_2.png",
@@ -1319,7 +1319,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-shotkalar-03',
-        name: "iCan Detail — Shotkalar va aksessuarlar #03",
+        name: {uz: "Shotkalar va aksessuarlar #03", ru: "Щётки и аксессуары №03"},
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_3.png",
@@ -1332,7 +1332,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-shotkalar-04',
-        name: "iCan Detail — Shotkalar va aksessuarlar #04",
+        name: {uz: "Shotkalar va aksessuarlar #04", ru: "Щётки и аксессуары №04"},
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_4.png",
@@ -1345,7 +1345,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-shotkalar-05',
-        name: "iCan Detail — Shotkalar va aksessuarlar #05",
+        name: {uz: "Shotkalar va aksessuarlar #05", ru: "Щётки и аксессуары №05"},
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_5.png",
@@ -1358,7 +1358,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-shotkalar-06',
-        name: "iCan Detail — Shotkalar va aksessuarlar #06",
+        name: {uz: "Shotkalar va aksessuarlar #06", ru: "Щётки и аксессуары №06"},
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_6.png",
@@ -1371,7 +1371,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-shotkalar-07',
-        name: "iCan Detail — Shotkalar va aksessuarlar #07",
+        name: {uz: "Shotkalar va aksessuarlar #07", ru: "Щётки и аксессуары №07"},
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_7.png",
@@ -1384,7 +1384,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-shotkalar-08',
-        name: "iCan Detail — Shotkalar va aksessuarlar #08",
+        name: {uz: "Shotkalar va aksessuarlar #08", ru: "Щётки и аксессуары №08"},
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_8.png",
@@ -1397,7 +1397,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-shotkalar-09',
-        name: "iCan Detail — Shotkalar va aksessuarlar #09",
+        name: {uz: "Shotkalar va aksessuarlar #09", ru: "Щётки и аксессуары №09"},
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_9.png",
@@ -1410,7 +1410,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-shotkalar-10',
-        name: "iCan Detail — Shotkalar va aksessuarlar #10",
+        name: {uz: "Shotkalar va aksessuarlar #10", ru: "Щётки и аксессуары №10"},
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_10.png",
@@ -1423,7 +1423,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-shotkalar-11',
-        name: "iCan Detail — Shotkalar va aksessuarlar #11",
+        name: {uz: "Shotkalar va aksessuarlar #11", ru: "Щётки и аксессуары №11"},
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_11.png",
@@ -1436,7 +1436,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-shotkalar-12',
-        name: "iCan Detail — Shotkalar va aksessuarlar #12",
+        name: {uz: "Shotkalar va aksessuarlar #12", ru: "Щётки и аксессуары №12"},
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_12.png",
@@ -1449,7 +1449,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-shotkalar-13',
-        name: "iCan Detail — Shotkalar va aksessuarlar #13",
+        name: {uz: "Shotkalar va aksessuarlar #13", ru: "Щётки и аксессуары №13"},
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_13.png",
@@ -1462,7 +1462,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-shotkalar-14',
-        name: "iCan Detail — Shotkalar va aksessuarlar #14",
+        name: {uz: "Shotkalar va aksessuarlar #14", ru: "Щётки и аксессуары №14"},
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_14.png",
@@ -1475,7 +1475,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-shotkalar-15',
-        name: "iCan Detail — Shotkalar va aksessuarlar #15",
+        name: {uz: "Shotkalar va aksessuarlar #15", ru: "Щётки и аксессуары №15"},
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_15.png",
@@ -1488,7 +1488,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-shotkalar-16',
-        name: "iCan Detail — Shotkalar va aksessuarlar #16",
+        name: {uz: "Shotkalar va aksessuarlar #16", ru: "Щётки и аксессуары №16"},
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_16.png",
@@ -1501,7 +1501,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-shotkalar-17',
-        name: "iCan Detail — Shotkalar va aksessuarlar #17",
+        name: {uz: "Shotkalar va aksessuarlar #17", ru: "Щётки и аксессуары №17"},
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_17.png",
@@ -1514,7 +1514,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-shotkalar-18',
-        name: "iCan Detail — Shotkalar va aksessuarlar #18",
+        name: {uz: "Shotkalar va aksessuarlar #18", ru: "Щётки и аксессуары №18"},
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_18.png",
@@ -1527,7 +1527,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-shotkalar-19',
-        name: "iCan Detail — Shotkalar va aksessuarlar #19",
+        name: {uz: "Shotkalar va aksessuarlar #19", ru: "Щётки и аксессуары №19"},
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_19.png",
@@ -1540,7 +1540,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-shotkalar-20',
-        name: "iCan Detail — Shotkalar va aksessuarlar #20",
+        name: {uz: "Shotkalar va aksessuarlar #20", ru: "Щётки и аксессуары №20"},
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_20.png",
@@ -1553,7 +1553,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-shotkalar-21',
-        name: "iCan Detail — Shotkalar va aksessuarlar #21",
+        name: {uz: "Shotkalar va aksessuarlar #21", ru: "Щётки и аксессуары №21"},
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_21.png",
@@ -1566,7 +1566,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-shotkalar-22',
-        name: "iCan Detail — Shotkalar va aksessuarlar #22",
+        name: {uz: "Shotkalar va aksessuarlar #22", ru: "Щётки и аксессуары №22"},
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_22.png",
@@ -1579,7 +1579,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-shotkalar-23',
-        name: "iCan Detail — Shotkalar va aksessuarlar #23",
+        name: {uz: "Shotkalar va aksessuarlar #23", ru: "Щётки и аксессуары №23"},
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_23.png",
@@ -1592,7 +1592,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-shotkalar-24',
-        name: "iCan Detail — Shotkalar va aksessuarlar #24",
+        name: {uz: "Shotkalar va aksessuarlar #24", ru: "Щётки и аксессуары №24"},
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_24.png",
@@ -1605,7 +1605,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-shotkalar-25',
-        name: "iCan Detail — Shotkalar va aksessuarlar #25",
+        name: {uz: "Shotkalar va aksessuarlar #25", ru: "Щётки и аксессуары №25"},
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_25.png",
@@ -1618,7 +1618,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-shotkalar-26',
-        name: "iCan Detail — Shotkalar va aksessuarlar #26",
+        name: {uz: "Shotkalar va aksessuarlar #26", ru: "Щётки и аксессуары №26"},
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_26.png",
@@ -1631,7 +1631,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-shotkalar-27',
-        name: "iCan Detail — Shotkalar va aksessuarlar #27",
+        name: {uz: "Shotkalar va aksessuarlar #27", ru: "Щётки и аксессуары №27"},
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_27.png",
@@ -1644,7 +1644,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-shotkalar-28',
-        name: "iCan Detail — Shotkalar va aksessuarlar #28",
+        name: {uz: "Shotkalar va aksessuarlar #28", ru: "Щётки и аксессуары №28"},
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_28.png",
@@ -1657,7 +1657,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-shotkalar-29',
-        name: "iCan Detail — Shotkalar va aksessuarlar #29",
+        name: {uz: "Shotkalar va aksessuarlar #29", ru: "Щётки и аксессуары №29"},
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_29.png",
@@ -1670,7 +1670,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-shotkalar-30',
-        name: "iCan Detail — Shotkalar va aksessuarlar #30",
+        name: {uz: "Shotkalar va aksessuarlar #30", ru: "Щётки и аксессуары №30"},
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_30.png",
@@ -1683,7 +1683,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-shotkalar-31',
-        name: "iCan Detail — Shotkalar va aksessuarlar #31",
+        name: {uz: "Shotkalar va aksessuarlar #31", ru: "Щётки и аксессуары №31"},
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_31.png",
@@ -1696,7 +1696,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-shotkalar-32',
-        name: "iCan Detail — Shotkalar va aksessuarlar #32",
+        name: {uz: "Shotkalar va aksessuarlar #32", ru: "Щётки и аксессуары №32"},
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_32.png",
@@ -1709,7 +1709,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-shotkalar-33',
-        name: "iCan Detail — Shotkalar va aksessuarlar #33",
+        name: {uz: "Shotkalar va aksessuarlar #33", ru: "Щётки и аксессуары №33"},
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_33.png",
@@ -1722,7 +1722,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-shotkalar-34',
-        name: "iCan Detail — Shotkalar va aksessuarlar #34",
+        name: {uz: "Shotkalar va aksessuarlar #34", ru: "Щётки и аксессуары №34"},
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_34.png",
@@ -1735,7 +1735,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-shotkalar-35',
-        name: "iCan Detail — Shotkalar va aksessuarlar #35",
+        name: {uz: "Shotkalar va aksessuarlar #35", ru: "Щётки и аксессуары №35"},
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_35.png",
@@ -1748,7 +1748,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-shotkalar-36',
-        name: "iCan Detail — Shotkalar va aksessuarlar #36",
+        name: {uz: "Shotkalar va aksessuarlar #36", ru: "Щётки и аксессуары №36"},
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_36.png",
@@ -1761,7 +1761,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-shotkalar-38',
-        name: "iCan Detail — Shotkalar va aksessuarlar #38",
+        name: {uz: "Shotkalar va aksessuarlar #38", ru: "Щётки и аксессуары №38"},
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_38.png",
@@ -1774,7 +1774,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-shotkalar-39',
-        name: "iCan Detail — Shotkalar va aksessuarlar #39",
+        name: {uz: "Shotkalar va aksessuarlar #39", ru: "Щётки и аксессуары №39"},
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_39.png",
@@ -1787,7 +1787,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-shotkalar-40',
-        name: "iCan Detail — Shotkalar va aksessuarlar #40",
+        name: {uz: "Shotkalar va aksessuarlar #40", ru: "Щётки и аксессуары №40"},
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_40.png",
@@ -1800,7 +1800,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-shotkalar-41',
-        name: "iCan Detail — Shotkalar va aksessuarlar #41",
+        name: {uz: "Shotkalar va aksessuarlar #41", ru: "Щётки и аксессуары №41"},
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_41.png",
@@ -1815,8 +1815,8 @@ export const products: Product[] = [
 
 export function filterProducts(list: Product[], query = '', category = '', brand = '', sort = 'popular') {
     const q = query.trim().toLocaleLowerCase();
-    const result = list.filter(p => (!category || p.category === category) && (!brand || p.brand === brand) && (!q || [p.name, p.brand, p.description.uz, p.description.ru, ...Object.values(categories.find(c => c.slug === p.category)?.name ?? {})].some(v => v.toLocaleLowerCase().includes(q))));
-    if (sort === 'alphabet') result.sort((a, b) => a.name.localeCompare(b.name));
+    const result = list.filter(p => (!category || p.category === category) && (!brand || p.brand === brand) && (!q || [p.name.uz, p.name.ru, p.brand, p.description.uz, p.description.ru, ...Object.values(categories.find(c => c.slug === p.category)?.name ?? {})].some(v => v.toLocaleLowerCase().includes(q))));
+    if (sort === 'alphabet') result.sort((a, b) => a.name.uz.localeCompare(b.name.uz));
     if (sort === 'new') result.sort((a, b) => Number(b.isNew) - Number(a.isNew));
     return result;
 }
