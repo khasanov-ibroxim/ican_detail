@@ -20,10 +20,10 @@ export default function Product({p}: { p: ProductType }) {
     return <main className="page-main page-enter">
         <div className="shell">
             <div className="breadcrumbs"><Link to="/">{t('Bosh sahifa', 'Главная')}</Link><span>/</span><Link
-                to="/catalog">{t('Katalog', 'Каталог')}</Link><span>/</span><span>{p.name}</span></div>
+                to="/catalog">{t('Katalog', 'Каталог')}</Link><span>/</span><span>{local(p.name)}</span></div>
             <div className="detail-layout">
                 <div className="detail-gallery">
-                    <div className="detail-image"><img src={activeImage} alt={p.name} width={720} height={720}/></div>
+                    <div className="detail-image"><img src={activeImage} alt={local(p.name)} width={720} height={720}/></div>
                     {gallery.length > 1 && <div className="detail-thumbs" aria-label={t('Mahsulot rasmlari', 'Фотографии товара')}>
                         {gallery.map((src, index) => <button
                             key={src}
@@ -38,7 +38,7 @@ export default function Product({p}: { p: ProductType }) {
                 </div>
                 <div className="detail-body">
                     <p className="eyebrow">{p.brand}</p>
-                    <h1>{p.name}</h1>
+                    <h1>{local(p.name)}</h1>
                     <p>{local(p.description)}</p>
                     <ul>
                         {features.map((feature, index) => <li key={index}><Check size={17}/>{local(feature)}</li>)}
@@ -48,7 +48,7 @@ export default function Product({p}: { p: ProductType }) {
                     <div className="spec-row"><span>{t('Hajm / o‘lcham', 'Объём / размер')}</span><strong>{p.size || '—'}</strong></div>
                     <div className="spec-row"><span>{t('Mahsulot kodi', 'Код товара')}</span><strong>{p.id}</strong></div>
                     <Button variant="hero" asChild className="mt-7"><Link
-                        to={`/contact?product=${encodeURIComponent(p.name)}`}>{t('Mahsulot haqida so‘rash', 'Узнать о товаре')}<ArrowRight/></Link></Button>
+                        to={`/contact?product=${encodeURIComponent(local(p.name))}`}>{t('Mahsulot haqida so‘rash', 'Узнать о товаре')}<ArrowRight/></Link></Button>
                 </div>
             </div>
             <details className="faq-item" open>
