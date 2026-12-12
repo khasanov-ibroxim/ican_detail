@@ -1,3 +1,6 @@
+
+
+
 const microfiber = '/images/microfiber.webp';
 
 const ceramic = '/images/ceramic.webp';
@@ -352,10 +355,7 @@ export const products: Product[] = [
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_12.png",
         images: ["/images/autoximiya/autoximiya_12.png"],
-        description: {
-            uz: "Avtomobil kuzovini chuqur jilolash uchun polirovka pastasi. Yuzadagi chuqur tirnalishlarni kamaytirishga va silliq, yaltiroq qoplama hosil qilishga yordam beradi.",
-            ru: "Полировальная паста для глубокой обработки кузова автомобиля. Помогает устранять глубокие царапины и создавать гладкую глянцевую поверхность."
-        },
+        description: {uz: "Avtokimyo turkumidagi mahsulot. Aniq xususiyatlar va qo‘llash tartibi mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории автохимии. Точные характеристики и способ применения следует уточнять по информации на упаковке."},
         size: "—",
         features: [
             {uz: "Chuqur tirnalishlarni bartaraf etishga yordam beradi", ru: "Помогает устранять глубокие царапины"},
@@ -744,8 +744,8 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-37',
-        name: {uz: "NASIOL ZR53 PRO", ru: "NASIOL ZR53 PRO"},
-        brand: 'NASIOL',
+        name: {uz: "Avtokimyo #37", ru: "Автохимия №37"},
+        brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_37.png",
         images: ["/images/autoximiya/autoximiya_37.png"],
@@ -907,191 +907,131 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-46',
-        name: {uz: "Avtokimyo #46", ru: "Автохимия №46"},
-        brand: 'iCan Detail',
+        name: {uz: 'Koch Chemie H9 02 Heavy Cut — abraziv pasta', ru: 'Koch Chemie H9 02 Heavy Cut — абразивная паста'},
+        brand: 'Koch Chemie',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_46.png",
         images: ["/images/autoximiya/autoximiya_46.png"],
-        description: {
-            uz: "Avtokimyo turkumidagi mahsulot. Aniq xususiyatlar va qo‘llash tartibi mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории автохимии. Точные характеристики и способ применения следует уточнять по информации на упаковке."
-        },
+        description: {uz: "Kuchli kesish xususiyatiga ega, chuqur tirnalishlarni bartaraf etishga mo‘ljallangan silikon­siz abraziv polirovka pastasi.", ru: "Абразивная полировальная паста без силикона с высокой режущей способностью для удаления глубоких царапин."},
         size: "—",
-        features: [{
-            uz: "Avtomobil yuzalarini parvarishlash uchun",
-            ru: "Для ухода за поверхностями автомобиля"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
-        featured: false,
+        features: [{uz: "Kuchli kesish quvvati", ru: "Высокая режущая способность"}, {uz: "Silikonsiz formula", ru: "Формула без силикона"}, {uz: "Turli bo‘yoq turlariga mos", ru: "Подходит для разных типов лакокрасочного покрытия"}],
+        featured: true,
         isNew: true
     },
     {
         id: 'ican-avtokimyo-48',
-        name: {uz: "Avtokimyo #48", ru: "Автохимия №48"},
-        brand: 'iCan Detail',
+        name: {uz: 'Space Cosmetics Apophis — bitum dog‘larini tozalagich', ru: 'Space Cosmetics Apophis — очиститель битумных пятен'},
+        brand: 'Space Cosmetics',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_48.png",
         images: ["/images/autoximiya/autoximiya_48.png"],
-        description: {
-            uz: "Avtokimyo turkumidagi mahsulot. Aniq xususiyatlar va qo‘llash tartibi mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории автохимии. Точные характеристики и способ применения следует уточнять по информации на упаковке."
-        },
-        size: "—",
-        features: [{
-            uz: "Avtomobil yuzalarini parvarishlash uchun",
-            ru: "Для ухода за поверхностями автомобиля"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
-        featured: false,
+        description: {uz: "Kuzov yuzasidagi bitum, smola va yo‘l dog‘larini tozalash uchun mo‘ljallangan vosita.", ru: "Средство для удаления битума, смолы и дорожных загрязнений с кузова автомобиля."},
+        size: "500 ml",
+        features: [{uz: "Bitum va smola dog‘larini ketkazadi", ru: "Удаляет пятна битума и смолы"}, {uz: "Bo‘yoq va lak qatlamiga ehtiyotkor", ru: "Бережно воздействует на лакокрасочное покрытие"}, {uz: "Qoldiqsiz tozalash", ru: "Очищает без следов"}],
+        featured: true,
         isNew: true
     },
     {
         id: 'ican-avtokimyo-49',
-        name: {uz: "Avtokimyo #49", ru: "Автохимия №49"},
-        brand: 'iCan Detail',
+        name: {uz: 'Space Cosmetics Comet — shisha tozalagich', ru: 'Space Cosmetics Comet — очиститель стекол'},
+        brand: 'Space Cosmetics',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_49.png",
         images: ["/images/autoximiya/autoximiya_49.png"],
-        description: {
-            uz: "Avtokimyo turkumidagi mahsulot. Aniq xususiyatlar va qo‘llash tartibi mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории автохимии. Точные характеристики и способ применения следует уточнять по информации на упаковке."
-        },
-        size: "—",
-        features: [{
-            uz: "Avtomobil yuzalarini parvarishlash uchun",
-            ru: "Для ухода за поверхностями автомобиля"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
-        featured: false,
+        description: {uz: "Avtomobil oynalari va shisha yuzalardagi yog‘, kir hamda dog‘larni tozalash uchun vosita.", ru: "Средство для очистки автомобильных стекол от жира, грязи и различных загрязнений."},
+        size: "500 ml",
+        features: [{uz: "Shisha yuzalarni samarali tozalaydi", ru: "Эффективно очищает стеклянные поверхности"}, {uz: "Iz qoldirmaydi", ru: "Не оставляет разводов"}, {uz: "Oyna va ko‘zgular uchun mos", ru: "Подходит для стекол и зеркал"}],
+        featured: true,
         isNew: true
     },
     {
         id: 'ican-avtokimyo-53',
-        name: {uz: "Avtokimyo #53", ru: "Автохимия №53"},
-        brand: 'iCan Detail',
+        name: {uz: 'Car Guys Tire Shine — shina parvarish vositasi', ru: 'Car Guys Tire Shine — средство для ухода за шинами'},
+        brand: 'Car Guys',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_53.png",
         images: ["/images/autoximiya/autoximiya_53.png"],
-        description: {
-            uz: "Avtokimyo turkumidagi mahsulot. Aniq xususiyatlar va qo‘llash tartibi mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории автохимии. Точные характеристики и способ применения следует уточнять по информации на упаковке."
-        },
+        description: {uz: "Avtomobil shinalariga toza va yaltiroq ko‘rinish berish uchun mo‘ljallangan parvarish vositasi.", ru: "Средство для ухода за автомобильными шинами, придающее им чистый и блестящий вид."},
         size: "—",
-        features: [{
-            uz: "Avtomobil yuzalarini parvarishlash uchun",
-            ru: "Для ухода за поверхностями автомобиля"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Shinalarga yaltiroq ko‘rinish beradi", ru: "Придает шинам блеск"}, {uz: "Qo‘llash qulay", ru: "Удобно в применении"}],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-avtokimyo-54',
-        name: {uz: "Avtokimyo #54", ru: "Автохимия №54"},
-        brand: 'iCan Detail',
+        name: {uz: 'Space Cosmetics Hubble — shisha tozalagich', ru: 'Space Cosmetics Hubble — очиститель стекол'},
+        brand: 'Space Cosmetics',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_54.png",
         images: ["/images/autoximiya/autoximiya_54.png"],
-        description: {
-            uz: "Avtokimyo turkumidagi mahsulot. Aniq xususiyatlar va qo‘llash tartibi mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории автохимии. Точные характеристики и способ применения следует уточнять по информации на упаковке."
-        },
-        size: "—",
-        features: [{
-            uz: "Avtomobil yuzalarini parvarishlash uchun",
-            ru: "Для ухода за поверхностями автомобиля"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        description: {uz: "Shisha yuzalarni chuqur tozalash, dog‘ va izlarni kamaytirish uchun mo‘ljallangan vosita.", ru: "Средство для глубокой очистки стеклянных поверхностей от пятен и следов."},
+        size: "200 ml",
+        features: [{uz: "Shisha yuzalarni chuqur tozalaydi", ru: "Глубоко очищает стеклянные поверхности"}, {uz: "Iz qoldirmaydi", ru: "Не оставляет следов"}, {uz: "Shaffoflikni yaxshilaydi", ru: "Улучшает прозрачность"}],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-avtokimyo-55',
-        name: {uz: "Avtokimyo #55", ru: "Автохимия №55"},
-        brand: 'iCan Detail',
+        name: {uz: 'Space Cosmetics Mars — sitrusli tozalagich', ru: 'Space Cosmetics Mars — цитрусовый очиститель'},
+        brand: 'Space Cosmetics',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_55.png",
         images: ["/images/autoximiya/autoximiya_55.png"],
-        description: {
-            uz: "Avtokimyo turkumidagi mahsulot. Aniq xususiyatlar va qo‘llash tartibi mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории автохимии. Точные характеристики и способ применения следует уточнять по информации на упаковке."
-        },
-        size: "—",
-        features: [{
-            uz: "Avtomobil yuzalarini parvarishlash uchun",
-            ru: "Для ухода за поверхностями автомобиля"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        description: {uz: "Sitrus asosidagi tozalagich. Yuzalardagi yog‘ va turli ifloslanishlarni ketkazishga yordam beradi.", ru: "Очиститель на основе цитрусовых компонентов для удаления жира и различных загрязнений с поверхностей."},
+        size: "400 ml",
+        features: [{uz: "Yog‘ va kirlarni samarali eritadi", ru: "Эффективно растворяет жир и грязь"}, {uz: "Qoldiqsiz tozalash", ru: "Очищает без остатка"}, {uz: "Bo‘yoq va plastik uchun mos", ru: "Подходит для лакокрасочных и пластиковых поверхностей"}],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-avtokimyo-56',
-        name: {uz: "Avtokimyo #56", ru: "Автохимия №56"},
-        brand: 'iCan Detail',
+        name: {uz: 'Space Cosmetics Chronos — polirovka pastasi', ru: 'Space Cosmetics Chronos — полировальная паста'},
+        brand: 'Space Cosmetics',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_56.png",
         images: ["/images/autoximiya/autoximiya_56.png"],
-        description: {
-            uz: "Avtokimyo turkumidagi mahsulot. Aniq xususiyatlar va qo‘llash tartibi mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории автохимии. Точные характеристики и способ применения следует уточнять по информации на упаковке."
-        },
-        size: "—",
-        features: [{
-            uz: "Avtomobil yuzalarini parvarishlash uchun",
-            ru: "Для ухода за поверхностями автомобиля"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        description: {uz: "Alyuminiy va xrom yuzalarni jilolash, silliq va yaltiroq natija olish uchun polirovka pastasi.", ru: "Полировальная паста для придания гладкости и блеска поверхностям из алюминия и хрома."},
+        size: "200 ml",
+        features: [{uz: "Alyuminiy va xrom yuzalarni jilolaydi", ru: "Полирует поверхности из алюминия и хрома"}, {uz: "Tekis va yaltiroq sirt hosil qiladi", ru: "Создает ровную блестящую поверхность"}, {uz: "Metall yuzalar uchun", ru: "Для металлических поверхностей"}],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-avtokimyo-57',
-        name: {uz: "Avtokimyo #57", ru: "Автохимия №57"},
-        brand: 'iCan Detail',
+        name: {uz: 'MacWag M210 Heavy Cut Compound — polirovka pastasi', ru: 'MacWag M210 Heavy Cut Compound — полировальная паста'},
+        brand: 'MacWag',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_57.png",
         images: ["/images/autoximiya/autoximiya_57.png"],
-        description: {
-            uz: "Avtokimyo turkumidagi mahsulot. Aniq xususiyatlar va qo‘llash tartibi mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории автохимии. Точные характеристики и способ применения следует уточнять по информации на упаковке."
-        },
+        description: {uz: "Chuqur tirnalishlarni kamaytirish va lak-bo‘yoq qoplamasini polirovka qilish uchun kuchli abraziv pasta.", ru: "Абразивная паста для удаления глубоких царапин и полировки лакокрасочного покрытия."},
         size: "—",
-        features: [{
-            uz: "Avtomobil yuzalarini parvarishlash uchun",
-            ru: "Для ухода за поверхностями автомобиля"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
-        featured: false,
+        features: [{uz: "Chuqur tirnalishlarni bartaraf etadi", ru: "Устраняет глубокие царапины"}, {uz: "Kuchli kesish quvvati", ru: "Высокая режущая способность"}, {uz: "Bo‘yoq qatlamiga mos", ru: "Подходит для лакокрасочного покрытия"}],
+        featured: true,
         isNew: true
     },
     {
         id: 'ican-avtokimyo-59',
-        name: {uz: "Avtokimyo #59", ru: "Автохимия №59"},
-        brand: 'iCan Detail',
+        name: {uz: 'Fireball Extreme Show Car Shampoo — avtomobil shampuni', ru: 'Fireball Extreme Show Car Shampoo — автомобильный шампунь'},
+        brand: 'Fireball',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_59.png",
         images: ["/images/autoximiya/autoximiya_59.png"],
-        description: {
-            uz: "Avtokimyo turkumidagi mahsulot. Aniq xususiyatlar va qo‘llash tartibi mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории автохимии. Точные характеристики и способ применения следует уточнять по информации на упаковке."
-        },
-        size: "—",
-        features: [{
-            uz: "Avtomobil yuzalarini parvarishlash uchun",
-            ru: "Для ухода за поверхностями автомобиля"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
-        featured: false,
+        description: {uz: "Avtomobil kuzovini yuvish uchun kuchli ko‘pik hosil qiluvchi konsentrlangan shampun.", ru: "Концентрированный автомобильный шампунь с обильной пеной для мойки кузова."},
+        size: "1 L",
+        features: [{uz: "Kuchli va zich ko‘pik hosil qiladi", ru: "Образует обильную плотную пену"}, {uz: "Bo‘yoq qoplamasiga ehtiyotkor", ru: "Бережно относится к лакокрасочному покрытию"}, {uz: "1:1000 gacha suyultirish nisbati", ru: "Разведение до 1:1000"}],
+        featured: true,
         isNew: true
     },
     {
         id: 'ican-avtokimyo-60',
-        name: {uz: "Avtokimyo #60", ru: "Автохимия №60"},
-        brand: 'iCan Detail',
+        name: {uz: 'MacWag Nano Shampoo — avtomobil shampuni', ru: 'MacWag Nano Shampoo — автомобильный шампунь'},
+        brand: 'MacWag',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_60.png",
-        images: ["/images/autoximiya/autoximiya_60.png", "/images/autoximiya/autoximiya_60_1.png"],
-        description: {
-            uz: "Avtokimyo turkumidagi mahsulot. Aniq xususiyatlar va qo‘llash tartibi mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории автохимии. Точные характеристики и способ применения следует уточнять по информации на упаковке."
-        },
+        images: ["/images/autoximiya/autoximiya_60.png","/images/autoximiya/autoximiya_60_1.png"],
+        description: {uz: "Avtomobil kuzovini yuvish uchun nano shampun. Kir va yog‘ qoldiqlarini tozalashga mo‘ljallangan.", ru: "Нано-шампунь для мойки кузова автомобиля, предназначенный для удаления грязи и жировых загрязнений."},
         size: "—",
-        features: [{
-            uz: "Avtomobil yuzalarini parvarishlash uchun",
-            ru: "Для ухода за поверхностями автомобиля"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Kuchli ko‘pik hosil qiladi", ru: "Образует обильную пену"}, {uz: "Kir va yog‘larni yuvishga yordam beradi", ru: "Помогает удалять грязь и жир"}, {uz: "Qoldiq qoldirmaslikka mo‘ljallangan", ru: "Предназначен для мойки без заметных остатков"}],
         featured: false,
         isNew: true
     },
@@ -1216,15 +1156,9 @@ export const products: Product[] = [
         category: 'polirovka',
         image: "/images/polirovka/polirovka_3.png",
         images: ["/images/polirovka/polirovka_3.png"],
-        description: {
-            uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.",
-            ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."
-        },
+        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
         size: "—",
-        features: [{
-            uz: "Detailing va kuzov parvarishi uchun",
-            ru: "Для детейлинга и ухода за кузовом"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -1235,15 +1169,9 @@ export const products: Product[] = [
         category: 'polirovka',
         image: "/images/polirovka/polirovka_4.png",
         images: ["/images/polirovka/polirovka_4.png"],
-        description: {
-            uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.",
-            ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."
-        },
+        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
         size: "—",
-        features: [{
-            uz: "Detailing va kuzov parvarishi uchun",
-            ru: "Для детейлинга и ухода за кузовом"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -1254,15 +1182,9 @@ export const products: Product[] = [
         category: 'polirovka',
         image: "/images/polirovka/polirovka_5.png",
         images: ["/images/polirovka/polirovka_5.png"],
-        description: {
-            uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.",
-            ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."
-        },
+        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
         size: "—",
-        features: [{
-            uz: "Detailing va kuzov parvarishi uchun",
-            ru: "Для детейлинга и ухода за кузовом"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -1273,15 +1195,9 @@ export const products: Product[] = [
         category: 'polirovka',
         image: "/images/polirovka/polirovka_6.png",
         images: ["/images/polirovka/polirovka_6.png"],
-        description: {
-            uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.",
-            ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."
-        },
+        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
         size: "—",
-        features: [{
-            uz: "Detailing va kuzov parvarishi uchun",
-            ru: "Для детейлинга и ухода за кузовом"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -1292,15 +1208,9 @@ export const products: Product[] = [
         category: 'polirovka',
         image: "/images/polirovka/polirovka_7.jpg",
         images: ["/images/polirovka/polirovka_7.jpg"],
-        description: {
-            uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.",
-            ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."
-        },
+        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
         size: "—",
-        features: [{
-            uz: "Detailing va kuzov parvarishi uchun",
-            ru: "Для детейлинга и ухода за кузовом"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -1311,15 +1221,9 @@ export const products: Product[] = [
         category: 'polirovka',
         image: "/images/polirovka/polirovka_8.png",
         images: ["/images/polirovka/polirovka_8.png"],
-        description: {
-            uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.",
-            ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."
-        },
+        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
         size: "—",
-        features: [{
-            uz: "Detailing va kuzov parvarishi uchun",
-            ru: "Для детейлинга и ухода за кузовом"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -1330,15 +1234,9 @@ export const products: Product[] = [
         category: 'polirovka',
         image: "/images/polirovka/polirovka_9.png",
         images: ["/images/polirovka/polirovka_9.png"],
-        description: {
-            uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.",
-            ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."
-        },
+        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
         size: "—",
-        features: [{
-            uz: "Detailing va kuzov parvarishi uchun",
-            ru: "Для детейлинга и ухода за кузовом"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -1349,15 +1247,9 @@ export const products: Product[] = [
         category: 'polirovka',
         image: "/images/polirovka/polirovka_10.png",
         images: ["/images/polirovka/polirovka_10.png"],
-        description: {
-            uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.",
-            ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."
-        },
+        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
         size: "—",
-        features: [{
-            uz: "Detailing va kuzov parvarishi uchun",
-            ru: "Для детейлинга и ухода за кузовом"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -1368,15 +1260,9 @@ export const products: Product[] = [
         category: 'polirovka',
         image: "/images/polirovka/polirovka_11.png",
         images: ["/images/polirovka/polirovka_11.png"],
-        description: {
-            uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.",
-            ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."
-        },
+        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
         size: "—",
-        features: [{
-            uz: "Detailing va kuzov parvarishi uchun",
-            ru: "Для детейлинга и ухода за кузовом"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -1387,15 +1273,9 @@ export const products: Product[] = [
         category: 'polirovka',
         image: "/images/polirovka/polirovka_13.png",
         images: ["/images/polirovka/polirovka_13.png"],
-        description: {
-            uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.",
-            ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."
-        },
+        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
         size: "—",
-        features: [{
-            uz: "Detailing va kuzov parvarishi uchun",
-            ru: "Для детейлинга и ухода за кузовом"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -1406,15 +1286,9 @@ export const products: Product[] = [
         category: 'polirovka',
         image: "/images/polirovka/polirovka_14.png",
         images: ["/images/polirovka/polirovka_14.png"],
-        description: {
-            uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.",
-            ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."
-        },
+        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
         size: "—",
-        features: [{
-            uz: "Detailing va kuzov parvarishi uchun",
-            ru: "Для детейлинга и ухода за кузовом"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -1425,15 +1299,9 @@ export const products: Product[] = [
         category: 'polirovka',
         image: "/images/polirovka/polirovka_15.png",
         images: ["/images/polirovka/polirovka_15.png"],
-        description: {
-            uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.",
-            ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."
-        },
+        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
         size: "—",
-        features: [{
-            uz: "Detailing va kuzov parvarishi uchun",
-            ru: "Для детейлинга и ухода за кузовом"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -1444,15 +1312,9 @@ export const products: Product[] = [
         category: 'polirovka',
         image: "/images/polirovka/polirovka_16.png",
         images: ["/images/polirovka/polirovka_16.png"],
-        description: {
-            uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.",
-            ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."
-        },
+        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
         size: "—",
-        features: [{
-            uz: "Detailing va kuzov parvarishi uchun",
-            ru: "Для детейлинга и ухода за кузовом"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -1463,15 +1325,9 @@ export const products: Product[] = [
         category: 'polirovka',
         image: "/images/polirovka/polirovka_17.png",
         images: ["/images/polirovka/polirovka_17.png"],
-        description: {
-            uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.",
-            ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."
-        },
+        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
         size: "—",
-        features: [{
-            uz: "Detailing va kuzov parvarishi uchun",
-            ru: "Для детейлинга и ухода за кузовом"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -1482,15 +1338,9 @@ export const products: Product[] = [
         category: 'polirovka',
         image: "/images/polirovka/polirovka_18.png",
         images: ["/images/polirovka/polirovka_18.png"],
-        description: {
-            uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.",
-            ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."
-        },
+        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
         size: "—",
-        features: [{
-            uz: "Detailing va kuzov parvarishi uchun",
-            ru: "Для детейлинга и ухода за кузовом"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -1501,15 +1351,9 @@ export const products: Product[] = [
         category: 'polirovka',
         image: "/images/polirovka/polirovka_19.png",
         images: ["/images/polirovka/polirovka_19.png"],
-        description: {
-            uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.",
-            ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."
-        },
+        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
         size: "—",
-        features: [{
-            uz: "Detailing va kuzov parvarishi uchun",
-            ru: "Для детейлинга и ухода за кузовом"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -1520,15 +1364,9 @@ export const products: Product[] = [
         category: 'polirovka',
         image: "/images/polirovka/polirovka_20.png",
         images: ["/images/polirovka/polirovka_20.png"],
-        description: {
-            uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.",
-            ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."
-        },
+        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
         size: "—",
-        features: [{
-            uz: "Detailing va kuzov parvarishi uchun",
-            ru: "Для детейлинга и ухода за кузовом"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -1538,16 +1376,10 @@ export const products: Product[] = [
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_21.png",
-        images: ["/images/polirovka/polirovka_21.png", "/images/polirovka/polirovka_21_1.png"],
-        description: {
-            uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.",
-            ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."
-        },
+        images: ["/images/polirovka/polirovka_21.png","/images/polirovka/polirovka_21_1.png"],
+        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
         size: "—",
-        features: [{
-            uz: "Detailing va kuzov parvarishi uchun",
-            ru: "Для детейлинга и ухода за кузовом"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -1558,15 +1390,9 @@ export const products: Product[] = [
         category: 'polirovka',
         image: "/images/polirovka/polirovka_22.png",
         images: ["/images/polirovka/polirovka_22.png"],
-        description: {
-            uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.",
-            ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."
-        },
+        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
         size: "—",
-        features: [{
-            uz: "Detailing va kuzov parvarishi uchun",
-            ru: "Для детейлинга и ухода за кузовом"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -1577,15 +1403,9 @@ export const products: Product[] = [
         category: 'polirovka',
         image: "/images/polirovka/polirovka_23.png",
         images: ["/images/polirovka/polirovka_23.png"],
-        description: {
-            uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.",
-            ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."
-        },
+        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
         size: "—",
-        features: [{
-            uz: "Detailing va kuzov parvarishi uchun",
-            ru: "Для детейлинга и ухода за кузовом"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -1596,15 +1416,9 @@ export const products: Product[] = [
         category: 'polirovka',
         image: "/images/polirovka/polirovka_24.png",
         images: ["/images/polirovka/polirovka_24.png"],
-        description: {
-            uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.",
-            ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."
-        },
+        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
         size: "—",
-        features: [{
-            uz: "Detailing va kuzov parvarishi uchun",
-            ru: "Для детейлинга и ухода за кузовом"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -1615,15 +1429,9 @@ export const products: Product[] = [
         category: 'polirovka',
         image: "/images/polirovka/polirovka_26.png",
         images: ["/images/polirovka/polirovka_26.png"],
-        description: {
-            uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.",
-            ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."
-        },
+        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
         size: "—",
-        features: [{
-            uz: "Detailing va kuzov parvarishi uchun",
-            ru: "Для детейлинга и ухода за кузовом"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -1634,15 +1442,9 @@ export const products: Product[] = [
         category: 'polirovka',
         image: "/images/polirovka/polirovka_27.png",
         images: ["/images/polirovka/polirovka_27.png"],
-        description: {
-            uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.",
-            ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."
-        },
+        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
         size: "—",
-        features: [{
-            uz: "Detailing va kuzov parvarishi uchun",
-            ru: "Для детейлинга и ухода за кузовом"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -1653,15 +1455,9 @@ export const products: Product[] = [
         category: 'polirovka',
         image: "/images/polirovka/polirovka_28.png",
         images: ["/images/polirovka/polirovka_28.png"],
-        description: {
-            uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.",
-            ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."
-        },
+        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
         size: "—",
-        features: [{
-            uz: "Detailing va kuzov parvarishi uchun",
-            ru: "Для детейлинга и ухода за кузовом"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -1672,15 +1468,9 @@ export const products: Product[] = [
         category: 'polirovka',
         image: "/images/polirovka/polirovka_29.png",
         images: ["/images/polirovka/polirovka_29.png"],
-        description: {
-            uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.",
-            ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."
-        },
+        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
         size: "—",
-        features: [{
-            uz: "Detailing va kuzov parvarishi uchun",
-            ru: "Для детейлинга и ухода за кузовом"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -1691,15 +1481,9 @@ export const products: Product[] = [
         category: 'polirovka',
         image: "/images/polirovka/polirovka_30.png",
         images: ["/images/polirovka/polirovka_30.png"],
-        description: {
-            uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.",
-            ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."
-        },
+        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
         size: "—",
-        features: [{
-            uz: "Detailing va kuzov parvarishi uchun",
-            ru: "Для детейлинга и ухода за кузовом"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -1710,15 +1494,9 @@ export const products: Product[] = [
         category: 'polirovka',
         image: "/images/polirovka/polirovka_31.png",
         images: ["/images/polirovka/polirovka_31.png"],
-        description: {
-            uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.",
-            ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."
-        },
+        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
         size: "—",
-        features: [{
-            uz: "Detailing va kuzov parvarishi uchun",
-            ru: "Для детейлинга и ухода за кузовом"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -1729,15 +1507,9 @@ export const products: Product[] = [
         category: 'polirovka',
         image: "/images/polirovka/polirovka_32.png",
         images: ["/images/polirovka/polirovka_32.png"],
-        description: {
-            uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.",
-            ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."
-        },
+        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
         size: "—",
-        features: [{
-            uz: "Detailing va kuzov parvarishi uchun",
-            ru: "Для детейлинга и ухода за кузовом"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -1748,15 +1520,9 @@ export const products: Product[] = [
         category: 'polirovka',
         image: "/images/polirovka/polirovka_33.png",
         images: ["/images/polirovka/polirovka_33.png"],
-        description: {
-            uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.",
-            ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."
-        },
+        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
         size: "—",
-        features: [{
-            uz: "Detailing va kuzov parvarishi uchun",
-            ru: "Для детейлинга и ухода за кузовом"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -1767,15 +1533,9 @@ export const products: Product[] = [
         category: 'polirovka',
         image: "/images/polirovka/polirovka_34.png",
         images: ["/images/polirovka/polirovka_34.png"],
-        description: {
-            uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.",
-            ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."
-        },
+        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
         size: "—",
-        features: [{
-            uz: "Detailing va kuzov parvarishi uchun",
-            ru: "Для детейлинга и ухода за кузовом"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -1786,15 +1546,9 @@ export const products: Product[] = [
         category: 'polirovka',
         image: "/images/polirovka/polirovka_35.png",
         images: ["/images/polirovka/polirovka_35.png"],
-        description: {
-            uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.",
-            ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."
-        },
+        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
         size: "—",
-        features: [{
-            uz: "Detailing va kuzov parvarishi uchun",
-            ru: "Для детейлинга и ухода за кузовом"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -1805,15 +1559,9 @@ export const products: Product[] = [
         category: 'polirovka',
         image: "/images/polirovka/polirovka_36.png",
         images: ["/images/polirovka/polirovka_36.png"],
-        description: {
-            uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.",
-            ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."
-        },
+        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
         size: "—",
-        features: [{
-            uz: "Detailing va kuzov parvarishi uchun",
-            ru: "Для детейлинга и ухода за кузовом"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -1824,15 +1572,9 @@ export const products: Product[] = [
         category: 'polirovka',
         image: "/images/polirovka/polirovka_37.png",
         images: ["/images/polirovka/polirovka_37.png"],
-        description: {
-            uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.",
-            ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."
-        },
+        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
         size: "—",
-        features: [{
-            uz: "Detailing va kuzov parvarishi uchun",
-            ru: "Для детейлинга и ухода за кузовом"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -1842,16 +1584,10 @@ export const products: Product[] = [
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_38.png",
-        images: ["/images/polirovka/polirovka_38.png", "/images/polirovka/polirovka_38_1.png"],
-        description: {
-            uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.",
-            ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."
-        },
+        images: ["/images/polirovka/polirovka_38.png","/images/polirovka/polirovka_38_1.png"],
+        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
         size: "—",
-        features: [{
-            uz: "Detailing va kuzov parvarishi uchun",
-            ru: "Для детейлинга и ухода за кузовом"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -1862,15 +1598,9 @@ export const products: Product[] = [
         category: 'polirovka',
         image: "/images/polirovka/polirovka_39.png",
         images: ["/images/polirovka/polirovka_39.png"],
-        description: {
-            uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.",
-            ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."
-        },
+        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
         size: "—",
-        features: [{
-            uz: "Detailing va kuzov parvarishi uchun",
-            ru: "Для детейлинга и ухода за кузовом"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -1881,15 +1611,9 @@ export const products: Product[] = [
         category: 'polirovka',
         image: "/images/polirovka/polirovka_40.png",
         images: ["/images/polirovka/polirovka_40.png"],
-        description: {
-            uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.",
-            ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."
-        },
+        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
         size: "—",
-        features: [{
-            uz: "Detailing va kuzov parvarishi uchun",
-            ru: "Для детейлинга и ухода за кузовом"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -1900,15 +1624,9 @@ export const products: Product[] = [
         category: 'polirovka',
         image: "/images/polirovka/polirovka_41.png",
         images: ["/images/polirovka/polirovka_41.png"],
-        description: {
-            uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.",
-            ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."
-        },
+        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
         size: "—",
-        features: [{
-            uz: "Detailing va kuzov parvarishi uchun",
-            ru: "Для детейлинга и ухода за кузовом"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -1919,15 +1637,9 @@ export const products: Product[] = [
         category: 'polirovka',
         image: "/images/polirovka/polirovka_42.png",
         images: ["/images/polirovka/polirovka_42.png"],
-        description: {
-            uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.",
-            ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."
-        },
+        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
         size: "—",
-        features: [{
-            uz: "Detailing va kuzov parvarishi uchun",
-            ru: "Для детейлинга и ухода за кузовом"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -1938,15 +1650,9 @@ export const products: Product[] = [
         category: 'polirovka',
         image: "/images/polirovka/polirovka_43.png",
         images: ["/images/polirovka/polirovka_43.png"],
-        description: {
-            uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.",
-            ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."
-        },
+        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
         size: "—",
-        features: [{
-            uz: "Detailing va kuzov parvarishi uchun",
-            ru: "Для детейлинга и ухода за кузовом"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -1957,15 +1663,9 @@ export const products: Product[] = [
         category: 'polirovka',
         image: "/images/polirovka/polirovka_44.png",
         images: ["/images/polirovka/polirovka_44.png"],
-        description: {
-            uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.",
-            ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."
-        },
+        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
         size: "—",
-        features: [{
-            uz: "Detailing va kuzov parvarishi uchun",
-            ru: "Для детейлинга и ухода за кузовом"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -1976,15 +1676,9 @@ export const products: Product[] = [
         category: 'polirovka',
         image: "/images/polirovka/polirovka_45.png",
         images: ["/images/polirovka/polirovka_45.png"],
-        description: {
-            uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.",
-            ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."
-        },
+        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
         size: "—",
-        features: [{
-            uz: "Detailing va kuzov parvarishi uchun",
-            ru: "Для детейлинга и ухода за кузовом"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -1995,15 +1689,9 @@ export const products: Product[] = [
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_1.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_1.png"],
-        description: {
-            uz: "Avtomobil saloni uchun zamonaviy va uzoq muddatli xushbo‘y hid tarqatuvchi.",
-            ru: "Современный автомобильный ароматизатор с длительным распространением аромата."
-        },
+        description: {uz: "Avtomobil saloni uchun zamonaviy va uzoq muddatli xushbo‘y hid tarqatuvchi.", ru: "Современный автомобильный ароматизатор с длительным распространением аромата."},
         size: "—",
-        features: [{
-            uz: "Avtomobil saloni va aksessuarlari uchun",
-            ru: "Для салона автомобиля и аксессуаров"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: true,
         isNew: true
     },
@@ -2014,15 +1702,9 @@ export const products: Product[] = [
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_2.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_2.png"],
-        description: {
-            uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."
-        },
+        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
         size: "—",
-        features: [{
-            uz: "Avtomobil saloni va aksessuarlari uchun",
-            ru: "Для салона автомобиля и аксессуаров"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -2033,15 +1715,9 @@ export const products: Product[] = [
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_3.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_3.png"],
-        description: {
-            uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."
-        },
+        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
         size: "—",
-        features: [{
-            uz: "Avtomobil saloni va aksessuarlari uchun",
-            ru: "Для салона автомобиля и аксессуаров"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -2052,15 +1728,9 @@ export const products: Product[] = [
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_4.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_4.png"],
-        description: {
-            uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."
-        },
+        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
         size: "—",
-        features: [{
-            uz: "Avtomobil saloni va aksessuarlari uchun",
-            ru: "Для салона автомобиля и аксессуаров"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -2071,15 +1741,9 @@ export const products: Product[] = [
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_5.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_5.png"],
-        description: {
-            uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."
-        },
+        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
         size: "—",
-        features: [{
-            uz: "Avtomobil saloni va aksessuarlari uchun",
-            ru: "Для салона автомобиля и аксессуаров"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -2090,15 +1754,9 @@ export const products: Product[] = [
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_6.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_6.png"],
-        description: {
-            uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."
-        },
+        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
         size: "—",
-        features: [{
-            uz: "Avtomobil saloni va aksessuarlari uchun",
-            ru: "Для салона автомобиля и аксессуаров"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -2109,15 +1767,9 @@ export const products: Product[] = [
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_7.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_7.png"],
-        description: {
-            uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."
-        },
+        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
         size: "—",
-        features: [{
-            uz: "Avtomobil saloni va aksessuarlari uchun",
-            ru: "Для салона автомобиля и аксессуаров"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -2128,15 +1780,9 @@ export const products: Product[] = [
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_8.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_8.png"],
-        description: {
-            uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."
-        },
+        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
         size: "—",
-        features: [{
-            uz: "Avtomobil saloni va aksessuarlari uchun",
-            ru: "Для салона автомобиля и аксессуаров"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -2147,15 +1793,9 @@ export const products: Product[] = [
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_9.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_9.png"],
-        description: {
-            uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."
-        },
+        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
         size: "—",
-        features: [{
-            uz: "Avtomobil saloni va aksessuarlari uchun",
-            ru: "Для салона автомобиля и аксессуаров"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -2166,15 +1806,9 @@ export const products: Product[] = [
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_10.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_10.png"],
-        description: {
-            uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."
-        },
+        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
         size: "—",
-        features: [{
-            uz: "Avtomobil saloni va aksessuarlari uchun",
-            ru: "Для салона автомобиля и аксессуаров"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -2184,16 +1818,10 @@ export const products: Product[] = [
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_11.png",
-        images: ["/images/shotka_aksesuarlar/aksesuar_11.png", "/images/shotka_aksesuarlar/aksesuar_11_1.png"],
-        description: {
-            uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."
-        },
+        images: ["/images/shotka_aksesuarlar/aksesuar_11.png","/images/shotka_aksesuarlar/aksesuar_11_1.png"],
+        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
         size: "—",
-        features: [{
-            uz: "Avtomobil saloni va aksessuarlari uchun",
-            ru: "Для салона автомобиля и аксессуаров"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -2204,15 +1832,9 @@ export const products: Product[] = [
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_12.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_12.png"],
-        description: {
-            uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."
-        },
+        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
         size: "—",
-        features: [{
-            uz: "Avtomobil saloni va aksessuarlari uchun",
-            ru: "Для салона автомобиля и аксессуаров"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -2223,15 +1845,9 @@ export const products: Product[] = [
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_13.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_13.png"],
-        description: {
-            uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."
-        },
+        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
         size: "—",
-        features: [{
-            uz: "Avtomobil saloni va aksessuarlari uchun",
-            ru: "Для салона автомобиля и аксессуаров"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -2242,15 +1858,9 @@ export const products: Product[] = [
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_14.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_14.png"],
-        description: {
-            uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."
-        },
+        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
         size: "—",
-        features: [{
-            uz: "Avtomobil saloni va aksessuarlari uchun",
-            ru: "Для салона автомобиля и аксессуаров"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -2261,15 +1871,9 @@ export const products: Product[] = [
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_15.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_15.png"],
-        description: {
-            uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."
-        },
+        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
         size: "—",
-        features: [{
-            uz: "Avtomobil saloni va aksessuarlari uchun",
-            ru: "Для салона автомобиля и аксессуаров"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -2280,15 +1884,9 @@ export const products: Product[] = [
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_16.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_16.png"],
-        description: {
-            uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."
-        },
+        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
         size: "—",
-        features: [{
-            uz: "Avtomobil saloni va aksessuarlari uchun",
-            ru: "Для салона автомобиля и аксессуаров"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -2299,15 +1897,9 @@ export const products: Product[] = [
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_17.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_17.png"],
-        description: {
-            uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."
-        },
+        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
         size: "—",
-        features: [{
-            uz: "Avtomobil saloni va aksessuarlari uchun",
-            ru: "Для салона автомобиля и аксессуаров"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -2318,15 +1910,9 @@ export const products: Product[] = [
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_18.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_18.png"],
-        description: {
-            uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."
-        },
+        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
         size: "—",
-        features: [{
-            uz: "Avtomobil saloni va aksessuarlari uchun",
-            ru: "Для салона автомобиля и аксессуаров"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -2337,15 +1923,9 @@ export const products: Product[] = [
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_19.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_19.png"],
-        description: {
-            uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."
-        },
+        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
         size: "—",
-        features: [{
-            uz: "Avtomobil saloni va aksessuarlari uchun",
-            ru: "Для салона автомобиля и аксессуаров"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -2356,15 +1936,9 @@ export const products: Product[] = [
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_20.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_20.png"],
-        description: {
-            uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."
-        },
+        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
         size: "—",
-        features: [{
-            uz: "Avtomobil saloni va aksessuarlari uchun",
-            ru: "Для салона автомобиля и аксессуаров"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -2375,15 +1949,9 @@ export const products: Product[] = [
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_21.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_21.png"],
-        description: {
-            uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."
-        },
+        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
         size: "—",
-        features: [{
-            uz: "Avtomobil saloni va aksessuarlari uchun",
-            ru: "Для салона автомобиля и аксессуаров"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -2394,15 +1962,9 @@ export const products: Product[] = [
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_22.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_22.png"],
-        description: {
-            uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."
-        },
+        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
         size: "—",
-        features: [{
-            uz: "Avtomobil saloni va aksessuarlari uchun",
-            ru: "Для салона автомобиля и аксессуаров"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -2413,15 +1975,9 @@ export const products: Product[] = [
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_23.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_23.png"],
-        description: {
-            uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."
-        },
+        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
         size: "—",
-        features: [{
-            uz: "Avtomobil saloni va aksessuarlari uchun",
-            ru: "Для салона автомобиля и аксессуаров"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -2432,15 +1988,9 @@ export const products: Product[] = [
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_24.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_24.png"],
-        description: {
-            uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."
-        },
+        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
         size: "—",
-        features: [{
-            uz: "Avtomobil saloni va aksessuarlari uchun",
-            ru: "Для салона автомобиля и аксессуаров"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -2451,15 +2001,9 @@ export const products: Product[] = [
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_25.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_25.png"],
-        description: {
-            uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."
-        },
+        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
         size: "—",
-        features: [{
-            uz: "Avtomobil saloni va aksessuarlari uchun",
-            ru: "Для салона автомобиля и аксессуаров"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -2470,15 +2014,9 @@ export const products: Product[] = [
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_26.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_26.png"],
-        description: {
-            uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."
-        },
+        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
         size: "—",
-        features: [{
-            uz: "Avtomobil saloni va aksessuarlari uchun",
-            ru: "Для салона автомобиля и аксессуаров"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -2489,15 +2027,9 @@ export const products: Product[] = [
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_27.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_27.png"],
-        description: {
-            uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."
-        },
+        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
         size: "—",
-        features: [{
-            uz: "Avtomobil saloni va aksessuarlari uchun",
-            ru: "Для салона автомобиля и аксессуаров"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -2508,15 +2040,9 @@ export const products: Product[] = [
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_28.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_28.png"],
-        description: {
-            uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."
-        },
+        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
         size: "—",
-        features: [{
-            uz: "Avtomobil saloni va aksessuarlari uchun",
-            ru: "Для салона автомобиля и аксессуаров"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -2527,15 +2053,9 @@ export const products: Product[] = [
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_29.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_29.png"],
-        description: {
-            uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."
-        },
+        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
         size: "—",
-        features: [{
-            uz: "Avtomobil saloni va aksessuarlari uchun",
-            ru: "Для салона автомобиля и аксессуаров"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -2546,15 +2066,9 @@ export const products: Product[] = [
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_30.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_30.png"],
-        description: {
-            uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."
-        },
+        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
         size: "—",
-        features: [{
-            uz: "Avtomobil saloni va aksessuarlari uchun",
-            ru: "Для салона автомобиля и аксессуаров"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -2565,15 +2079,9 @@ export const products: Product[] = [
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_31.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_31.png"],
-        description: {
-            uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."
-        },
+        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
         size: "—",
-        features: [{
-            uz: "Avtomobil saloni va aksessuarlari uchun",
-            ru: "Для салона автомобиля и аксессуаров"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -2584,15 +2092,9 @@ export const products: Product[] = [
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_32.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_32.png"],
-        description: {
-            uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."
-        },
+        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
         size: "—",
-        features: [{
-            uz: "Avtomobil saloni va aksessuarlari uchun",
-            ru: "Для салона автомобиля и аксессуаров"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -2603,15 +2105,9 @@ export const products: Product[] = [
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_33.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_33.png"],
-        description: {
-            uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."
-        },
+        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
         size: "—",
-        features: [{
-            uz: "Avtomobil saloni va aksessuarlari uchun",
-            ru: "Для салона автомобиля и аксессуаров"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -2622,15 +2118,9 @@ export const products: Product[] = [
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_34.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_34.png"],
-        description: {
-            uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."
-        },
+        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
         size: "—",
-        features: [{
-            uz: "Avtomobil saloni va aksessuarlari uchun",
-            ru: "Для салона автомобиля и аксессуаров"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -2641,15 +2131,9 @@ export const products: Product[] = [
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_35.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_35.png"],
-        description: {
-            uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."
-        },
+        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
         size: "—",
-        features: [{
-            uz: "Avtomobil saloni va aksessuarlari uchun",
-            ru: "Для салона автомобиля и аксессуаров"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -2660,15 +2144,9 @@ export const products: Product[] = [
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_36.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_36.png"],
-        description: {
-            uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."
-        },
+        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
         size: "—",
-        features: [{
-            uz: "Avtomobil saloni va aksessuarlari uchun",
-            ru: "Для салона автомобиля и аксессуаров"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -2679,15 +2157,9 @@ export const products: Product[] = [
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_38.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_38.png"],
-        description: {
-            uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."
-        },
+        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
         size: "—",
-        features: [{
-            uz: "Avtomobil saloni va aksessuarlari uchun",
-            ru: "Для салона автомобиля и аксессуаров"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -2698,15 +2170,9 @@ export const products: Product[] = [
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_39.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_39.png"],
-        description: {
-            uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."
-        },
+        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
         size: "—",
-        features: [{
-            uz: "Avtomobil saloni va aksessuarlari uchun",
-            ru: "Для салона автомобиля и аксессуаров"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -2717,15 +2183,9 @@ export const products: Product[] = [
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_40.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_40.png"],
-        description: {
-            uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."
-        },
+        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
         size: "—",
-        features: [{
-            uz: "Avtomobil saloni va aksessuarlari uchun",
-            ru: "Для салона автомобиля и аксессуаров"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     },
@@ -2736,15 +2196,9 @@ export const products: Product[] = [
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_41.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_41.png"],
-        description: {
-            uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."
-        },
+        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
         size: "—",
-        features: [{
-            uz: "Avtomobil saloni va aksessuarlari uchun",
-            ru: "Для салона автомобиля и аксессуаров"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
         featured: false,
         isNew: true
     }
