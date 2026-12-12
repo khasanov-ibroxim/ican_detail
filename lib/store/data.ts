@@ -52,7 +52,19 @@ export const categories = [
         image: ceramic
     },
 ];
-export const brands = ['SONAX', "Meguiar’s", 'MOTUL', '3M', 'LIQUI MOLY', 'BOSCH', 'Koch Chemie', 'RUPES', 'iCan Detail'];
+export const brands = [
+    'iCan Detail',
+    'MACWAG',
+    'SPACE COSMETICS',
+    'CARPRO',
+    'SDI',
+    'DELI',
+    'TAJIMA',
+    'WILLSON',
+    'POLYMER',
+    'KDS',
+    'Reliable',
+];
 export const brandSlug = (brand: string) => brand.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/-$/, '');
 export const products: Product[] = [
 
@@ -1212,7 +1224,7 @@ export const products: Product[] = [
             uz: "Headlight Renovation — Fara tiklovchi vosita",
             ru: "Headlight Renovation — Средство для восстановления фар"
         },
-        brand: 'iCan Professional',
+        brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_70.png",
         images: ["/images/autoximiya/autoximiya_70.png"],
@@ -2429,7 +2441,7 @@ export const products: Product[] = [
     },
 
 
-        {
+    {
             id: 'ican-mikrofibra-1',
             name: { uz: 'Premium Dryer mikrofibra sochiq — ko‘k', ru: 'Микрофибровое полотенце Premium Dryer — синее' },
             brand: 'iCan Detail',
@@ -2446,7 +2458,7 @@ export const products: Product[] = [
             featured: false,
             isNew: true
         },
-        {
+    {
             id: 'ican-mikrofibra-2',
             name: { uz: 'Wash Mitt — jigarrang', ru: 'Wash Mitt — коричневая' },
             brand: 'iCan Detail',
@@ -2463,7 +2475,7 @@ export const products: Product[] = [
             featured: false,
             isNew: true
         },
-        {
+    {
             id: 'ican-mikrofibra-3',
             name: { uz: 'Premium Dryer mikrofibra sochiq — binafsha', ru: 'Микрофибровое полотенце Premium Dryer — фиолетовое' },
             brand: 'iCan Detail',
@@ -2480,7 +2492,7 @@ export const products: Product[] = [
             featured: false,
             isNew: true
         },
-        {
+    {
             id: 'ican-mikrofibra-4',
             name: { uz: 'Wash Mitt — moviy', ru: 'Wash Mitt — бирюзовая' },
             brand: 'iCan Detail',
@@ -2497,7 +2509,7 @@ export const products: Product[] = [
             featured: false,
             isNew: true
         },
-        {
+    {
             id: 'ican-mikrofibra-5',
             name: { uz: 'Wash Mitt — oq-ko‘k', ru: 'Wash Mitt — бело-синяя' },
             brand: 'iCan Detail',
@@ -2514,7 +2526,7 @@ export const products: Product[] = [
             featured: false,
             isNew: true
         },
-        {
+    {
             id: 'ican-mikrofibra-6',
             name: { uz: 'Premium Dryer mikrofibra sochiq — qora', ru: 'Микрофибровое полотенце Premium Dryer — чёрное' },
             brand: 'iCan Detail',
@@ -2531,7 +2543,7 @@ export const products: Product[] = [
             featured: false,
             isNew: true
         },
-        {
+    {
             id: 'ican-mikrofibra-7',
             name: { uz: 'Wash Mitt — ko‘k', ru: 'Wash Mitt — синяя' },
             brand: 'iCan Detail',
@@ -2548,7 +2560,7 @@ export const products: Product[] = [
             featured: false,
             isNew: true
         },
-        {
+    {
             id: 'ican-mikrofibra-8',
             name: { uz: 'Mikrofibra tozalash aplikatori', ru: 'Микрофибровый аппликатор' },
             brand: 'iCan Detail',
@@ -2565,7 +2577,7 @@ export const products: Product[] = [
             featured: false,
             isNew: true
         },
-        {
+    {
             id: 'ican-mikrofibra-9',
             name: { uz: 'Mikrofibra salfetka — oq', ru: 'Микрофибровая салфетка — белая' },
             brand: 'iCan Detail',
@@ -2582,7 +2594,7 @@ export const products: Product[] = [
             featured: false,
             isNew: true
         },
-        {
+    {
             id: 'ican-mikrofibra-10',
             name: { uz: 'Mikrofibra yuvish gubkasi — ko‘k', ru: 'Микрофибровая губка для мойки — синяя' },
             brand: 'iCan Detail',
@@ -2599,8 +2611,7 @@ export const products: Product[] = [
             featured: false,
             isNew: true
         },
-
-            {
+    {
                 id: 'ican-mikrofibra-11',
                 name: {
                     uz: 'Glass Towel — Oyna sochiq',
@@ -2623,7 +2634,7 @@ export const products: Product[] = [
                 featured: false,
                 isNew: true
             },
-                {
+    {
                     id: 'ican-mikrofibra-12',
                     name: {
                         uz: 'Tire Shine Applicator — Shina gubkasi',
@@ -2646,7 +2657,7 @@ export const products: Product[] = [
                     featured: false,
                     isNew: true
                 },
-                {
+    {
                     id: 'ican-mikrofibra-13',
                     name: {
                         uz: 'Fleece Towel — Mikrofiber sochiq',
@@ -2669,7 +2680,7 @@ export const products: Product[] = [
                     featured: false,
                     isNew: true
                 },
-                {
+    {
                     id: 'ican-mikrofibra-14',
                     name: {
                         uz: 'Tire Shine Applicator — Shina aplikatori',
@@ -2760,7 +2771,7 @@ export const products: Product[] = [
         featured: false,
         isNew: true
     },
-                {
+    {
                     id: 'ican-mikrofibra-17',
                     name: {
                         uz: 'Applicator Gubka',
@@ -2783,8 +2794,6 @@ export const products: Product[] = [
                     featured: false,
                     isNew: true
                 }
-
-
 ];
 
 export function filterProducts(list: Product[], query = '', category = '', brand = '', sort = 'popular') {
