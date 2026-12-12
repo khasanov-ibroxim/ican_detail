@@ -24,13 +24,13 @@ export const categories = [
         slug: 'avtokimyo',
         name: {uz: 'Avtokimyo', ru: 'Автохимия'},
         description: {uz: 'Mukammal tozalik va himoya', ru: 'Безупречная чистота и защита'},
-        image: shampoo
+        image: '/images/autoximiya/autoximiya_1.png'
     },
     {
         slug: 'shotkalar',
         name: {uz: 'Shotkalar va aksessuarlar', ru: 'Щётки и аксессуары'},
         description: {uz: 'Har bir detalga e’tibor', ru: 'Внимание к каждой детали'},
-        image: brushes
+        image: '/images/shotka_aksesuarlar/aksesuar_1.png'
     },
     {
         slug: 'tuning',
@@ -40,9 +40,9 @@ export const categories = [
     },
     {
         slug: 'polirovka',
-        name: {uz: 'Polirovka uskunalari', ru: 'Полировальные машины'},
+        name: {uz: 'Polirovka va aplikatorlar', ru: 'Полировка и аппликаторы'},
         description: {uz: 'Professional natija uchun', ru: 'Для профессионального результата'},
-        image: polisher
+        image: '/images/polirovka/polirovka_1.png'
     },
     {
         slug: 'mikrofibra',
