@@ -12,6 +12,7 @@ export type Product = {
     brand: string;
     category: string;
     image: string;
+    images?: string[];
     description: LocalText;
     size: string;
     featured: boolean;
@@ -58,8 +59,7 @@ export const categories = [
 export const brands = ['SONAX', "Meguiar’s", 'MOTUL', '3M', 'LIQUI MOLY', 'BOSCH', 'Koch Chemie', 'RUPES', 'iCan Detail'];
 export const brandSlug = (brand: string) => brand.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/-$/, '');
 export const products: Product[] = [
-
-    {
+{
         id: 'sonax-gloss-shampoo',
         name: 'SONAX Gloss Shampoo',
         brand: 'SONAX',
@@ -150,6 +150,7 @@ export const products: Product[] = [
         featured: false,
         isNew: true
     },
+
 ];
 
 export function filterProducts(list: Product[], query = '', category = '', brand = '', sort = 'popular') {
