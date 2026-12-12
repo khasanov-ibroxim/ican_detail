@@ -330,7 +330,7 @@ export const products: Product[] = [
     {
         id: 'ican-avtokimyo-11',
         name: {uz: "Fiber Shampoo — Mikrofibra shampuni", ru: "Fiber Shampoo — Шампунь для микрофибры"},
-        brand: 'iCan',
+        brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_11.png",
         images: ["/images/autoximiya/autoximiya_11.png"],
@@ -432,7 +432,7 @@ export const products: Product[] = [
     {
         id: 'ican-avtokimyo-16',
         name: {uz: "Solar Film Adhesive Remover", ru: "Solar Film Adhesive Remover"},
-        brand: 'iCan Professional',
+        brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_16.png",
         images: ["/images/autoximiya/autoximiya_16.png"],
@@ -1037,99 +1037,213 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-62',
-        name: {uz: "Avtokimyo #62", ru: "Автохимия №62"},
+        name: {
+            uz: 'FOAM DISPENSER — Ko‘pik dozatori',
+            ru: 'FOAM DISPENSER — Пенный дозатор'
+        },
         brand: 'iCan Detail',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_62.png",
         images: ["/images/autoximiya/autoximiya_62.png"],
         description: {
-            uz: "Avtokimyo turkumidagi mahsulot. Aniq xususiyatlar va qo‘llash tartibi mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории автохимии. Точные характеристики и способ применения следует уточнять по информации на упаковке."
+            uz: "Avtokimyo vositalaridan mayin va zich ko‘pik hosil qilish uchun mo‘ljallangan, qayta ishlatiladigan ko‘pik dozatori. Qulay nasos mexanizmi va shaffof korpusga ega.",
+            ru: "Многоразовый пенный дозатор для создания мягкой и плотной пены из средств автохимии. Оснащён удобным насосным механизмом и прозрачным корпусом."
         },
-        size: "—",
-        features: [{
-            uz: "Avtomobil yuzalarini parvarishlash uchun",
-            ru: "Для ухода за поверхностями автомобиля"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        size: "175 ml",
+        features: [
+            {
+                uz: "Mayin va zich ko‘pik hosil qiladi",
+                ru: "Создаёт мягкую и плотную пену"
+            },
+            {
+                uz: "Qulay va silliq bosish mexanizmi",
+                ru: "Удобный и плавный механизм нажатия"
+            },
+            {
+                uz: "Mustahkam va sifatli korpus",
+                ru: "Прочный и качественный корпус"
+            },
+            {
+                uz: "Qayta ishlatish mumkin",
+                ru: "Многоразовое использование"
+            }
+        ],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-avtokimyo-65',
-        name: {uz: "Avtokimyo #65", ru: "Автохимия №65"},
-        brand: 'iCan Detail',
+        name: {
+            uz: 'M440 — Yakuniy polirovka pastasi',
+            ru: 'M440 — Финишная полировальная паста'
+        },
+        brand: 'MACWAG',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_65.png",
         images: ["/images/autoximiya/autoximiya_65.png"],
         description: {
-            uz: "Avtokimyo turkumidagi mahsulot. Aniq xususiyatlar va qo‘llash tartibi mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории автохимии. Точные характеристики и способ применения следует уточнять по информации на упаковке."
+            uz: "Avtomobil bo‘yoq qoplamasiga yakuniy ishlov berish uchun mo‘ljallangan yuqori samarali polirovka pastasi. Chuqur tirnalish izlarini kamaytirib, silliq va yaltiroq sirt hosil qiladi.",
+            ru: "Высокоэффективная финишная полировальная паста для обработки лакокрасочного покрытия автомобиля. Уменьшает следы глубоких царапин и создаёт гладкую блестящую поверхность."
         },
         size: "—",
-        features: [{
-            uz: "Avtomobil yuzalarini parvarishlash uchun",
-            ru: "Для ухода за поверхностями автомобиля"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
-        featured: false,
+        features: [
+            {
+                uz: "Chuqur tirnalish izlarini bartaraf etadi",
+                ru: "Устраняет следы глубоких царапин"
+            },
+            {
+                uz: "Silliq va yaltiroq sirt hosil qiladi",
+                ru: "Создаёт гладкую и блестящую поверхность"
+            },
+            {
+                uz: "Bo‘yoq qatlamiga xavfsiz",
+                ru: "Безопасна для лакокрасочного покрытия"
+            },
+            {
+                uz: "Silikonsiz formula",
+                ru: "Формула без силикона"
+            }
+        ],
+        featured: true,
         isNew: true
     },
     {
         id: 'ican-avtokimyo-67',
-        name: {uz: "Avtokimyo #67", ru: "Автохимия №67"},
-        brand: 'iCan Detail',
+        name: {
+            uz: 'SPECTRUM — Konditsioner effektli tozalagich',
+            ru: 'SPECTRUM — Очиститель с кондиционирующим эффектом'
+        },
+        brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_67.png",
         images: ["/images/autoximiya/autoximiya_67.png"],
         description: {
-            uz: "Avtokimyo turkumidagi mahsulot. Aniq xususiyatlar va qo‘llash tartibi mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории автохимии. Точные характеристики и способ применения следует уточнять по информации на упаковке."
+            uz: "Avtomobil yuzalarini tozalash uchun mo‘ljallangan, konditsioner effektiga ega kimyoviy tozalagich.",
+            ru: "Химический очиститель для автомобильных поверхностей с кондиционирующим эффектом."
         },
-        size: "—",
-        features: [{
-            uz: "Avtomobil yuzalarini parvarishlash uchun",
-            ru: "Для ухода за поверхностями автомобиля"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
-        featured: false,
+        size: "500 ml",
+        features: [
+            {
+                uz: "Konditsioner effektiga ega",
+                ru: "Обладает кондиционирующим эффектом"
+            },
+            {
+                uz: "Avtomobil yuzalarini tozalash uchun",
+                ru: "Для очистки автомобильных поверхностей"
+            }
+        ],
+        featured: true,
         isNew: true
     },
     {
         id: 'ican-avtokimyo-68',
-        name: {uz: "Avtokimyo #68", ru: "Автохимия №68"},
-        brand: 'iCan Detail',
+        name: {
+            uz: 'PULSAR — Polimerli keramik sprey',
+            ru: 'PULSAR — Полимерный керамический спрей'
+        },
+        brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_68.png",
-        images: ["/images/autoximiya/autoximiya_68.png", "/images/autoximiya/autoximiya_68_1.png"],
+        images: [
+            "/images/autoximiya/autoximiya_68.png",
+            "/images/autoximiya/autoximiya_68_1.png"
+        ],
         description: {
-            uz: "Avtokimyo turkumidagi mahsulot. Aniq xususiyatlar va qo‘llash tartibi mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории автохимии. Точные характеристики и способ применения следует уточнять по информации на упаковке."
+            uz: "Avtomobil kuzovini himoyalash va unga chuqur yaltiroqlik berish uchun mo‘ljallangan polimerli keramik sprey. Kuchli gidrofob effekt hosil qilib, yuzani uzoq muddat himoya qilishga yordam beradi.",
+            ru: "Полимерный керамический спрей для защиты кузова автомобиля и придания ему глубокого блеска. Создаёт выраженный гидрофобный эффект и обеспечивает длительную защиту поверхности."
         },
-        size: "—",
-        features: [{
-            uz: "Avtomobil yuzalarini parvarishlash uchun",
-            ru: "Для ухода за поверхностями автомобиля"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
-        featured: false,
+        size: "500 ml",
+        features: [
+            {
+                uz: "Kuzovni himoya qiladi",
+                ru: "Защищает кузов автомобиля"
+            },
+            {
+                uz: "Kuchli gidrofob effekt",
+                ru: "Сильный гидрофобный эффект"
+            },
+            {
+                uz: "Chuqur yaltiroqlik beradi",
+                ru: "Придаёт глубокий блеск"
+            },
+            {
+                uz: "Uzoq muddatli himoya",
+                ru: "Длительная защита"
+            }
+        ],
+        featured: true,
         isNew: true
     },
     {
         id: 'ican-avtokimyo-69',
-        name: {uz: "Avtokimyo #69", ru: "Автохимия №69"},
-        brand: 'iCan Detail',
+        name: {
+            uz: 'VENUS — Qo‘lda yuvish uchun kislotali shampun',
+            ru: 'VENUS — Кислотный шампунь для ручной мойки'
+        },
+        brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
         image: "/images/autoximiya/autoximiya_69.png",
         images: ["/images/autoximiya/autoximiya_69.png"],
         description: {
-            uz: "Avtokimyo turkumidagi mahsulot. Aniq xususiyatlar va qo‘llash tartibi mahsulot qadoqidagi ma’lumot asosida belgilanadi.",
-            ru: "Товар из категории автохимии. Точные характеристики и способ применения следует уточнять по информации на упаковке."
+            uz: "Avtomobil kuzovini qo‘lda yuvish uchun mo‘ljallangan kislotali shampun. Avtomobilni yuvish jarayonida foydalaniladi.",
+            ru: "Кислотный шампунь, предназначенный для ручной мойки кузова автомобиля."
         },
-        size: "—",
-        features: [{
-            uz: "Avtomobil yuzalarini parvarishlash uchun",
-            ru: "Для ухода за поверхностями автомобиля"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        size: "500 ml",
+        features: [
+            {
+                uz: "Qo‘lda yuvish uchun mo‘ljallangan",
+                ru: "Предназначен для ручной мойки"
+            },
+            {
+                uz: "Kislotali tarkib",
+                ru: "Кислотный состав"
+            },
+            {
+                uz: "Avtomobil kuzovini yuvish uchun",
+                ru: "Для мойки кузова автомобиля"
+            }
+        ],
+        featured: true,
+        isNew: true
+    },
+    {
+        id: 'ican-avtokimyo-70',
+        name: {
+            uz: "Headlight Renovation — Fara tiklovchi vosita",
+            ru: "Headlight Renovation — Средство для восстановления фар"
+        },
+        brand: 'iCan Professional',
+        category: 'avtokimyo',
+        image: "/images/autoximiya/autoximiya_70.png",
+        images: ["/images/autoximiya/autoximiya_70.png"],
+        description: {
+            uz: "Avtomobil va mototsikl faralarini tiklash uchun maxsus vosita. Xiralashgan va sarg‘aygan faralarning tiniqligi hamda yaltiroqligini tiklashga yordam beradi. 150 ml.",
+            ru: "Специальное средство для восстановления автомобильных и мотоциклетных фар. Помогает вернуть прозрачность и блеск помутневшим и пожелтевшим фарам. Объём — 150 мл."
+        },
+        size: "150 ml",
+        features: [
+            {
+                uz: "Faralarning tiniqligi va yaltiroqligini tiklaydi",
+                ru: "Восстанавливает прозрачность и блеск фар"
+            },
+            {
+                uz: "Sarg‘aygan qatlamni ketkazishga yordam beradi",
+                ru: "Помогает удалить пожелтение"
+            },
+            {
+                uz: "Uzoq muddatli natija",
+                ru: "Долговременный результат"
+            },
+            {
+                uz: "Avtomobil va mototsikllar uchun mos",
+                ru: "Подходит для автомобилей и мотоциклов"
+            }
+        ],
         featured: false,
         isNew: true
     },
+
+
     {
         id: 'ican-polirovka-01',
         name: {uz: "Applicator Gubka", ru: "Applicator Gubka"},
@@ -2163,19 +2277,7 @@ export const products: Product[] = [
         featured: false,
         isNew: true
     },
-    {
-        id: 'ican-shotkalar-39',
-        name: {uz: "Shotkalar va aksessuarlar #39", ru: "Щётки и аксессуары №39"},
-        brand: 'iCan Detail',
-        category: 'shotkalar',
-        image: "/images/shotka_aksesuarlar/aksesuar_39.png",
-        images: ["/images/shotka_aksesuarlar/aksesuar_39.png"],
-        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
-        size: "—",
-        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
-        featured: false,
-        isNew: true
-    },
+
     {
         id: 'ican-shotkalar-40',
         name: {uz: "Shotkalar va aksessuarlar #40", ru: "Щётки и аксессуары №40"},
