@@ -1,11 +1,9 @@
-import React from 'react';
+import {InfoView} from '@/components/store/info-view';
+import {pageHead} from '@/lib/store/data';
 
-const Page = () => {
-    return (
-        <div>
-            
-        </div>
-    );
-};
+export const metadata = pageHead('Aloqa', 'iCan Detail bilan bog‘lanish: telefon, email, manzil va ish vaqti.');
 
-export default Page;
+export default async function Page({searchParams}: {searchParams: Promise<{product?: string}>}) {
+    const params = await searchParams;
+    return <InfoView kind="contact" inquiry={params.product} />;
+}
