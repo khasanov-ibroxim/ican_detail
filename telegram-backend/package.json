@@ -1,0 +1,12 @@
+{
+  "name": "ican-detail-telegram-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Private Telegram delivery endpoint for the ICAN DETAIL contact form",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
