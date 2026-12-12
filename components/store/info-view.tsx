@@ -85,6 +85,7 @@ export function InfoView({kind,inquiry}: { kind: 'about' | 'delivery' | 'faq' | 
                 <form className="contact-form" onSubmit={async (event) => {
                     event.preventDefault();
                     if (contactSubmitting) return;
+                    const formElement = event.currentTarget;
                     setContactSubmitting(true);
                     setContactStatus(null);
                     const data = new FormData(event.currentTarget);
@@ -105,7 +106,7 @@ export function InfoView({kind,inquiry}: { kind: 'about' | 'delivery' | 'faq' | 
                             body: JSON.stringify(payload)
                         });
                         if (!response.ok) throw new Error('Request failed');
-                        event.currentTarget.reset();
+                        formElement.reset();
                         setContactStatus('success');
                     } catch {
                         setContactStatus('error');
