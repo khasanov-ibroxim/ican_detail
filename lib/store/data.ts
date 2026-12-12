@@ -41,7 +41,7 @@ export const categories = [
     },
     {
         slug: 'mikrofibra',
-        name: {uz: 'Mikrofibra va salfetkalar', ru: 'Микрофибра и салфетки'},
+        name: {uz: 'Mikrofibra va Gubkalar', ru: 'Микрофибра и Губкы'},
         description: {uz: 'Yumshoq va ehtiyotkor parvarish', ru: 'Мягкий и бережный уход'},
         image: microfiber
     },
@@ -1245,1065 +1245,1362 @@ export const products: Product[] = [
 
 
     {
-        id: 'ican-polirovka-01',
-        name: {uz: "Applicator Gubka", ru: "Applicator Gubka"},
-        brand: 'iCan Detail',
-        category: 'polirovka',
-        image: "/images/polirovka/polirovka_1.png",
-        images: ["/images/polirovka/polirovka_1.png"],
-        description: {
-            uz: "Plenka va kuzov yuzalariga vaks, sealant va keramika surtish uchun yumshoq aplikator gubka.",
-            ru: "Мягкий аппликатор для нанесения воска, силанта и керамики на плёнку и кузов."
-        },
-        size: "—",
-        features: [{
-            uz: "Detailing va kuzov parvarishi uchun",
-            ru: "Для детейлинга и ухода за кузовом"
-        }, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
-        featured: true,
-        isNew: true
-    },
-    {
         id: 'ican-polirovka-03',
-        name: {uz: "WILLSON PRX Super — qattiq karnauba voskasi", ru: "WILLSON PRX Super — твёрдый карнаубский воск"},
+        name: {
+            uz: 'WILLSON PRX Super — qattiq karnauba voskasi',
+            ru: 'WILLSON PRX Super — твёрдый карнаубский воск'
+        },
         brand: 'WILLSON',
         category: 'polirovka',
-        image: "/images/polirovka/polirovka_3.png",
-        images: ["/images/polirovka/polirovka_3.png"],
-        description: {uz: "Avtomobil kuzoviga yaltiroq ko‘rinish berish va himoya qatlamini hosil qilish uchun qattiq karnauba voskasi.", ru: "Твёрдый карнаубский воск для придания кузову блеска и создания защитного слоя."},
-        size: "—",
-        features: [{uz: "Chuqur yaltiroqlik", ru: "Глубокий блеск"}, {uz: "Suv va kirni qaytarishga yordam beradi", ru: "Помогает отталкивать воду и загрязнения"}],
+        image: '/images/polirovka/polirovka_3.png',
+        images: ['/images/polirovka/polirovka_3.png'],
+        description: {
+            uz: 'Avtomobil kuzoviga chuqur yaltiroqlik berish va himoya qatlamini hosil qilish uchun qattiq karnauba voskasi.',
+            ru: 'Твёрдый карнаубский воск для придания кузову глубокого блеска и создания защитного слоя.'
+        },
+        size: '—',
+        features: [
+            { uz: 'Chuqur va oynadek yaltiroqlik', ru: 'Глубокий зеркальный блеск' },
+            { uz: 'Suv va kirni qaytarishga yordam beradi', ru: 'Помогает отталкивать воду и грязь' },
+            { uz: 'Karnauba asosidagi vosk', ru: 'Воск на основе карнаубы' }
+        ],
         featured: true,
         isNew: true
     },
     {
         id: 'ican-polirovka-04',
-        name: {uz: "POLYMER Gold — qattiq avto mum, qora idish", ru: "POLYMER Gold — твёрдый автомобильный воск, чёрная банка"},
+        name: {
+            uz: 'POLYMER Gold — qora idishdagi qattiq avto mum',
+            ru: 'POLYMER Gold — твёрдый воск в чёрной банке'
+        },
         brand: 'POLYMER',
         category: 'polirovka',
-        image: "/images/polirovka/polirovka_4.png",
-        images: ["/images/polirovka/polirovka_4.png"],
-        description: {uz: "Avtomobil kuzovini parvarishlash, yaltiroqlik va suvni qaytaruvchi himoya xususiyatlari uchun qattiq avto mum.", ru: "Твёрдый автомобильный воск для ухода за кузовом, блеска и водоотталкивающего эффекта."},
-        size: "—",
-        features: [{uz: "Yorqin yaltiroqlik", ru: "Яркий блеск"}, {uz: "Kuzovni himoyalashga yordam beradi", ru: "Помогает защищать кузов"}],
+        image: '/images/polirovka/polirovka_4.png',
+        images: ['/images/polirovka/polirovka_4.png'],
+        description: {
+            uz: 'Avtomobil kuzoviga yaltiroqlik berish va suvni qaytaruvchi himoya xususiyatini ta’minlash uchun qattiq avto mum.',
+            ru: 'Твёрдый автомобильный воск для придания блеска и водоотталкивающей защиты кузова.'
+        },
+        size: '—',
+        features: [
+            { uz: 'Yorqin yaltiroqlik', ru: 'Яркий блеск' },
+            { uz: 'Uzoq muddatli himoya', ru: 'Длительная защита' },
+            { uz: 'Suv va kirni itaradi', ru: 'Отталкивает воду и грязь' }
+        ],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-polirovka-05',
-        name: {uz: "POLYMER Gold — qattiq avto mum, kumush idish", ru: "POLYMER Gold — твёрдый автомобильный воск, серебристая банка"},
+        name: {
+            uz: 'POLYMER Gold — kumush idishdagi qattiq avto mum',
+            ru: 'POLYMER Gold — твёрдый воск в серебристой банке'
+        },
         brand: 'POLYMER',
         category: 'polirovka',
-        image: "/images/polirovka/polirovka_5.png",
-        images: ["/images/polirovka/polirovka_5.png"],
-        description: {uz: "Avtomobil kuzovini parvarishlash, yaltiroqlik va suvni qaytaruvchi himoya xususiyatlari uchun qattiq avto mum.", ru: "Твёрдый автомобильный воск для ухода за кузовом, блеска и водоотталкивающего эффекта."},
-        size: "—",
-        features: [{uz: "Yorqin yaltiroqlik", ru: "Яркий блеск"}, {uz: "Kuzovni himoyalashga yordam beradi", ru: "Помогает защищать кузов"}],
+        image: '/images/polirovka/polirovka_5.png',
+        images: ['/images/polirovka/polirovka_5.png'],
+        description: {
+            uz: 'Avtomobil kuzovini parvarishlash, yaltiroqlik berish va himoya qilish uchun qattiq avto mum.',
+            ru: 'Твёрдый автомобильный воск для ухода за кузовом, придания блеска и защиты.'
+        },
+        size: '—',
+        features: [
+            { uz: 'Chuqur yaltiroqlik', ru: 'Глубокий блеск' },
+            { uz: 'Suvni qaytaruvchi xususiyat', ru: 'Водоотталкивающий эффект' },
+            { uz: 'Kuzov himoyasi', ru: 'Защита кузова' }
+        ],
         featured: false,
         isNew: true
     },
-    {
-        id: 'ican-polirovka-06',
-        name: {uz: "Drum Cap Adapter", ru: "Адаптер крышки канистры"},
-        brand: 'iCan Detail',
-        category: 'polirovka',
-        image: "/images/polirovka/polirovka_6.png",
-        images: ["/images/polirovka/polirovka_6.png"],
-        description: {uz: "Katta hajmdagi kanistralar uchun qopqoq-adapter. Mahsulot idish og‘zi bilan mosligini tekshirib tanlang.", ru: "Адаптер-крышка для канистр большого объёма. Перед выбором проверьте совместимость с горловиной ёмкости."},
-        size: "—",
-        features: [{uz: "Katta kanistralar uchun", ru: "Для больших канистр"}, {uz: "Oqishning oldini olishga mo‘ljallangan", ru: "Предназначен для предотвращения протекания"}],
-        featured: false,
-        isNew: true
-    },
-    {
-        id: 'ican-polirovka-07',
-        name: {uz: "PROLINE K361 — almashtiriladigan tig‘lar", ru: "PROLINE K361 — сменные лезвия"},
-        brand: 'PROLINE',
-        category: 'polirovka',
-        image: "/images/polirovka/polirovka_7.jpg",
-        images: ["/images/polirovka/polirovka_7.jpg"],
-        description: {uz: "K361 rusumli kesuvchi asbob uchun almashtiriladigan tig‘lar to‘plami. Qadoqdagi ma’lumot bilan tanishing.", ru: "Комплект сменных лезвий для режущего инструмента модели K361. Ознакомьтесь с информацией на упаковке."},
-        size: "100 dona",
-        features: [{uz: "K361 modeli uchun", ru: "Для модели K361"}, {uz: "Qadoqda 100 dona", ru: "100 штук в упаковке"}],
-        featured: false,
-        isNew: true
-    },
+
+
     {
         id: 'ican-polirovka-08',
-        name: {uz: "TAJIMA CBE-K10 — tig‘lar to‘plami", ru: "TAJIMA CBE-K10 — комплект лезвий"},
+        name: {
+            uz: 'TAJIMA CBE-K10 — tig‘lar to‘plami',
+            ru: 'TAJIMA CBE-K10 — комплект лезвий'
+        },
         brand: 'TAJIMA',
         category: 'polirovka',
-        image: "/images/polirovka/polirovka_8.png",
-        images: ["/images/polirovka/polirovka_8.png"],
-        description: {uz: "TAJIMA CBE-K10 rusumli kesuvchi asbob uchun almashtiriladigan tig‘lar to‘plami.", ru: "Комплект сменных лезвий для режущего инструмента TAJIMA CBE-K10."},
-        size: "10 dona",
-        features: [{uz: "TAJIMA CBE-K10 modeli", ru: "Модель TAJIMA CBE-K10"}, {uz: "Qadoqda 10 dona", ru: "10 штук в упаковке"}],
+        image: '/images/polirovka/polirovka_8.png',
+        images: ['/images/polirovka/polirovka_8.png'],
+        description: {
+            uz: 'TAJIMA CBE-K10 rusumli kesuvchi asbob uchun maxsus almashtiriladigan tig‘lar.',
+            ru: 'Сменные лезвия для режущего инструмента TAJIMA CBE-K10.'
+        },
+        size: '10 dona',
+        features: [
+            { uz: '9 mm o‘lcham', ru: 'Размер 9 мм' },
+            { uz: '30° tig‘ burchagi', ru: 'Угол лезвия 30°' },
+            { uz: 'Qadoqda 10 dona', ru: '10 штук в упаковке' }
+        ],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-polirovka-09',
-        name: {uz: "Detailing Tool Set — 4 dona", ru: "Набор инструментов для детейлинга — 4 шт."},
+        name: {
+            uz: 'Detailing Tool Set — 4 dona asbob',
+            ru: 'Detailing Tool Set — набор из 4 инструментов'
+        },
         brand: 'iCan Detail',
         category: 'polirovka',
-        image: "/images/polirovka/polirovka_9.png",
-        images: ["/images/polirovka/polirovka_9.png"],
-        description: {uz: "PPF va plyonka ishlari uchun mo‘ljallangan to‘rtta detailing asbobidan iborat to‘plam.", ru: "Набор из четырёх инструментов для работ с PPF и плёнкой."},
-        size: "4 dona",
-        features: [{uz: "4 ta asbob", ru: "4 инструмента"}, {uz: "Aniq va qulay ishlash uchun", ru: "Для точной и удобной работы"}],
+        image: '/images/polirovka/polirovka_9.png',
+        images: ['/images/polirovka/polirovka_9.png'],
+        description: {
+            uz: 'PPF va avtomobil plyonkalari bilan ishlash uchun to‘rtta maxsus detailing asbobidan iborat to‘plam.',
+            ru: 'Набор из четырёх специальных инструментов для работы с PPF и автомобильными плёнками.'
+        },
+        size: '4 dona',
+        features: [
+            { uz: '4 xil asbob', ru: '4 разных инструмента' },
+            { uz: 'PPF va plyonka ishlari uchun', ru: 'Для работы с PPF и плёнками' },
+            { uz: 'Aniq ishlov berish', ru: 'Точная обработка' }
+        ],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-polirovka-10',
-        name: {uz: "PPF Spatula Set — 3 dona", ru: "Набор шпателей PPF — 3 шт."},
+        name: {
+            uz: 'PPF Spatula Set — 3 dona',
+            ru: 'PPF Spatula Set — 3 шпателя'
+        },
         brand: 'iCan Detail',
         category: 'polirovka',
-        image: "/images/polirovka/polirovka_10.png",
-        images: ["/images/polirovka/polirovka_10.png"],
-        description: {uz: "PPF plyonkasini o‘rnatish va tekislash ishlari uchun turli o‘lchamdagi uchta spatula to‘plami.", ru: "Набор из трёх шпателей разных размеров для установки и разглаживания PPF-плёнки."},
-        size: "3 dona",
-        features: [{uz: "3 xil o‘lcham", ru: "3 разных размера"}, {uz: "Egiluvchan material", ru: "Гибкий материал"}],
+        image: '/images/polirovka/polirovka_10.png',
+        images: ['/images/polirovka/polirovka_10.png'],
+        description: {
+            uz: 'PPF plyonkasini o‘rnatish va tekislash uchun uch xil o‘lchamdagi spatulalar to‘plami.',
+            ru: 'Набор из трёх шпателей разных размеров для установки и разглаживания PPF-плёнки.'
+        },
+        size: '3 dona',
+        features: [
+            { uz: '3 xil o‘lcham', ru: '3 разных размера' },
+            { uz: 'Egiluvchan material', ru: 'Гибкий материал' },
+            { uz: 'PPF o‘rnatish uchun', ru: 'Для установки PPF' }
+        ],
         featured: true,
         isNew: true
     },
     {
         id: 'ican-polirovka-11',
-        name: {uz: "Gazli gorelka", ru: "Газовая горелка"},
+        name: {
+            uz: 'Gazli gorelka — iCan Detail',
+            ru: 'Газовая горелка — iCan Detail'
+        },
         brand: 'iCan Detail',
         category: 'polirovka',
-        image: "/images/polirovka/polirovka_11.png",
-        images: ["/images/polirovka/polirovka_11.png"],
-        description: {uz: "Gaz bilan to‘ldiriladigan ixcham gorelka. Mahsulotni faqat ishlab chiqaruvchi ko‘rsatmasi va tegishli xavfsizlik talablariga muvofiq ishlatish lozim.", ru: "Компактная заправляемая газовая горелка. Использовать только согласно инструкции производителя и требованиям безопасности."},
-        size: "—",
-        features: [{uz: "Gaz bilan to‘ldiriladi", ru: "Заправляется газом"}, {uz: "Ixcham korpus", ru: "Компактный корпус"}],
+        image: '/images/polirovka/polirovka_11.png',
+        images: ['/images/polirovka/polirovka_11.png'],
+        description: {
+            uz: 'Detailing va PPF ishlari uchun gaz bilan to‘ldiriladigan ixcham gorelka.',
+            ru: 'Компактная газовая горелка для детейлинга и работ с PPF.'
+        },
+        size: '—',
+        features: [
+            { uz: 'Gaz bilan to‘ldiriladi', ru: 'Заправляется газом' },
+            { uz: 'Olov quvvatini sozlash', ru: 'Регулировка мощности пламени' },
+            { uz: 'Ixcham dizayn', ru: 'Компактный дизайн' }
+        ],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-polirovka-13',
-        name: {uz: "Polirovka #13", ru: "Полировка №13"},
+        name: {
+            uz: 'COB Working Light — LED ishchi chiroq',
+            ru: 'COB Working Light — светодиодный рабочий фонарь'
+        },
         brand: 'iCan Detail',
         category: 'polirovka',
-        image: "/images/polirovka/polirovka_13.png",
-        images: ["/images/polirovka/polirovka_13.png"],
-        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
-        size: "—",
-        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
-        featured: false,
+        image: '/images/polirovka/polirovka_13.png',
+        images: ['/images/polirovka/polirovka_13.png'],
+        description: {
+            uz: 'Avtomobil detailing va texnik ishlarida foydalanish uchun kuchli COB LED ishchi chiroq.',
+            ru: 'Мощный рабочий COB LED-фонарь для детейлинга и технических работ.'
+        },
+        size: '—',
+        features: [
+            { uz: 'Kuchli COB yorug‘lik', ru: 'Яркий COB-свет' },
+            { uz: 'USB orqali qayta zaryadlanadi', ru: 'Перезаряжается через USB' },
+            { uz: 'Ikki xil yoritish rejimi', ru: 'Два режима освещения' },
+            { uz: 'Qulay tayanch', ru: 'Удобная подставка' },
+            { uz: 'Mustahkam korpus', ru: 'Прочный корпус' }
+        ],
+        featured: true,
         isNew: true
     },
     {
         id: 'ican-polirovka-14',
-        name: {uz: "Polirovka #14", ru: "Полировка №14"},
+        name: { uz: "PPF uchun dastali rakel", ru: "Ракель с ручкой для PPF" },
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_14.png",
         images: ["/images/polirovka/polirovka_14.png"],
-        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
+        description: {
+            uz: "PPF va avtomobil plyonkalarini o‘rnatish hamda yuzalarni tekislash uchun dastali plastik rakel.",
+            ru: "Пластиковый ракель с ручкой для установки PPF и автомобильных плёнок, а также разглаживания поверхностей."
+        },
         size: "—",
-        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [
+            { uz: "Qulay dastali konstruksiya", ru: "Удобная конструкция с ручкой" },
+            { uz: "Plyonka o‘rnatish uchun", ru: "Для установки плёнки" }
+        ],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-polirovka-15',
-        name: {uz: "Polirovka #15", ru: "Полировка №15"},
+        name: { uz: "Plastik rakel", ru: "Пластиковый ракель" },
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_15.png",
         images: ["/images/polirovka/polirovka_15.png"],
-        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
+        description: {
+            uz: "Avtomobil plyonkalari va PPF materiallarini tekislash uchun plastik rakel.",
+            ru: "Пластиковый ракель для разглаживания автомобильных и PPF-плёнок."
+        },
         size: "—",
-        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [
+            { uz: "Plastik korpus", ru: "Пластиковый корпус" },
+            { uz: "Plyonka bilan ishlash uchun", ru: "Для работы с плёнкой" }
+        ],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-polirovka-16',
-        name: {uz: "Polirovka #16", ru: "Полировка №16"},
+        name: { uz: "Maskalovchi sariq lenta", ru: "Жёлтая малярная лента" },
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_16.png",
         images: ["/images/polirovka/polirovka_16.png"],
-        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
+        description: {
+            uz: "Avtomobil detailing va plyonka o‘rnatish jarayonlarida yuzalarni vaqtincha ajratish va himoyalash uchun lenta.",
+            ru: "Лента для временного разделения и защиты поверхностей при детейлинге и установке плёнки."
+        },
         size: "—",
-        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
-        featured: false,
-        isNew: true
-    },
-    {
-        id: 'ican-polirovka-17',
-        name: {uz: "Polirovka #17", ru: "Полировка №17"},
-        brand: 'iCan Detail',
-        category: 'polirovka',
-        image: "/images/polirovka/polirovka_17.png",
-        images: ["/images/polirovka/polirovka_17.png"],
-        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
-        size: "—",
-        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
-        featured: false,
-        isNew: true
-    },
-    {
-        id: 'ican-polirovka-18',
-        name: {uz: "Polirovka #18", ru: "Полировка №18"},
-        brand: 'iCan Detail',
-        category: 'polirovka',
-        image: "/images/polirovka/polirovka_18.png",
-        images: ["/images/polirovka/polirovka_18.png"],
-        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
-        size: "—",
-        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [
+            { uz: "Maskalash ishlari uchun", ru: "Для малярных работ" },
+            { uz: "Detailing jarayonida foydalanish uchun", ru: "Для использования при детейлинге" }
+        ],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-polirovka-19',
-        name: {uz: "Polirovka #19", ru: "Полировка №19"},
+        name: { uz: "Metall ushlagichli qirg‘ich", ru: "Скребок с металлической ручкой" },
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_19.png",
         images: ["/images/polirovka/polirovka_19.png"],
-        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
+        description: {
+            uz: "Avtomobil plyonkalari bilan ishlash va yuzalarni tozalash uchun metall ushlagichli qirg‘ich.",
+            ru: "Скребок с металлической ручкой для работы с автомобильными плёнками и очистки поверхностей."
+        },
         size: "—",
-        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
-        featured: false,
-        isNew: true
-    },
-    {
-        id: 'ican-polirovka-20',
-        name: {uz: "Polirovka #20", ru: "Полировка №20"},
-        brand: 'iCan Detail',
-        category: 'polirovka',
-        image: "/images/polirovka/polirovka_20.png",
-        images: ["/images/polirovka/polirovka_20.png"],
-        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
-        size: "—",
-        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [
+            { uz: "Metall konstruksiya", ru: "Металлическая конструкция" },
+            { uz: "Qulay ushlagich", ru: "Удобная ручка" }
+        ],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-polirovka-21',
-        name: {uz: "Polirovka #21", ru: "Полировка №21"},
+        name: { uz: "PPF ustalari uchun asboblar sumkasi", ru: "Сумка для инструментов PPF-мастера" },
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_21.png",
         images: ["/images/polirovka/polirovka_21.png","/images/polirovka/polirovka_21_1.png"],
-        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
+        description: {
+            uz: "PPF va avtomobil detailing ustalari uchun rakel, tig‘ va boshqa ish qurollarini saqlashga mo‘ljallangan ko‘p bo‘limli sumka.",
+            ru: "Многосекционная сумка для хранения ракелей, лезвий и других инструментов мастера PPF и автомобильного детейлинга."
+        },
         size: "—",
-        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [
+            { uz: "Bir nechta saqlash bo‘limlari", ru: "Несколько отделений для хранения" },
+            { uz: "Asboblarni tartibli saqlash", ru: "Удобное хранение инструментов" }
+        ],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-polirovka-22',
-        name: {uz: "Polirovka #22", ru: "Полировка №22"},
-        brand: 'iCan Detail',
+        name: { uz: "SDI K361 — kesuvchi tig‘lar", ru: "SDI K361 — сменные лезвия" },
+        brand: 'SDI',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_22.png",
         images: ["/images/polirovka/polirovka_22.png"],
-        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
-        size: "—",
-        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        description: {
+            uz: "SDI K361 modelidagi 9 mm segmentli almashtiriladigan kesuvchi tig‘lar. Qadoqda 100 dona.",
+            ru: "Сменные сегментированные лезвия SDI K361 шириной 9 мм. В упаковке 100 штук."
+        },
+        size: "9 mm · 100 dona",
+        features: [
+            { uz: "9 mm standart o‘lcham", ru: "Стандартный размер 9 мм" },
+            { uz: "Segmentli tig‘lar", ru: "Сегментированные лезвия" },
+            { uz: "100 dona qadoq", ru: "Упаковка 100 штук" }
+        ],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-polirovka-23',
-        name: {uz: "Polirovka #23", ru: "Полировка №23"},
+        name: { uz: "Sariq PPF rakeli", ru: "Жёлтый ракель для PPF" },
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_23.png",
         images: ["/images/polirovka/polirovka_23.png"],
-        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
+        description: {
+            uz: "PPF va avtomobil himoya plyonkalarini o‘rnatishda suv va havo pufakchalarini chiqarish uchun yumshoq qirrali rakel.",
+            ru: "Ракель с мягким краем для удаления воды и воздушных пузырей при установке PPF и защитных автомобильных плёнок."
+        },
         size: "—",
-        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [
+            { uz: "Yumshoq ishchi qism", ru: "Мягкая рабочая часть" },
+            { uz: "Plyonkani tekislash uchun", ru: "Для разглаживания плёнки" }
+        ],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-polirovka-24',
-        name: {uz: "Polirovka #24", ru: "Полировка №24"},
+        name: { uz: "PPF magnit ushlagich", ru: "Магнитный держатель для PPF" },
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_24.png",
         images: ["/images/polirovka/polirovka_24.png"],
-        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
+        description: {
+            uz: "PPF va vinil plyonkalarni o‘rnatish jarayonida plyonkani kerakli holatda ushlab turish uchun magnitli moslama.",
+            ru: "Магнитное приспособление для фиксации PPF и виниловой плёнки в нужном положении при установке."
+        },
         size: "—",
-        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [
+            { uz: "Kuchli magnit", ru: "Мощный магнит" },
+            { uz: "Plyonkani mahkamlash uchun", ru: "Для фиксации плёнки" },
+            { uz: "Qayta foydalanish mumkin", ru: "Многоразовое использование" }
+        ],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-polirovka-26',
-        name: {uz: "Polirovka #26", ru: "Полировка №26"},
+        name: { uz: "Oq-ko‘k plastik rakel", ru: "Бело-синий пластиковый ракель" },
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_26.png",
         images: ["/images/polirovka/polirovka_26.png"],
-        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
+        description: {
+            uz: "Avtomobil plyonkalarini o‘rnatish va tekislash uchun ergonomik shakldagi plastik rakel.",
+            ru: "Пластиковый ракель эргономичной формы для установки и разглаживания автомобильных плёнок."
+        },
         size: "—",
-        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [
+            { uz: "Ergonomik shakl", ru: "Эргономичная форма" },
+            { uz: "Plastik korpus", ru: "Пластиковый корпус" }
+        ],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-polirovka-27',
-        name: {uz: "Polirovka #27", ru: "Полировка №27"},
+        name: { uz: "PPF uchun uch dona shpatel", ru: "Набор из трёх шпателей для PPF" },
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_27.png",
         images: ["/images/polirovka/polirovka_27.png"],
-        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
-        size: "—",
-        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        description: {
+            uz: "PPF va vinil plyonkalarni o‘rnatish hamda turli yuzalarni tekislash uchun uch dona plastik shpatel to‘plami.",
+            ru: "Набор из трёх пластиковых шпателей для установки PPF и виниловых плёнок, а также разглаживания различных поверхностей."
+        },
+        size: "3 dona",
+        features: [
+            { uz: "Uch xil o‘lchamdagi shpatel", ru: "Три шпателя разных размеров" },
+            { uz: "Plyonka bilan ishlash uchun", ru: "Для работы с плёнкой" }
+        ],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-polirovka-28',
-        name: {uz: "Polirovka #28", ru: "Полировка №28"},
+        name: {
+            uz: "iCan Detail — Mixing Cup 500 ml",
+            ru: "iCan Detail — Мерный стакан 500 мл"
+        },
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_28.png",
         images: ["/images/polirovka/polirovka_28.png"],
-        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
-        size: "—",
-        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        description: {
+            uz: "Avtokimyo va detailing vositalarini aniq o‘lchash hamda aralashtirish uchun 500 ml hajmli shaffof o‘lchov stakani.",
+            ru: "Прозрачный мерный стакан объёмом 500 мл для точного измерения и смешивания автохимии и детейлинг-средств."
+        },
+        size: "500 ml",
+        features: [
+            {uz: "500 ml gacha o‘lchov shkalasi", ru: "Шкала измерения до 500 мл"},
+            {uz: "Aniq o‘lchash imkoniyati", ru: "Точное измерение"},
+            {uz: "Qayta foydalanish mumkin", ru: "Многоразовое использование"},
+            {uz: "Kimyoviy vositalarga chidamli", ru: "Устойчив к химическим средствам"}
+        ],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-polirovka-29',
-        name: {uz: "Polirovka #29", ru: "Полировка №29"},
+        name: {
+            uz: "iCan Detail — Mixing Cup 200 ml",
+            ru: "iCan Detail — Мерный стакан 200 мл"
+        },
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_29.png",
         images: ["/images/polirovka/polirovka_29.png"],
-        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
-        size: "—",
-        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        description: {
+            uz: "Detailing vositalarini kichik hajmda aniq o‘lchash va aralashtirish uchun 200 ml hajmli shaffof o‘lchov stakani.",
+            ru: "Прозрачный мерный стакан объёмом 200 мл для точного измерения и смешивания небольшого количества детейлинг-средств."
+        },
+        size: "200 ml",
+        features: [
+            {uz: "200 ml gacha o‘lchov shkalasi", ru: "Шкала измерения до 200 мл"},
+            {uz: "Aniq o‘lchash", ru: "Точное измерение"},
+            {uz: "Qayta foydalanish mumkin", ru: "Многоразовое использование"},
+            {uz: "Shaffof va qulay korpus", ru: "Прозрачный и удобный корпус"}
+        ],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-polirovka-30',
-        name: {uz: "Polirovka #30", ru: "Полировка №30"},
-        brand: 'iCan Detail',
+        name: {
+            uz: "DELI 320 — 9 mm kesuvchi pichoq",
+            ru: "DELI 320 — Нож 9 мм"
+        },
+        brand: 'DELI',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_30.png",
         images: ["/images/polirovka/polirovka_30.png"],
-        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
-        size: "—",
-        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
-        featured: false,
-        isNew: true
-    },
-    {
-        id: 'ican-polirovka-31',
-        name: {uz: "Polirovka #31", ru: "Полировка №31"},
-        brand: 'iCan Detail',
-        category: 'polirovka',
-        image: "/images/polirovka/polirovka_31.png",
-        images: ["/images/polirovka/polirovka_31.png"],
-        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
-        size: "—",
-        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
-        featured: false,
-        isNew: true
-    },
-    {
-        id: 'ican-polirovka-32',
-        name: {uz: "Polirovka #32", ru: "Полировка №32"},
-        brand: 'iCan Detail',
-        category: 'polirovka',
-        image: "/images/polirovka/polirovka_32.png",
-        images: ["/images/polirovka/polirovka_32.png"],
-        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
-        size: "—",
-        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        description: {
+            uz: "PPF, vinil va boshqa plyonkalar bilan ishlash uchun mo‘ljallangan 9 mm kesuvchi pichoq. Qulay ushlagichi va ixcham korpusi mavjud.",
+            ru: "Режущий нож шириной 9 мм для работы с PPF, винилом и другими плёнками. Оснащён удобной рукояткой и компактным корпусом."
+        },
+        size: "9 mm",
+        features: [
+            {uz: "9 mm kesuvchi tig‘", ru: "Лезвие шириной 9 мм"},
+            {uz: "Qulay ushlagich", ru: "Удобная рукоятка"},
+            {uz: "Aniq kesish uchun", ru: "Для точной резки"},
+            {uz: "Plyonka ishlari uchun mos", ru: "Подходит для работы с плёнками"}
+        ],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-polirovka-33',
-        name: {uz: "Polirovka #33", ru: "Полировка №33"},
-        brand: 'iCan Detail',
+        name: {
+            uz: "TAJIMA Endura Blade LB39H — tig‘lar",
+            ru: "TAJIMA Endura Blade LB39H — лезвия"
+        },
+        brand: 'TAJIMA',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_33.png",
         images: ["/images/polirovka/polirovka_33.png"],
-        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
-        size: "—",
-        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        description: {
+            uz: "TAJIMA LB39H Endura Blade almashtiriladigan tig‘lar to‘plami. 9 mm kenglikdagi va 30° burchakli tig‘lar.",
+            ru: "Комплект сменных лезвий TAJIMA LB39H Endura Blade. Лезвия шириной 9 мм с углом заточки 30°."
+        },
+        size: "9 mm / 10 dona",
+        features: [
+            {uz: "LB39H modeli", ru: "Модель LB39H"},
+            {uz: "9 mm kenglik", ru: "Ширина 9 мм"},
+            {uz: "30° kesish burchagi", ru: "Угол заточки 30°"},
+            {uz: "Qadoqda 10 dona", ru: "10 штук в упаковке"}
+        ],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-polirovka-34',
-        name: {uz: "Polirovka #34", ru: "Полировка №34"},
-        brand: 'iCan Detail',
+        name: {
+            uz: "Reliable — almashtiriladigan tig‘lar",
+            ru: "Reliable — сменные лезвия"
+        },
+        brand: 'Reliable',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_34.png",
         images: ["/images/polirovka/polirovka_34.png"],
-        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
-        size: "—",
-        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        description: {
+            uz: "Kesuvchi asboblar uchun yuqori uglerodli po‘latdan tayyorlangan almashtiriladigan tig‘lar to‘plami.",
+            ru: "Комплект сменных лезвий из высокоуглеродистой стали для режущих инструментов."
+        },
+        size: "10 dona",
+        features: [
+            {uz: "Yuqori uglerodli po‘lat", ru: "Высокоуглеродистая сталь"},
+            {uz: "O‘tkir kesish qirrasi", ru: "Острая режущая кромка"},
+            {uz: "10 dona tig‘", ru: "10 лезвий в комплекте"},
+            {uz: "Plyonka ishlari uchun mos", ru: "Подходит для работы с плёнками"}
+        ],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-polirovka-35',
-        name: {uz: "Polirovka #35", ru: "Полировка №35"},
-        brand: 'iCan Detail',
+        name: {
+            uz: "KDS BA-15P — Extra Sharp almashtiriladigan tig‘lar",
+            ru: "KDS BA-15P — сменные лезвия Extra Sharp"
+        },
+        brand: 'KDS',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_35.png",
         images: ["/images/polirovka/polirovka_35.png"],
-        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
-        size: "—",
-        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        description: {
+            uz: "KDS NT Cutter BA-15P uchun mo‘ljallangan o‘tkir almashtiriladigan tig‘lar to‘plami. PPF, vinil va boshqa plyonkalarni kesishda foydalaniladi.",
+            ru: "Комплект острых сменных лезвий для KDS NT Cutter BA-15P. Предназначен для резки PPF, винила и других плёнок."
+        },
+        size: "10 dona",
+        features: [
+            {uz: "KDS BA-15P modeli", ru: "Модель KDS BA-15P"},
+            {uz: "A30° kesish burchagi", ru: "Угол заточки A30°"},
+            {uz: "Extra Sharp tig‘lar", ru: "Лезвия Extra Sharp"},
+            {uz: "Qadoqda 10 dona", ru: "10 штук в упаковке"}
+        ],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-polirovka-36',
-        name: {uz: "Polirovka #36", ru: "Полировка №36"},
+        name: {
+            uz: "iCan Detail — O‘lchov metri 5 m",
+            ru: "iCan Detail — Рулетка 5 м"
+        },
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_36.png",
         images: ["/images/polirovka/polirovka_36.png"],
-        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
-        size: "—",
-        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        description: {
+            uz: "Detailing va plyonka o‘rnatish ishlarida aniq o‘lchash uchun 5 metr uzunlikdagi, 16 mm kenglikdagi o‘lchov metri.",
+            ru: "Рулетка длиной 5 метров и шириной ленты 16 мм для точных измерений при детейлинге и установке плёнок."
+        },
+        size: "5 m × 16 mm",
+        features: [
+            {uz: "5 metr uzunlik", ru: "Длина 5 метров"},
+            {uz: "16 mm lenta kengligi", ru: "Ширина ленты 16 мм"},
+            {uz: "Qulflash mexanizmi", ru: "Механизм фиксации"},
+            {uz: "Mustahkam korpus", ru: "Прочный корпус"}
+        ],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-polirovka-37',
-        name: {uz: "Polirovka #37", ru: "Полировка №37"},
-        brand: 'iCan Detail',
+        name: {
+            uz: "SDI K361 — 9 mm almashtiriladigan tig‘lar",
+            ru: "SDI K361 — сменные лезвия 9 мм"
+        },
+        brand: 'SDI',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_37.png",
         images: ["/images/polirovka/polirovka_37.png"],
-        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
-        size: "—",
-        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        description: {
+            uz: "SDI K361 kesuvchi asbobi uchun 9 mm kenglikdagi almashtiriladigan tig‘lar to‘plami.",
+            ru: "Комплект сменных лезвий шириной 9 мм для режущего инструмента SDI K361."
+        },
+        size: "9 mm / 10 dona",
+        features: [
+            {uz: "SDI K361 modeli", ru: "Модель SDI K361"},
+            {uz: "9 mm kenglik", ru: "Ширина 9 мм"},
+            {uz: "30° kesish burchagi", ru: "Угол заточки 30°"},
+            {uz: "Qadoqda 10 dona", ru: "10 штук в упаковке"}
+        ],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-polirovka-38',
-        name: {uz: "Polirovka #38", ru: "Полировка №38"},
+        name: {
+            uz: "iCan Detail — Gazli gorelka",
+            ru: "iCan Detail — Газовая горелка"
+        },
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_38.png",
         images: ["/images/polirovka/polirovka_38.png","/images/polirovka/polirovka_38_1.png"],
-        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
+        description: {
+            uz: "Detailing va PPF ishlari uchun mo‘ljallangan ixcham gazli gorelka. Olov quvvatini sozlash imkoniyatiga ega.",
+            ru: "Компактная газовая горелка для детейлинга и работ с PPF. Предусмотрена регулировка мощности пламени."
+        },
         size: "—",
-        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
-        featured: false,
-        isNew: true
-    },
-    {
-        id: 'ican-polirovka-39',
-        name: {uz: "Polirovka #39", ru: "Полировка №39"},
-        brand: 'iCan Detail',
-        category: 'polirovka',
-        image: "/images/polirovka/polirovka_39.png",
-        images: ["/images/polirovka/polirovka_39.png"],
-        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
-        size: "—",
-        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
-        featured: false,
-        isNew: true
-    },
-    {
-        id: 'ican-polirovka-40',
-        name: {uz: "Polirovka #40", ru: "Полировка №40"},
-        brand: 'iCan Detail',
-        category: 'polirovka',
-        image: "/images/polirovka/polirovka_40.png",
-        images: ["/images/polirovka/polirovka_40.png"],
-        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
-        size: "—",
-        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [
+            {uz: "Olov quvvatini sozlash", ru: "Регулировка мощности пламени"},
+            {uz: "Ixcham dizayn", ru: "Компактный дизайн"},
+            {uz: "Ergonomik korpus", ru: "Эргономичный корпус"},
+            {uz: "To‘rt xil rang", ru: "Четыре варианта цвета"}
+        ],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-polirovka-41',
-        name: {uz: "Polirovka #41", ru: "Полировка №41"},
-        brand: 'iCan Detail',
+        name: {
+            uz: "iCan Professional — Orbital polirovka mashinasi",
+            ru: "iCan Professional — Орбитальная полировальная машинка"
+        },
+        brand: 'iCan Professional',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_41.png",
         images: ["/images/polirovka/polirovka_41.png"],
-        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
+        description: {
+            uz: "Avtomobil kuzovini polirovka qilish uchun mo‘ljallangan orbital polirovka mashinasi. Ergonomik korpus va o‘zgaruvchan tezlik funksiyasiga ega.",
+            ru: "Орбитальная полировальная машинка для обработки кузова автомобиля. Оснащена эргономичным корпусом и функцией регулировки скорости."
+        },
         size: "—",
-        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
-        featured: false,
+        features: [
+            {uz: "Orbital harakat", ru: "Орбитальное движение"},
+            {uz: "Tezlikni sozlash", ru: "Регулировка скорости"},
+            {uz: "Ergonomik va yengil dizayn", ru: "Эргономичный и лёгкий дизайн"},
+            {uz: "Yuqori quvvatli polirovka", ru: "Высокая мощность полировки"}
+        ],
+        featured: true,
         isNew: true
     },
-    {
-        id: 'ican-polirovka-42',
-        name: {uz: "Polirovka #42", ru: "Полировка №42"},
-        brand: 'iCan Detail',
-        category: 'polirovka',
-        image: "/images/polirovka/polirovka_42.png",
-        images: ["/images/polirovka/polirovka_42.png"],
-        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
-        size: "—",
-        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
-        featured: false,
-        isNew: true
-    },
-    {
-        id: 'ican-polirovka-43',
-        name: {uz: "Polirovka #43", ru: "Полировка №43"},
-        brand: 'iCan Detail',
-        category: 'polirovka',
-        image: "/images/polirovka/polirovka_43.png",
-        images: ["/images/polirovka/polirovka_43.png"],
-        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
-        size: "—",
-        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
-        featured: false,
-        isNew: true
-    },
-    {
-        id: 'ican-polirovka-44',
-        name: {uz: "Polirovka #44", ru: "Полировка №44"},
-        brand: 'iCan Detail',
-        category: 'polirovka',
-        image: "/images/polirovka/polirovka_44.png",
-        images: ["/images/polirovka/polirovka_44.png"],
-        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
-        size: "—",
-        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
-        featured: false,
-        isNew: true
-    },
-    {
-        id: 'ican-polirovka-45',
-        name: {uz: "Polirovka #45", ru: "Полировка №45"},
-        brand: 'iCan Detail',
-        category: 'polirovka',
-        image: "/images/polirovka/polirovka_45.png",
-        images: ["/images/polirovka/polirovka_45.png"],
-        description: {uz: "Polirovka va detailing turkumidagi mahsulot. Aniq xususiyatlar mahsulot yorlig‘i va ishlab chiqaruvchi ko‘rsatmasiga bog‘liq.", ru: "Товар из категории полировки и детейлинга. Точные характеристики зависят от маркировки и инструкции производителя."},
-        size: "—",
-        features: [{uz: "Detailing va kuzov parvarishi uchun", ru: "Для детейлинга и ухода за кузовом"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
-        featured: false,
-        isNew: true
-    },
+
     {
         id: 'ican-shotkalar-01',
-        name: {uz: "Avtomobil Aromatizatori", ru: "Avtomobil Aromatizatori"},
+        name: {
+            uz: "Avtomobil aromatizatori — Robot",
+            ru: "Автомобильный ароматизатор — Робот"
+        },
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_1.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_1.png"],
-        description: {uz: "Avtomobil saloni uchun zamonaviy va uzoq muddatli xushbo‘y hid tarqatuvchi.", ru: "Современный автомобильный ароматизатор с длительным распространением аромата."},
+        description: {
+            uz: "Avtomobil saloni uchun zamonaviy robot dizaynidagi aromatizator. Yoqimli hidni salon bo‘ylab tarqatishga mo‘ljallangan.",
+            ru: "Автомобильный ароматизатор в современном дизайне робота. Предназначен для распространения приятного аромата в салоне."
+        },
         size: "—",
-        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [
+            { uz: "Uzoq muddatli xushbo‘y hid", ru: "Длительный приятный аромат" },
+            { uz: "Zamonaviy dizayn", ru: "Современный дизайн" },
+            { uz: "Avtomobil saloni uchun", ru: "Для автомобильного салона" },
+            { uz: "Hidni bir tekis tarqatadi", ru: "Равномерно распространяет аромат" }
+        ],
         featured: true,
         isNew: true
     },
     {
-        id: 'ican-shotkalar-02',
-        name: {uz: "Shotkalar va aksessuarlar #02", ru: "Щётки и аксессуары №02"},
-        brand: 'iCan Detail',
-        category: 'shotkalar',
-        image: "/images/shotka_aksesuarlar/aksesuar_2.png",
-        images: ["/images/shotka_aksesuarlar/aksesuar_2.png"],
-        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
-        size: "—",
-        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
-        featured: false,
-        isNew: true
-    },
-    {
-        id: 'ican-shotkalar-03',
-        name: {uz: "Shotkalar va aksessuarlar #03", ru: "Щётки и аксессуары №03"},
-        brand: 'iCan Detail',
-        category: 'shotkalar',
-        image: "/images/shotka_aksesuarlar/aksesuar_3.png",
-        images: ["/images/shotka_aksesuarlar/aksesuar_3.png"],
-        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
-        size: "—",
-        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
-        featured: false,
-        isNew: true
-    },
-    {
-        id: 'ican-shotkalar-04',
-        name: {uz: "Shotkalar va aksessuarlar #04", ru: "Щётки и аксессуары №04"},
-        brand: 'iCan Detail',
-        category: 'shotkalar',
-        image: "/images/shotka_aksesuarlar/aksesuar_4.png",
-        images: ["/images/shotka_aksesuarlar/aksesuar_4.png"],
-        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
-        size: "—",
-        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
-        featured: false,
-        isNew: true
-    },
-    {
         id: 'ican-shotkalar-05',
-        name: {uz: "Shotkalar va aksessuarlar #05", ru: "Щётки и аксессуары №05"},
+        name: {
+            uz: "Avto salon dezinfektori — Nano purkagich",
+            ru: "Дезинфектор салона — Нано-распылитель"
+        },
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_5.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_5.png"],
-        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
+        description: {
+            uz: "Avtomobil saloniga mo‘ljallangan simsiz nano purkagich. Suyuqlikni mayda tuman ko‘rinishida tarqatish uchun ishlatiladi.",
+            ru: "Беспроводной нано-распылитель для автомобильного салона. Распыляет жидкость в виде мелкодисперсного тумана."
+        },
         size: "—",
-        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [
+            { uz: "Nano purkash texnologiyasi", ru: "Технология нано-распыления" },
+            { uz: "Simsiz foydalanish", ru: "Беспроводное использование" },
+            { uz: "Qulay foydalanish", ru: "Удобство использования" },
+            { uz: "Avtomobil saloni uchun", ru: "Для автомобильного салона" }
+        ],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-shotkalar-06',
-        name: {uz: "Shotkalar va aksessuarlar #06", ru: "Щётки и аксессуары №06"},
+        name: {
+            uz: "Kuzovdagi botiqlarni chiqaruvchi vakuum pistolet",
+            ru: "Вакуумный съёмник вмятин"
+        },
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_6.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_6.png"],
-        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
+        description: {
+            uz: "Avtomobil kuzovidagi ayrim botiqlarni vakuum yordamida to‘g‘rilash uchun mo‘ljallangan maxsus moslama.",
+            ru: "Специальное приспособление для устранения некоторых вмятин на кузове автомобиля с помощью вакуума."
+        },
         size: "—",
-        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
-        featured: false,
-        isNew: true
-    },
-    {
-        id: 'ican-shotkalar-07',
-        name: {uz: "Shotkalar va aksessuarlar #07", ru: "Щётки и аксессуары №07"},
-        brand: 'iCan Detail',
-        category: 'shotkalar',
-        image: "/images/shotka_aksesuarlar/aksesuar_7.png",
-        images: ["/images/shotka_aksesuarlar/aksesuar_7.png"],
-        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
-        size: "—",
-        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
-        featured: false,
-        isNew: true
-    },
-    {
-        id: 'ican-shotkalar-08',
-        name: {uz: "Shotkalar va aksessuarlar #08", ru: "Щётки и аксессуары №08"},
-        brand: 'iCan Detail',
-        category: 'shotkalar',
-        image: "/images/shotka_aksesuarlar/aksesuar_8.png",
-        images: ["/images/shotka_aksesuarlar/aksesuar_8.png"],
-        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
-        size: "—",
-        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
-        featured: false,
-        isNew: true
-    },
-    {
-        id: 'ican-shotkalar-09',
-        name: {uz: "Shotkalar va aksessuarlar #09", ru: "Щётки и аксессуары №09"},
-        brand: 'iCan Detail',
-        category: 'shotkalar',
-        image: "/images/shotka_aksesuarlar/aksesuar_9.png",
-        images: ["/images/shotka_aksesuarlar/aksesuar_9.png"],
-        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
-        size: "—",
-        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
-        featured: false,
-        isNew: true
-    },
-    {
-        id: 'ican-shotkalar-10',
-        name: {uz: "Shotkalar va aksessuarlar #10", ru: "Щётки и аксессуары №10"},
-        brand: 'iCan Detail',
-        category: 'shotkalar',
-        image: "/images/shotka_aksesuarlar/aksesuar_10.png",
-        images: ["/images/shotka_aksesuarlar/aksesuar_10.png"],
-        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
-        size: "—",
-        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [
+            { uz: "Kuchli vakuum tortish kuchi", ru: "Мощное вакуумное сцепление" },
+            { uz: "Kuzov bilan ishlash uchun", ru: "Для работы с кузовом автомобиля" },
+            { uz: "Ixcham va qulay", ru: "Компактный и удобный" }
+        ],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-shotkalar-11',
-        name: {uz: "Shotkalar va aksessuarlar #11", ru: "Щётки и аксессуары №11"},
-        brand: 'iCan Detail',
+        name: {
+            uz: "3M Ikki tomonlama yopishqoq lenta",
+            ru: "Двусторонняя клейкая лента 3M"
+        },
+        brand: '3M',
         category: 'shotkalar',
-        image: "/images/shotka_aksesuarlar/aksesuar_11.png",
-        images: ["/images/shotka_aksesuarlar/aksesuar_11.png","/images/shotka_aksesuarlar/aksesuar_11_1.png"],
-        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
+        image: "/images/shotka_aksesuarlar/aksesuar_11_1.png",
+        images: ["/images/shotka_aksesuarlar/aksesuar_11_1.png","/images/shotka_aksesuarlar/aksesuar_11.png"],
+        description: {
+            uz: "Avtomobil detallari va turli yuzalarni mahkamlash uchun ikki tomonlama yopishqoq lenta.",
+            ru: "Двусторонняя клейкая лента для крепления автомобильных деталей и различных поверхностей."
+        },
         size: "—",
-        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [
+            { uz: "Ikki tomonlama yopishish", ru: "Двустороннее сцепление" },
+            { uz: "Mustahkam mahkamlash", ru: "Надёжная фиксация" },
+            { uz: "Avtomobil aksessuarlari uchun", ru: "Для автомобильных аксессуаров" }
+        ],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-shotkalar-12',
-        name: {uz: "Shotkalar va aksessuarlar #12", ru: "Щётки и аксессуары №12"},
+        name: {
+            uz: "Salon tozalash uchun detailing cho‘tkasi",
+            ru: "Детейлинговая щётка для салона"
+        },
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_12.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_12.png"],
-        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
+        description: {
+            uz: "Avtomobil salonidagi tor joylar, panellar va nozik yuzalarni tozalash uchun yumshoq tukli cho‘tka.",
+            ru: "Щётка с мягкой щетиной для очистки труднодоступных мест, панелей и деликатных поверхностей салона."
+        },
         size: "—",
-        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
-        featured: false,
-        isNew: true
-    },
-    {
-        id: 'ican-shotkalar-13',
-        name: {uz: "Shotkalar va aksessuarlar #13", ru: "Щётки и аксессуары №13"},
-        brand: 'iCan Detail',
-        category: 'shotkalar',
-        image: "/images/shotka_aksesuarlar/aksesuar_13.png",
-        images: ["/images/shotka_aksesuarlar/aksesuar_13.png"],
-        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
-        size: "—",
-        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [
+            { uz: "Yumshoq va zich tuklar", ru: "Мягкая и плотная щетина" },
+            { uz: "Ergonomik tutqich", ru: "Эргономичная ручка" },
+            { uz: "Nozik yuzalar uchun mos", ru: "Подходит для деликатных поверхностей" },
+            { uz: "Salon detallarini tozalash", ru: "Очистка деталей салона" }
+        ],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-shotkalar-14',
-        name: {uz: "Shotkalar va aksessuarlar #14", ru: "Щётки и аксессуары №14"},
+        name: {
+            uz: "Salon tozalash cho‘tkasi — Himoya qopqoqli",
+            ru: "Щётка для салона с защитным колпачком"
+        },
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_14.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_14.png"],
-        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
+        description: {
+            uz: "Avtomobil saloni, panel va boshqa nozik qismlarni tozalash uchun yumshoq tukli cho‘tka. Himoya qopqog‘i bilan birga.",
+            ru: "Щётка с мягкой щетиной для очистки салона, панелей и других деликатных деталей автомобиля. В комплекте защитный колпачок."
+        },
         size: "—",
-        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [
+            { uz: "Yumshoq va zich tuklar", ru: "Мягкая и плотная щетина" },
+            { uz: "Himoya qopqog‘i", ru: "Защитный колпачок" },
+            { uz: "Salon va panellar uchun", ru: "Для салона и панелей" },
+            { uz: "Qulay tutqich", ru: "Удобная ручка" }
+        ],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-shotkalar-15',
-        name: {uz: "Shotkalar va aksessuarlar #15", ru: "Щётки и аксессуары №15"},
+        name: {
+            uz: "Ultrasonik avtomobil aroma diffuzori",
+            ru: "Ультразвуковой автомобильный аромадиффузор"
+        },
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_15.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_15.png"],
-        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
+        description: {
+            uz: "Avtomobil salonida yoqimli hid tarqatish uchun ultrasonik aroma diffuzori. Uch xil rejimda ishlash imkoniyatiga ega.",
+            ru: "Ультразвуковой аромадиффузор для распространения приятного аромата в салоне автомобиля. Имеет три режима работы."
+        },
         size: "—",
-        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
-        featured: false,
-        isNew: true
-    },
-    {
-        id: 'ican-shotkalar-16',
-        name: {uz: "Shotkalar va aksessuarlar #16", ru: "Щётки и аксессуары №16"},
-        brand: 'iCan Detail',
-        category: 'shotkalar',
-        image: "/images/shotka_aksesuarlar/aksesuar_16.png",
-        images: ["/images/shotka_aksesuarlar/aksesuar_16.png"],
-        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
-        size: "—",
-        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [
+            { uz: "Ultrasonik texnologiya", ru: "Ультразвуковая технология" },
+            { uz: "3 ta ish rejimi", ru: "3 режима работы" },
+            { uz: "Jim ishlash", ru: "Бесшумная работа" },
+            { uz: "Avtomobil uchun mos", ru: "Подходит для автомобиля" }
+        ],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-shotkalar-17',
-        name: {uz: "Shotkalar va aksessuarlar #17", ru: "Щётки и аксессуары №17"},
+        name: {
+            uz: "Salon tozalash uchun yog‘och cho‘tkalar to‘plami",
+            ru: "Набор деревянных щёток для салона"
+        },
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_17.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_17.png"],
-        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
-        size: "—",
-        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        description: {
+            uz: "Avtomobil salonini tozalash uchun tabiiy ko‘rinishdagi yog‘och asosli cho‘tkalar to‘plami.",
+            ru: "Набор щёток на деревянной основе для очистки автомобильного салона."
+        },
+        size: "To‘plam",
+        features: [
+            { uz: "Yog‘och asos", ru: "Деревянная основа" },
+            { uz: "Zich tuklar", ru: "Плотная щетина" },
+            { uz: "Salon tozalash uchun", ru: "Для очистки салона" },
+            { uz: "Qulay foydalanish", ru: "Удобное использование" }
+        ],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-shotkalar-18',
-        name: {uz: "Shotkalar va aksessuarlar #18", ru: "Щётки и аксессуары №18"},
+        name: {
+            uz: "Magnitli telefon ushlagich",
+            ru: "Магнитный держатель для телефона"
+        },
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_18.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_18.png"],
-        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
+        description: {
+            uz: "Smartfonni avtomobil salonida qulay joylashtirish uchun kuchli magnitli ushlagich. 360° aylanish imkoniyatiga ega.",
+            ru: "Магнитный держатель для удобного размещения смартфона в автомобиле. Имеет возможность вращения на 360°."
+        },
         size: "—",
-        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
-        featured: false,
+        features: [
+            { uz: "Kuchli magnit", ru: "Мощный магнит" },
+            { uz: "360° aylanish imkoniyati", ru: "Возможность вращения на 360°" },
+            { uz: "Alyuminiy qotishmali material", ru: "Материал из алюминиевого сплава" },
+            { uz: "Smartfonlar bilan mos", ru: "Совместим со смартфонами" }
+        ],
+        featured: true,
         isNew: true
     },
     {
         id: 'ican-shotkalar-19',
-        name: {uz: "Shotkalar va aksessuarlar #19", ru: "Щётки и аксессуары №19"},
+        name: {
+            uz: "Shina tozalash uchun cho‘tka",
+            ru: "Щётка для очистки шин"
+        },
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_19.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_19.png"],
-        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
+        description: {
+            uz: "Avtomobil shinalarini tozalash uchun mo‘ljallangan, qulay tutqichli va zich tukli cho‘tka.",
+            ru: "Щётка с удобной ручкой и плотной щетиной для очистки автомобильных шин."
+        },
         size: "—",
-        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [
+            {uz: "Shina yuzasidagi kirlarni tozalaydi", ru: "Удаляет загрязнения с поверхности шин"},
+            {uz: "Mustahkam va qulay tutqich", ru: "Прочная и удобная ручка"},
+            {uz: "Avtomobil parvarishi uchun mos", ru: "Подходит для ухода за автомобилем"}
+        ],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-shotkalar-20',
-        name: {uz: "Shotkalar va aksessuarlar #20", ru: "Щётки и аксессуары №20"},
+        name: {
+            uz: "Disk yuvish uchun mikrofibrali cho‘tka",
+            ru: "Микрофибровая щётка для мойки дисков"
+        },
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_20.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_20.png"],
-        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
+        description: {
+            uz: "Avtomobil disklarini ehtiyotkorlik bilan tozalash uchun yumshoq mikrofibrali bosh qismiga ega cho‘tka.",
+            ru: "Щётка с мягкой микрофибровой насадкой для бережной очистки автомобильных дисков."
+        },
         size: "—",
-        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
-        featured: false,
-        isNew: true
-    },
-    {
-        id: 'ican-shotkalar-21',
-        name: {uz: "Shotkalar va aksessuarlar #21", ru: "Щётки и аксессуары №21"},
-        brand: 'iCan Detail',
-        category: 'shotkalar',
-        image: "/images/shotka_aksesuarlar/aksesuar_21.png",
-        images: ["/images/shotka_aksesuarlar/aksesuar_21.png"],
-        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
-        size: "—",
-        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [
+            {uz: "Disklarni ehtiyotkor tozalaydi", ru: "Бережно очищает диски"},
+            {uz: "Yumshoq mikrofibrali qoplama", ru: "Мягкое микрофибровое покрытие"},
+            {uz: "Qulay va mustahkam tutqich", ru: "Удобная и прочная ручка"}
+        ],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-shotkalar-22',
-        name: {uz: "Shotkalar va aksessuarlar #22", ru: "Щётки и аксессуары №22"},
+        name: {
+            uz: "Salon tozalash uchun yumaloq cho‘tka",
+            ru: "Круглая щётка для чистки салона"
+        },
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_22.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_22.png"],
-        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
+        description: {
+            uz: "Avtomobil saloni, o‘rindiqlar va boshqa ichki yuzalarni tozalash uchun yumshoq tukli ergonomik cho‘tka.",
+            ru: "Эргономичная щётка с мягкой щетиной для очистки салона автомобиля, сидений и других внутренних поверхностей."
+        },
         size: "—",
-        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [
+            {uz: "Yumshoq va zich tuklar", ru: "Мягкая и густая щетина"},
+            {uz: "Salon yuzalariga mos", ru: "Подходит для поверхностей салона"},
+            {uz: "Qulay ergonomik tutqich", ru: "Удобная эргономичная ручка"},
+            {uz: "Chang va kirni tozalashga yordam beradi", ru: "Помогает удалять пыль и загрязнения"}
+        ],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-shotkalar-23',
-        name: {uz: "Shotkalar va aksessuarlar #23", ru: "Щётки и аксессуары №23"},
+        name: {
+            uz: "Disk va shina yuvish cho‘tkasi",
+            ru: "Щётка для мойки дисков и шин"
+        },
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_23.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_23.png"],
-        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
+        description: {
+            uz: "Avtomobil disklari va shinalarini yuvish uchun uzun, egri shaklli tutqich va zich tuklarga ega cho‘tka.",
+            ru: "Щётка с длинной изогнутой ручкой и плотной щетиной для мойки автомобильных дисков и шин."
+        },
         size: "—",
-        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
-        featured: false,
-        isNew: true
-    },
-    {
-        id: 'ican-shotkalar-24',
-        name: {uz: "Shotkalar va aksessuarlar #24", ru: "Щётки и аксессуары №24"},
-        brand: 'iCan Detail',
-        category: 'shotkalar',
-        image: "/images/shotka_aksesuarlar/aksesuar_24.png",
-        images: ["/images/shotka_aksesuarlar/aksesuar_24.png"],
-        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
-        size: "—",
-        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
-        featured: false,
-        isNew: true
-    },
-    {
-        id: 'ican-shotkalar-25',
-        name: {uz: "Shotkalar va aksessuarlar #25", ru: "Щётки и аксессуары №25"},
-        brand: 'iCan Detail',
-        category: 'shotkalar',
-        image: "/images/shotka_aksesuarlar/aksesuar_25.png",
-        images: ["/images/shotka_aksesuarlar/aksesuar_25.png"],
-        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
-        size: "—",
-        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [
+            {uz: "Disk va shinalarni tozalash uchun", ru: "Для очистки дисков и шин"},
+            {uz: "Zich va mustahkam tuklar", ru: "Плотная и прочная щетина"},
+            {uz: "Sirpanmaydigan tutqich", ru: "Нескользящая ручка"},
+            {uz: "Yuvish va parvarishlash uchun qulay", ru: "Удобна для мойки и ухода"}
+        ],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-shotkalar-26',
-        name: {uz: "Shotkalar va aksessuarlar #26", ru: "Щётки и аксессуары №26"},
+        name: {
+            uz: "Ikki rangli disk tozalash cho‘tkasi",
+            ru: "Двухцветная щётка для чистки дисков"
+        },
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_26.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_26.png"],
-        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
+        description: {
+            uz: "Avtomobil disklarini tozalash uchun ikki xil rangdagi zich tuklarga ega maxsus cho‘tka.",
+            ru: "Специальная щётка с плотной двухцветной щетиной для очистки автомобильных дисков."
+        },
         size: "—",
-        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [
+            {uz: "Disklarni tozalash uchun maxsus shakl", ru: "Специальная форма для очистки дисков"},
+            {uz: "Ikki rangli zich tuklar", ru: "Плотная двухцветная щетина"},
+            {uz: "Qulay tutqich", ru: "Удобная ручка"},
+            {uz: "Yuvishdan keyin oson chayiladi", ru: "Легко промывается после использования"}
+        ],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-shotkalar-27',
-        name: {uz: "Shotkalar va aksessuarlar #27", ru: "Щётки и аксессуары №27"},
+        name: {
+            uz: "Uzun dastakli avtomobil tozalash cho‘tkasi",
+            ru: "Щётка для автомобиля с длинной ручкой"
+        },
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_27.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_27.png"],
-        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
+        description: {
+            uz: "Avtomobil kuzovi, oynalari va boshqa tashqi qismlarini tozalash uchun uzun dastakli cho‘tka.",
+            ru: "Щётка с длинной ручкой для очистки кузова, стёкол и других внешних частей автомобиля."
+        },
         size: "—",
-        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
-        featured: false,
-        isNew: true
-    },
-    {
-        id: 'ican-shotkalar-28',
-        name: {uz: "Shotkalar va aksessuarlar #28", ru: "Щётки и аксессуары №28"},
-        brand: 'iCan Detail',
-        category: 'shotkalar',
-        image: "/images/shotka_aksesuarlar/aksesuar_28.png",
-        images: ["/images/shotka_aksesuarlar/aksesuar_28.png"],
-        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
-        size: "—",
-        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
-        featured: false,
-        isNew: true
-    },
-    {
-        id: 'ican-shotkalar-29',
-        name: {uz: "Shotkalar va aksessuarlar #29", ru: "Щётки и аксессуары №29"},
-        brand: 'iCan Detail',
-        category: 'shotkalar',
-        image: "/images/shotka_aksesuarlar/aksesuar_29.png",
-        images: ["/images/shotka_aksesuarlar/aksesuar_29.png"],
-        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
-        size: "—",
-        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
-        featured: false,
-        isNew: true
-    },
-    {
-        id: 'ican-shotkalar-30',
-        name: {uz: "Shotkalar va aksessuarlar #30", ru: "Щётки и аксессуары №30"},
-        brand: 'iCan Detail',
-        category: 'shotkalar',
-        image: "/images/shotka_aksesuarlar/aksesuar_30.png",
-        images: ["/images/shotka_aksesuarlar/aksesuar_30.png"],
-        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
-        size: "—",
-        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [
+            {uz: "Uzun dastak — uzoq joylarga yetib borish", ru: "Длинная ручка — доступ к труднодоступным местам"},
+            {uz: "Yumshoq va zich tuklar", ru: "Мягкая и густая щетина"},
+            {uz: "Qulay ergonomik tutqich", ru: "Удобная эргономичная ручка"},
+            {uz: "Avtomobil yuvish uchun mos", ru: "Подходит для мойки автомобиля"}
+        ],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-shotkalar-31',
-        name: {uz: "Shotkalar va aksessuarlar #31", ru: "Щётки и аксессуары №31"},
+        name: {
+            uz: "Salon uchun detailing cho‘tkasi",
+            ru: "Детейлинговая щётка для салона"
+        },
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_31.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_31.png"],
-        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
+        description: {
+            uz: "Avtomobil salonidagi panel, havo chiqarish teshiklari va nozik qismlarni tozalash uchun himoya qopqoqli cho‘tka.",
+            ru: "Щётка с защитным колпачком для очистки панели, вентиляционных отверстий и деликатных элементов салона."
+        },
         size: "—",
-        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
-        featured: false,
-        isNew: true
-    },
-    {
-        id: 'ican-shotkalar-32',
-        name: {uz: "Shotkalar va aksessuarlar #32", ru: "Щётки и аксессуары №32"},
-        brand: 'iCan Detail',
-        category: 'shotkalar',
-        image: "/images/shotka_aksesuarlar/aksesuar_32.png",
-        images: ["/images/shotka_aksesuarlar/aksesuar_32.png"],
-        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
-        size: "—",
-        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
-        featured: false,
-        isNew: true
-    },
-    {
-        id: 'ican-shotkalar-33',
-        name: {uz: "Shotkalar va aksessuarlar #33", ru: "Щётки и аксессуары №33"},
-        brand: 'iCan Detail',
-        category: 'shotkalar',
-        image: "/images/shotka_aksesuarlar/aksesuar_33.png",
-        images: ["/images/shotka_aksesuarlar/aksesuar_33.png"],
-        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
-        size: "—",
-        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
-        featured: false,
-        isNew: true
-    },
-    {
-        id: 'ican-shotkalar-34',
-        name: {uz: "Shotkalar va aksessuarlar #34", ru: "Щётки и аксессуары №34"},
-        brand: 'iCan Detail',
-        category: 'shotkalar',
-        image: "/images/shotka_aksesuarlar/aksesuar_34.png",
-        images: ["/images/shotka_aksesuarlar/aksesuar_34.png"],
-        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
-        size: "—",
-        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [
+            {uz: "Yumshoq va zich tuklar", ru: "Мягкая и густая щетина"},
+            {uz: "Nozik qismlarni tozalash uchun", ru: "Для очистки деликатных элементов"},
+            {uz: "Himoya qopqog‘i mavjud", ru: "В комплекте защитный колпачок"},
+            {uz: "Qulay ergonomik shakl", ru: "Удобная эргономичная форма"}
+        ],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-shotkalar-35',
-        name: {uz: "Shotkalar va aksessuarlar #35", ru: "Щётки и аксессуары №35"},
+        name: {
+            uz: "Avtomobil uchun detailing cho‘tkasi",
+            ru: "Детейлинговая щётка для автомобиля"
+        },
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_35.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_35.png"],
-        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
+        description: {
+            uz: "Avtomobil kuzovi va turli yuzalarni tozalash uchun yumshoq tukli, qulay tutqichga ega detailing cho‘tkasi.",
+            ru: "Детейлинговая щётка с мягкой щетиной и удобной ручкой для очистки кузова и различных поверхностей автомобиля."
+        },
         size: "—",
-        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [
+            {uz: "Yumshoq tuklar", ru: "Мягкая щетина"},
+            {uz: "Avtomobil yuzalarini tozalash uchun", ru: "Для очистки автомобильных поверхностей"},
+            {uz: "Qulay tutqich", ru: "Удобная ручка"},
+            {uz: "Detailing ishlari uchun mos", ru: "Подходит для детейлинга"}
+        ],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-shotkalar-36',
-        name: {uz: "Shotkalar va aksessuarlar #36", ru: "Щётки и аксессуары №36"},
+        name: {
+            uz: "Arqonli avtomobil aksessuari",
+            ru: "Автомобильный аксессуар с тросом"
+        },
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_36.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_36.png"],
-        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
+        description: {
+            uz: "Qadoqlangan, g‘altakka o‘ralgan qora arqon va metall ilgakli avtomobil aksessuari. Aniq vazifasi mahsulot haqida qo‘shimcha ma’lumot asosida belgilanadi.",
+            ru: "Автомобильный аксессуар в упаковке с чёрным тросом на катушке и металлическим крючком. Точное назначение следует уточнить по дополнительной информации о товаре."
+        },
         size: "—",
-        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [
+            {uz: "G‘altakka o‘ralgan arqon", ru: "Трос на катушке"},
+            {uz: "Metall ilgakli", ru: "С металлическим крючком"},
+            {uz: "Himoya qadoqda", ru: "В защитной упаковке"}
+        ],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-shotkalar-38',
-        name: {uz: "Shotkalar va aksessuarlar #38", ru: "Щётки и аксессуары №38"},
+        name: {
+            uz: "iCan Detail — Universal detailing cho‘tkasi",
+            ru: "iCan Detail — Универсальная щётка для детейлинга"
+        },
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_38.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_38.png"],
-        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
+        description: {
+            uz: "Avtomobil salonini va turli yuzalarni tozalash uchun mo‘ljallangan ergonomik detailing cho‘tkasi. Qalin va yumshoq tuklari kir va changni samarali tozalashga yordam beradi.",
+            ru: "Эргономичная щётка для очистки салона автомобиля и различных поверхностей. Густая и мягкая щетина помогает эффективно удалять пыль и загрязнения."
+        },
         size: "—",
-        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [
+            {
+                uz: "Qalin va yumshoq tozalash tuklari",
+                ru: "Густая и мягкая чистящая щетина"
+            },
+            {
+                uz: "Qulay ergonomik tutqich",
+                ru: "Удобная эргономичная ручка"
+            },
+            {
+                uz: "Avtomobil salonini tozalash uchun",
+                ru: "Для очистки салона автомобиля"
+            },
+            {
+                uz: "Turli detailing ishlariga mos",
+                ru: "Подходит для различных детейлинг-работ"
+            }
+        ],
         featured: false,
         isNew: true
     },
-
     {
         id: 'ican-shotkalar-40',
-        name: {uz: "Shotkalar va aksessuarlar #40", ru: "Щётки и аксессуары №40"},
+        name: {
+            uz: "iCan Detail — Raqamli havo kompressori",
+            ru: "iCan Detail — Цифровой воздушный компрессор"
+        },
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_40.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_40.png"],
-        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
+        description: {
+            uz: "Avtomobil shinalari va boshqa buyumlarni havo bilan to‘ldirish uchun mo‘ljallangan portativ elektr kompressor. Raqamli displey orqali bosimni kuzatish va boshqarish imkonini beradi.",
+            ru: "Портативный электрический компрессор для накачивания автомобильных шин и других изделий. Позволяет контролировать и регулировать давление с помощью цифрового дисплея."
+        },
         size: "—",
-        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        features: [
+            {
+                uz: "Raqamli displey",
+                ru: "Цифровой дисплей"
+            },
+            {
+                uz: "Bosimni oshirish va kamaytirish boshqaruvi",
+                ru: "Регулировка давления"
+            },
+            {
+                uz: "Bir nechta ishlash rejimi",
+                ru: "Несколько режимов работы"
+            },
+            {
+                uz: "Favqulodda yoritish funksiyasi",
+                ru: "Функция аварийного освещения"
+            }
+        ],
         featured: false,
         isNew: true
     },
     {
         id: 'ican-shotkalar-41',
-        name: {uz: "Shotkalar va aksessuarlar #41", ru: "Щётки и аксессуары №41"},
+        name: {
+            uz: "iCan Detail — Elektrik ko‘pik purkagich 2L",
+            ru: "iCan Detail — Электрический пенный распылитель 2L"
+        },
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_41.png",
         images: ["/images/shotka_aksesuarlar/aksesuar_41.png"],
-        description: {uz: "Shotka va aksessuarlar turkumidagi mahsulot. Aniq xususiyatlar mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории щёток и аксессуаров. Точные характеристики следует уточнять по информации на упаковке."},
-        size: "—",
-        features: [{uz: "Avtomobil saloni va aksessuarlari uchun", ru: "Для салона автомобиля и аксессуаров"}, {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}],
+        description: {
+            uz: "Avtomobil kuzoviga zich va qalin ko‘pik sepish uchun mo‘ljallangan 2 litrli akkumulyatorli elektr purkagich. Bir tugma orqali ishlaydi va keng burchakda purkash imkoniyatiga ega.",
+            ru: "Аккумуляторный электрический распылитель объёмом 2 литра для нанесения густой пены на кузов автомобиля. Управляется одной кнопкой и обеспечивает распыление под широким углом."
+        },
+        size: "2 L",
+        features: [
+            {
+                uz: "2 litr sig‘imli idish",
+                ru: "Ёмкость 2 литра"
+            },
+            {
+                uz: "Zaryadlanuvchi akkumulyator",
+                ru: "Перезаряжаемый аккумулятор"
+            },
+            {
+                uz: "Qalin va zich ko‘pik hosil qiladi",
+                ru: "Образует густую и плотную пену"
+            },
+            {
+                uz: "Bir tugma orqali boshqarish",
+                ru: "Управление одной кнопкой"
+            },
+            {
+                uz: "Keng burchakda purkash",
+                ru: "Распыление под широким углом"
+            }
+        ],
+        featured: true,
+        isNew: true
+    },
+    {
+        id: 'ican-shotkalar-42',
+        name: {
+            uz: 'Drum Cap Adapter — kanistra adapteri',
+            ru: 'Drum Cap Adapter — адаптер для канистры'
+        },
+        brand: 'iCan Detail',
+        category: 'shotkalar',
+        image: '/images/shotka_aksesuarlar/aksesuar_42.png',
+        images: ['/images/shotka_aksesuarlar/aksesuar_42.png'],
+        description: {
+            uz: 'Katta hajmdagi kanistralardan suyuqlikni qulay quyish uchun mo‘ljallangan adapter.',
+            ru: 'Адаптер для удобного розлива жидкости из канистр большого объёма.'
+        },
+        size: '—',
+        features: [
+            { uz: 'Katta kanistralar uchun', ru: 'Для больших канистр' },
+            { uz: 'Qulay quyish mexanizmi', ru: 'Удобный механизм розлива' },
+            { uz: 'Mahkam yopiladigan qopqoq', ru: 'Плотно закрывающаяся крышка' }
+        ],
         featured: false,
         isNew: true
-    }
+    },
+
+
+        {
+            id: 'ican-mikrofibra-1',
+            name: { uz: 'Premium Dryer mikrofibra sochiq — ko‘k', ru: 'Микрофибровое полотенце Premium Dryer — синее' },
+            brand: 'iCan Detail',
+            category: 'mikrofibra',
+            image: '/images/microfiber_gubka/mikrofibra_1.png',
+            images: ['/images/microfiber_gubka/mikrofibra_1.png'],
+            description: { uz: 'Avtomobil kuzovini quritish uchun premium mikrofibra sochiq.', ru: 'Премиальное микрофибровое полотенце для сушки кузова автомобиля.' },
+            size: '60 × 90 sm',
+            features: [
+                { uz: '600 GSM zichlik', ru: 'Плотность 600 GSM' },
+                { uz: 'Yuqori suv shimish qobiliyati', ru: 'Высокая впитываемость' },
+                { uz: 'Yumshoq va kuzov uchun xavfsiz', ru: 'Мягкое и безопасное для кузова' }
+            ],
+            featured: false,
+            isNew: true
+        },
+        {
+            id: 'ican-mikrofibra-2',
+            name: { uz: 'Wash Mitt — jigarrang', ru: 'Wash Mitt — коричневая' },
+            brand: 'iCan Detail',
+            category: 'mikrofibra',
+            image: '/images/microfiber_gubka/mikrofibra_2.png',
+            images: ['/images/microfiber_gubka/mikrofibra_2.png'],
+            description: { uz: 'Avtomobil yuvish uchun yumshoq mikrofibra qo‘lqop.', ru: 'Мягкая микрофибровая рукавица для мойки автомобиля.' },
+            size: '—',
+            features: [
+                { uz: 'Yumshoq mikrofibra tolalari', ru: 'Мягкие микрофибровые волокна' },
+                { uz: 'Ko‘pikni yaxshi ushlaydi', ru: 'Хорошо удерживает пену' },
+                { uz: 'Kuzovni ehtiyotkorlik bilan yuvadi', ru: 'Бережно очищает кузов' }
+            ],
+            featured: false,
+            isNew: true
+        },
+        {
+            id: 'ican-mikrofibra-3',
+            name: { uz: 'Premium Dryer mikrofibra sochiq — binafsha', ru: 'Микрофибровое полотенце Premium Dryer — фиолетовое' },
+            brand: 'iCan Detail',
+            category: 'mikrofibra',
+            image: '/images/microfiber_gubka/mikrofibra_3.png',
+            images: ['/images/microfiber_gubka/mikrofibra_3.png'],
+            description: { uz: 'Ikki tomonlama mikrofibra texnologiyasiga ega quritish sochig‘i.', ru: 'Полотенце для сушки с двусторонней технологией микрофибры.' },
+            size: '60 × 90 sm',
+            features: [
+                { uz: '1200 GSM zichlik', ru: 'Плотность 1200 GSM' },
+                { uz: 'Ikki tomonlama Double Twist', ru: 'Двусторонняя технология Double Twist' },
+                { uz: 'Yuqori suv shimish qobiliyati', ru: 'Высокая впитываемость' }
+            ],
+            featured: false,
+            isNew: true
+        },
+        {
+            id: 'ican-mikrofibra-4',
+            name: { uz: 'Wash Mitt — moviy', ru: 'Wash Mitt — бирюзовая' },
+            brand: 'iCan Detail',
+            category: 'mikrofibra',
+            image: '/images/microfiber_gubka/mikrofibra_4.png',
+            images: ['/images/microfiber_gubka/mikrofibra_4.png'],
+            description: { uz: 'Avtomobil yuvish uchun yumshoq mikrofibra qo‘lqop.', ru: 'Мягкая микрофибровая рукавица для мойки автомобиля.' },
+            size: '—',
+            features: [
+                { uz: 'Yumshoq mikrofibra material', ru: 'Мягкий микрофибровый материал' },
+                { uz: 'Ko‘pikni yaxshi ushlaydi', ru: 'Хорошо удерживает пену' },
+                { uz: 'Lak qoplamasiga ehtiyotkor', ru: 'Бережна к лакокрасочному покрытию' }
+            ],
+            featured: false,
+            isNew: true
+        },
+        {
+            id: 'ican-mikrofibra-5',
+            name: { uz: 'Wash Mitt — oq-ko‘k', ru: 'Wash Mitt — бело-синяя' },
+            brand: 'iCan Detail',
+            category: 'mikrofibra',
+            image: '/images/microfiber_gubka/mikrofibra_5.png',
+            images: ['/images/microfiber_gubka/mikrofibra_5.png'],
+            description: { uz: 'Avtomobil kuzovini yuvish uchun mikrofibra qo‘lqop.', ru: 'Микрофибровая рукавица для мойки кузова автомобиля.' },
+            size: '—',
+            features: [
+                { uz: 'Yumshoq mikrofibra tolalari', ru: 'Мягкие микрофибровые волокна' },
+                { uz: 'Ko‘pik bilan yuvishga mos', ru: 'Подходит для мойки с пеной' },
+                { uz: 'Kuzov uchun ehtiyotkor', ru: 'Бережна к кузову' }
+            ],
+            featured: false,
+            isNew: true
+        },
+        {
+            id: 'ican-mikrofibra-6',
+            name: { uz: 'Premium Dryer mikrofibra sochiq — qora', ru: 'Микрофибровое полотенце Premium Dryer — чёрное' },
+            brand: 'iCan Detail',
+            category: 'mikrofibra',
+            image: '/images/microfiber_gubka/mikrofibra_6.png',
+            images: ['/images/microfiber_gubka/mikrofibra_6.png'],
+            description: { uz: 'Avtomobil kuzovini quritish uchun qora mikrofibra sochiq.', ru: 'Чёрное микрофибровое полотенце для сушки кузова автомобиля.' },
+            size: '60 × 90 sm',
+            features: [
+                { uz: '600 GSM zichlik', ru: 'Плотность 600 GSM' },
+                { uz: 'Yuqori suv shimish qobiliyati', ru: 'Высокая впитываемость' },
+                { uz: 'Yumshoq va chidamli', ru: 'Мягкое и износостойкое' }
+            ],
+            featured: false,
+            isNew: true
+        },
+        {
+            id: 'ican-mikrofibra-7',
+            name: { uz: 'Wash Mitt — ko‘k', ru: 'Wash Mitt — синяя' },
+            brand: 'iCan Detail',
+            category: 'mikrofibra',
+            image: '/images/microfiber_gubka/mikrofibra_7.png',
+            images: ['/images/microfiber_gubka/mikrofibra_7.png'],
+            description: { uz: 'Avtomobil yuvish uchun ko‘k rangli mikrofibra qo‘lqop.', ru: 'Синяя микрофибровая рукавица для мойки автомобиля.' },
+            size: '—',
+            features: [
+                { uz: 'Yumshoq mikrofibra material', ru: 'Мягкий микрофибровый материал' },
+                { uz: 'Ko‘pikni yaxshi ushlaydi', ru: 'Хорошо удерживает пену' },
+                { uz: 'Kuzovga ehtiyotkor ta’sir', ru: 'Бережное воздействие на кузов' }
+            ],
+            featured: false,
+            isNew: true
+        },
+        {
+            id: 'ican-mikrofibra-8',
+            name: { uz: 'Mikrofibra tozalash aplikatori', ru: 'Микрофибровый аппликатор' },
+            brand: 'iCan Detail',
+            category: 'mikrofibra',
+            image: '/images/microfiber_gubka/mikrofibra_8.png',
+            images: ['/images/microfiber_gubka/mikrofibra_8.png'],
+            description: { uz: 'Avtomobil yuzalarini tozalash uchun ikki tomonlama mikrofibra aplikatori.', ru: 'Двусторонний микрофибровый аппликатор для очистки автомобильных поверхностей.' },
+            size: '—',
+            features: [
+                { uz: 'Ikki tomonlama dizayn', ru: 'Двусторонний дизайн' },
+                { uz: 'Yumshoq mikrofibra tolalari', ru: 'Мягкие микрофибровые волокна' },
+                { uz: 'Qulay ushlash uchun shakl', ru: 'Удобная форма для захвата' }
+            ],
+            featured: false,
+            isNew: true
+        },
+        {
+            id: 'ican-mikrofibra-9',
+            name: { uz: 'Mikrofibra salfetka — oq', ru: 'Микрофибровая салфетка — белая' },
+            brand: 'iCan Detail',
+            category: 'mikrofibra',
+            image: '/images/microfiber_gubka/mikrofibra_9.webp',
+            images: ['/images/microfiber_gubka/mikrofibra_9.webp'],
+            description: { uz: 'Avtomobil yuzalarini artish va parvarishlash uchun yumshoq salfetka.', ru: 'Мягкая салфетка для протирки и ухода за автомобильными поверхностями.' },
+            size: '—',
+            features: [
+                { uz: 'Yumshoq material', ru: 'Мягкий материал' },
+                { uz: 'Yuzalarni artish uchun mos', ru: 'Подходит для протирки поверхностей' },
+                { uz: 'Qayta foydalanish mumkin', ru: 'Многоразовое использование' }
+            ],
+            featured: false,
+            isNew: true
+        },
+        {
+            id: 'ican-mikrofibra-10',
+            name: { uz: 'Mikrofibra yuvish gubkasi — ko‘k', ru: 'Микрофибровая губка для мойки — синяя' },
+            brand: 'iCan Detail',
+            category: 'mikrofibra',
+            image: '/images/microfiber_gubka/mikrofibra_10.webp',
+            images: ['/images/microfiber_gubka/mikrofibra_10.webp'],
+            description: { uz: 'Avtomobil yuvish uchun yumshoq mikrofibra gubka.', ru: 'Мягкая микрофибровая губка для мойки автомобиля.' },
+            size: '—',
+            features: [
+                { uz: 'Yumshoq va zich material', ru: 'Мягкий и плотный материал' },
+                { uz: 'Ko‘pikni yaxshi ushlaydi', ru: 'Хорошо удерживает пену' },
+                { uz: 'Kuzovni yuvish uchun qulay', ru: 'Удобна для мойки кузова' }
+            ],
+            featured: false,
+            isNew: true
+        }
+
+
 ];
 
 export function filterProducts(list: Product[], query = '', category = '', brand = '', sort = 'popular') {
