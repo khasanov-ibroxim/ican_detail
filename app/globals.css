@@ -273,3 +273,16 @@ button, a { touch-action: manipulation; }
  .mobile-menu .nav-dropdown-content a { font-size:12px; padding:8px 10px; opacity:.85; }
  .mobile-menu .nav-dropdown > a { display:flex; justify-content:space-between; }
 }
+
+
+/* Product image gallery */
+.detail-gallery { min-width: 0; }
+.detail-thumbs { display: flex; gap: 10px; overflow-x: auto; padding: 12px 2px 4px; }
+.detail-thumb { flex: 0 0 76px; width: 76px; height: 76px; padding: 7px; border: 1px solid var(--border); border-radius: 7px; background: var(--surface); cursor: pointer; transition: border-color .2s, background .2s; }
+.detail-thumb.active { border-color: var(--foreground); background: var(--background); }
+.detail-thumb img { display: block; width: 100%; height: 100%; object-fit: contain; }
+@media (max-width: 760px) {
+  .detail-layout { grid-template-columns: 1fr; gap: 26px; }
+  .detail-image { padding: 24px; }
+  .detail-body h1 { font-size: 29px; }
+}
