@@ -2570,8 +2570,8 @@ export const products: Product[] = [
             name: { uz: 'Mikrofibra salfetka — oq', ru: 'Микрофибровая салфетка — белая' },
             brand: 'iCan Detail',
             category: 'mikrofibra',
-            image: '/images/microfiber_gubka/mikrofibra_9.webp',
-            images: ['/images/microfiber_gubka/mikrofibra_9.webp'],
+            image: '/images/microfiber_gubka/mikrofibra_9.png',
+            images: ['/images/microfiber_gubka/mikrofibra_9.png'],
             description: { uz: 'Avtomobil yuzalarini artish va parvarishlash uchun yumshoq salfetka.', ru: 'Мягкая салфетка для протирки и ухода за автомобильными поверхностями.' },
             size: '—',
             features: [
@@ -2587,8 +2587,8 @@ export const products: Product[] = [
             name: { uz: 'Mikrofibra yuvish gubkasi — ko‘k', ru: 'Микрофибровая губка для мойки — синяя' },
             brand: 'iCan Detail',
             category: 'mikrofibra',
-            image: '/images/microfiber_gubka/mikrofibra_10.webp',
-            images: ['/images/microfiber_gubka/mikrofibra_10.webp'],
+            image: '/images/microfiber_gubka/mikrofibra_10.png',
+            images: ['/images/microfiber_gubka/mikrofibra_10.png'],
             description: { uz: 'Avtomobil yuvish uchun yumshoq mikrofibra gubka.', ru: 'Мягкая микрофибровая губка для мойки автомобиля.' },
             size: '—',
             features: [
@@ -2598,7 +2598,191 @@ export const products: Product[] = [
             ],
             featured: false,
             isNew: true
-        }
+        },
+
+            {
+                id: 'ican-mikrofibra-11',
+                name: {
+                    uz: 'Glass Towel — Oyna sochiq',
+                    ru: 'Glass Towel — Салфетка для стекол'
+                },
+                brand: 'iCan Detail',
+                category: 'mikrofibra',
+                image: '/images/microfiber_gubka/mikrofibra_11.png',
+                images: ['/images/microfiber_gubka/mikrofibra_11.png'],
+                description: {
+                    uz: 'Avtomobil oynalari va shisha yuzalarni tozalash uchun mikrofiber sochiq. Iz va dog‘ qoldirmaydi.',
+                    ru: 'Микрофибровое полотенце для очистки автомобильных стекол и стеклянных поверхностей. Не оставляет разводов и следов.'
+                },
+                size: '40 × 40 cm, 300 GSM',
+                features: [
+                    { uz: 'Oynani mukammal tozalaydi', ru: 'Идеально очищает стекло' },
+                    { uz: 'Iz va dog‘ qoldirmaydi', ru: 'Не оставляет разводов и пятен' },
+                    { uz: 'Yumshoq va xavfsiz mato', ru: 'Мягкая и безопасная ткань' }
+                ],
+                featured: false,
+                isNew: true
+            },
+                {
+                    id: 'ican-mikrofibra-12',
+                    name: {
+                        uz: 'Tire Shine Applicator — Shina gubkasi',
+                        ru: 'Tire Shine Applicator — Аппликатор для шин'
+                    },
+                    brand: 'iCan Detail',
+                    category: 'mikrofibra',
+                    image: '/images/microfiber_gubka/mikrofibra_12.png',
+                    images: ['/images/microfiber_gubka/mikrofibra_12.png'],
+                    description: {
+                        uz: 'Shinalarga parvarish vositalarini bir tekis surtish uchun maxsus gubkali aplikator.',
+                        ru: 'Специальный аппликатор с губкой для равномерного нанесения средств по уходу за шинами.'
+                    },
+                    size: '—',
+                    features: [
+                        { uz: 'Bir tekis surtish imkoniyati', ru: 'Равномерное нанесение' },
+                        { uz: 'Tomchilash va ifloslanishni kamaytiradi', ru: 'Уменьшает потеки и загрязнения' },
+                        { uz: 'Qayta foydalanish mumkin', ru: 'Многоразовое использование' }
+                    ],
+                    featured: false,
+                    isNew: true
+                },
+                {
+                    id: 'ican-mikrofibra-13',
+                    name: {
+                        uz: 'Fleece Towel — Mikrofiber sochiq',
+                        ru: 'Fleece Towel — Микрофибровое полотенце'
+                    },
+                    brand: 'iCan Detail',
+                    category: 'mikrofibra',
+                    image: '/images/microfiber_gubka/mikrofibra_13.png',
+                    images: ['/images/microfiber_gubka/mikrofibra_13.png'],
+                    description: {
+                        uz: 'Yuqori shimuvchanlikka ega, avtomobilni quritish va parvarishlash uchun yumshoq mikrofiber sochiq.',
+                        ru: 'Мягкое микрофибровое полотенце с высокой впитываемостью для сушки и ухода за автомобилем.'
+                    },
+                    size: '40 × 60 cm, 500 GSM',
+                    features: [
+                        { uz: 'Yuqori namlik shimuvchanligi', ru: 'Высокая впитываемость' },
+                        { uz: 'Tez va yumshoq quritish', ru: 'Быстрая и бережная сушка' },
+                        { uz: 'Yuvish va qayta ishlatish mumkin', ru: 'Можно стирать и использовать повторно' }
+                    ],
+                    featured: false,
+                    isNew: true
+                },
+                {
+                    id: 'ican-mikrofibra-14',
+                    name: {
+                        uz: 'Tire Shine Applicator — Shina aplikatori',
+                        ru: 'Tire Shine Applicator — Аппликатор для шин'
+                    },
+                    brand: 'iCan Detail',
+                    category: 'mikrofibra',
+                    image: '/images/microfiber_gubka/mikrofibra_14.png',
+                    images: ['/images/microfiber_gubka/mikrofibra_14.png'],
+                    description: {
+                        uz: 'Shinalarga maxsus parvarish vositalarini bir tekis surtish uchun ergonomik tutqichli gubkali aplikator.',
+                        ru: 'Аппликатор с эргономичной ручкой и губкой для равномерного нанесения средств по уходу за шинами.'
+                    },
+                    size: '—',
+                    features: [
+                        { uz: 'Bir tekis surtish', ru: 'Равномерное нанесение' },
+                        { uz: 'Yuqori zichlikdagi gubka', ru: 'Плотная губка' },
+                        { uz: 'Qayta foydalanish mumkin', ru: 'Многоразовое использование' }
+                    ],
+                    featured: false,
+                    isNew: true
+                },
+    {
+        id: 'ican-mikrofibra-14',
+        name: {
+            uz: "Polirovka uchun aplikator gubka",
+            ru: "Аппликатор-губка для полировки"
+        },
+        brand: 'iCan Detail',
+        category: 'mikrofibra',
+        image: "/images/microfiber_gubka/mikrofibra_16.png",
+        images: ["/images/microfiber_gubka/mikrofibra_16.png"],
+        description: {
+            uz: "Avtomobil yuzalariga parvarish vositalari va polirovka mahsulotlarini bir tekis surtish uchun mo‘ljallangan aplikator.",
+            ru: "Аппликатор для равномерного нанесения средств по уходу и полировочных составов на поверхности автомобиля."
+        },
+        size: "—",
+        features: [
+            {uz: "Bir tekis surtish imkoniyati", ru: "Равномерное нанесение средств"},
+            {uz: "Qulay ergonomik shakl", ru: "Удобная эргономичная форма"},
+            {uz: "Parvarish vositalari uchun mos", ru: "Подходит для средств по уходу"},
+            {uz: "Qayta foydalanish mumkin", ru: "Можно использовать повторно"}
+        ],
+        featured: false,
+        isNew: true
+    },
+    {
+        id: 'ican-mikrofibra-15',
+        name: {
+            uz: 'DryFlex Mikrofibra Rulon',
+            ru: 'Рулонная микрофибра DryFlex'
+        },
+        brand: 'iCan Detail',
+        category: 'mikrofibra',
+        image: '/images/microfiber_gubka/mikrofibra_15.png',
+        images: ['/images/microfiber_gubka/mikrofibra_15.png'],
+        description: {
+            uz: 'Avtomobil kuzovi, oyna, salon va boshqa yuzalarni tozalash uchun mo‘ljallangan yuqori sifatli DryFlex mikrofibra mato ruloni. Yuqori shimuvchanlikka ega, tuk qoldirmaydi va yuzalarni tirnamaydi.',
+            ru: 'Высококачественная рулонная микрофибра DryFlex для очистки кузова автомобиля, стекол, салона и других поверхностей. Обладает высокой впитываемостью, не оставляет ворса и не царапает поверхности.'
+        },
+        size: '30×30 cm',
+        features: [
+            {
+                uz: 'Yuqori namlik shimish qobiliyati',
+                ru: 'Высокая впитываемость'
+            },
+            {
+                uz: 'Tuk qoldirmaydi va yuzani tirnamaydi',
+                ru: 'Не оставляет ворса и не царапает поверхности'
+            },
+            {
+                uz: 'Mustahkam va qayta foydalanish mumkin',
+                ru: 'Прочная и многоразовая'
+            },
+            {
+                uz: 'Ko‘p maqsadli tozalash uchun mos',
+                ru: 'Подходит для различных видов очистки'
+            },
+            {
+                uz: 'Yumshoq va sifatli mikrofibra material',
+                ru: 'Мягкий и качественный материал из микрофибры'
+            },
+            {
+                uz: 'Zichligi: 200 gsm',
+                ru: 'Плотность: 200 gsm'
+            }
+        ],
+        featured: false,
+        isNew: true
+    },
+                {
+                    id: 'ican-mikrofibra-17',
+                    name: {
+                        uz: 'Applicator Gubka',
+                        ru: 'Губка-аппликатор'
+                    },
+                    brand: 'iCan Detail',
+                    category: 'mikrofibra',
+                    image: '/images/microfiber_gubka/mikrofibra_17.png',
+                    images: ['/images/microfiber_gubka/mikrofibra_17.png'],
+                    description: {
+                        uz: 'Plenka, kuzov va keramika ishlari uchun vaks, sealant va boshqa parvarish vositalarini qulay surtishga mo‘ljallangan profil shaklidagi gubka.',
+                        ru: 'Профилированная губка для удобного нанесения воска, силанта и других составов при работе с пленкой, кузовом и керамикой.'
+                    },
+                    size: '—',
+                    features: [
+                        { uz: 'Yumshoq va xavfsiz material', ru: 'Мягкий и безопасный материал' },
+                        { uz: 'Ergonomik ushlash qulayligi', ru: 'Эргономичная форма для удобного захвата' },
+                        { uz: 'Notekis joylarga ham qulay yetadi', ru: 'Удобно достает до труднодоступных участков' }
+                    ],
+                    featured: false,
+                    isNew: true
+                }
 
 
 ];
