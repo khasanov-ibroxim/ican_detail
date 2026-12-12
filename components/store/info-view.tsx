@@ -1,6 +1,7 @@
 'use client';
 import {Link} from '@/components/link';
-import {ArrowRight, ShieldCheck, Gem, Headphones, Truck} from 'lucide-react';
+import {ArrowRight, ShieldCheck, Gem, Headphones, Truck, MapPin, Clock, Phone, Mail} from 'lucide-react';
+import {contactInfo} from '@/lib/store/contact-info';
 import {Button} from '@/components/ui/button';
 import {useStore} from './store-context';
 
@@ -65,10 +66,14 @@ export function InfoView({kind,inquiry}: { kind: 'about' | 'delivery' | 'faq' | 
                 <summary>{f.q}</summary>
                 <p>{f.a}</p></details>)}</>}{kind === 'contact' && <><p
             className="page-intro">{t('Mahsulot haqida savolingiz bormi? Biz sizga to‘g‘ri vositani tanlashda yordam berishga tayyormiz.', 'Есть вопрос о товаре? Мы готовы помочь выбрать подходящее средство.')}</p>
-            <div className="contact-note">{inquiry && <div className="inquiry-product"><strong>{t('So‘ralayotgan mahsulot:', 'Интересующий товар:')}</strong><p>{inquiry}</p></div>}<Headphones size={32} className="mb-5"/><h2
-                className="text-xl font-bold mb-3">{t('Aloqa ma’lumotlari tez orada', 'Контактные данные появятся скоро')}</h2>
-                <p>{t('Telefon, Telegram, Instagram va do‘kon manzili tasdiqlangandan keyin shu yerda ko‘rsatiladi.', 'Телефон, Telegram, Instagram и адрес магазина будут указаны после подтверждения.')}</p>
+            {inquiry && <div className="inquiry-product mb-6"><strong>{t('So‘ralayotgan mahsulot:', 'Интересующий товар:')}</strong><p>{inquiry}</p></div>}
+            <div className="contact-cards">
+                <a className="contact-card" href={contactInfo.phoneHref}><Phone size={22}/><span><small>{t('Telefon', 'Телефон')}</small><strong>{contactInfo.phone}</strong></span></a>
+                <a className="contact-card" href={contactInfo.emailHref}><Mail size={22}/><span><small>Email</small><strong>{contactInfo.email}</strong></span></a>
+                <a className="contact-card" href={contactInfo.mapUrl} target="_blank" rel="noreferrer"><MapPin size={22}/><span><small>{t('Manzil', 'Адрес')}</small><strong>{t(contactInfo.address.uz, contactInfo.address.ru)}</strong></span></a>
+                <div className="contact-card"><Clock size={22}/><span><small>{t('Ish vaqti', 'Часы работы')}</small><strong>{t(contactInfo.hours.uz, contactInfo.hours.ru)}</strong></span></div>
             </div>
+            <p className="contact-caption">{t('Qo‘ng‘iroq qiling yoki email orqali murojaat yuboring. Manzilni xaritada ochish uchun manzil kartasini bosing.', 'Позвоните нам или напишите на email. Нажмите на карточку адреса, чтобы открыть его на карте.')}</p>
             <Button asChild variant="hero" className="mt-8"><Link
                 to="/catalog">{t('Mahsulotlarni ko‘rish', 'Посмотреть товары')}<ArrowRight/></Link></Button></>}{kind === 'privacy' && <>
             <p className="page-intro">{t('Ushbu sayt mahsulotlar bilan tanishish uchun mo‘ljallangan.', 'Этот сайт предназначен для знакомства с товарами.')}</p>
