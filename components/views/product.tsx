@@ -1,4 +1,5 @@
 'use client';
+import {useState} from 'react';
 import {Link} from '@/components/link';
 import {Check, ArrowRight} from 'lucide-react';
 import {Button} from '@/components/ui/button';
@@ -9,36 +10,54 @@ import {ProductCard} from '@/components/store/product-card';
 export default function Product({p}: { p: ProductType }) {
     const {t, local} = useStore();
     const cat = categories.find(c => c.slug === p.category);
+    const gallery = p.images?.length ? p.images : [p.image];
+    const [activeImage, setActiveImage] = useState(gallery[0]);
+    const features = p.features?.length ? p.features : [
+        {uz: 'Avtomobil parvarishi uchun', ru: 'Для ухода за автомобилем'},
+        {uz: 'Qadoqdagi ko‘rsatmaga amal qiling', ru: 'Следуйте инструкции на упаковке'}
+    ];
+
     return <main className="page-main page-enter">
         <div className="shell">
             <div className="breadcrumbs"><Link to="/">{t('Bosh sahifa', 'Главная')}</Link><span>/</span><Link
-                to="/catalog">{t('Katalog', 'Каталог')}</Link><span>/</span><span>{p.brand}</span></div>
+                to="/catalog">{t('Katalog', 'Каталог')}</Link><span>/</span><span>{p.name}</span></div>
             <div className="detail-layout">
-                <div className="detail-image"><img src={p.image} alt={p.name} width={512} height={512}/></div>
-                <div className="detail-body"><p className="eyebrow">{p.brand}</p><h1>{p.name}</h1>
-                    <p>{local(p.description)}. {t('Avtomobilingizga ehtiyotkor parvarish va professional natija uchun tanlangan mahsulot.', 'Товар, подобранный для бережного ухода за автомобилем и профессионального результата.')}</p>
+                <div className="detail-gallery">
+                    <div className="detail-image"><img src={activeImage} alt={p.name} width={720} height={720}/></div>
+                    {gallery.length > 1 && <div className="detail-thumbs" aria-label={t('Mahsulot rasmlari', 'Фотографии товара')}>
+                        {gallery.map((src, index) => <button
+                            key={src}
+                            type="button"
+                            className={activeImage === src ? 'detail-thumb active' : 'detail-thumb'}
+                            onClick={() => setActiveImage(src)}
+                            aria-label={t('Rasm', 'Фото') + ' ' + (index + 1)}
+                            aria-pressed={activeImage === src}>
+                            <img src={src} alt={p.name + ' ' + (index + 1)} width={90} height={90}/>
+                        </button>)}
+                    </div>}
+                </div>
+                <div className="detail-body">
+                    <p className="eyebrow">{p.brand}</p>
+                    <h1>{p.name}</h1>
+                    <p>{local(p.description)}</p>
                     <ul>
-                        <li><Check size={17}/>{t('Avtomobil parvarishi uchun', 'Для ухода за автомобилем')}</li>
-                        <li><Check size={17}/>{t('Qulay foydalanish', 'Удобство использования')}</li>
-                        <li><Check size={17}/>{t('Detailing ishqibozlari uchun', 'Для любителей детейлинга')}</li>
+                        {features.map((feature, index) => <li key={index}><Check size={17}/>{local(feature)}</li>)}
                     </ul>
                     <div className="spec-row"><span>{t('Brend', 'Бренд')}</span><strong>{p.brand}</strong></div>
-                    <div className="spec-row">
-                        <span>{t('Kategoriya', 'Категория')}</span><strong>{cat ? local(cat.name) : ''}</strong></div>
-                    <div className="spec-row">
-                        <span>{t('Hajm / o‘lcham', 'Объём / размер')}</span><strong>{p.size}</strong></div>
+                    <div className="spec-row"><span>{t('Kategoriya', 'Категория')}</span><strong>{cat ? local(cat.name) : p.category}</strong></div>
+                    <div className="spec-row"><span>{t('Hajm / o‘lcham', 'Объём / размер')}</span><strong>{p.size || '—'}</strong></div>
+                    <div className="spec-row"><span>{t('Mahsulot kodi', 'Код товара')}</span><strong>{p.id}</strong></div>
                     <Button variant="hero" asChild className="mt-7"><Link
                         to={`/contact?product=${encodeURIComponent(p.name)}`}>{t('Mahsulot haqida so‘rash', 'Узнать о товаре')}<ArrowRight/></Link></Button>
                 </div>
             </div>
             <details className="faq-item" open>
                 <summary>{t('Foydalanish bo‘yicha tavsiyalar', 'Рекомендации по использованию')}</summary>
-                <p>{t('Ishlatishdan oldin ishlab chiqaruvchi ko‘rsatmalarini o‘qing. Vositaning yuzaga mosligini kichik, ko‘rinmaydigan joyda tekshiring. To‘g‘ridan-to‘g‘ri quyosh nuri ostida ishlatmang; qadoqdagi xavfsizlik ko‘rsatmalariga rioya qiling.', 'Перед использованием ознакомьтесь с инструкцией производителя. Проверьте совместимость на небольшом незаметном участке. Не работайте под прямыми солнечными лучами; соблюдайте рекомендации по безопасности на упаковке.')}</p>
+                <p>{t('Ishlatishdan oldin mahsulot qadoqidagi ko‘rsatmalarni o‘qing. Yuzaga mosligini kichik, ko‘rinmaydigan joyda tekshiring va ishlab chiqaruvchi tavsiyalariga amal qiling.', 'Перед использованием ознакомьтесь с инструкцией на упаковке. Проверьте совместимость на небольшом незаметном участке и следуйте рекомендациям производителя.')}</p>
             </details>
             <section className="section">
-                <div className="section-heading"><h2>{t('Sizga yoqishi mumkin', 'Вам также может понравиться')}</h2>
-                </div>
-                <div className="product-grid">{products.filter(v => v.id !== p.id).slice(0, 4).map(v => <ProductCard
+                <div className="section-heading"><h2>{t('Sizga yoqishi mumkin', 'Вам также может понравиться')}</h2></div>
+                <div className="product-grid">{products.filter(v => v.id !== p.id && v.category === p.category).slice(0, 4).map(v => <ProductCard
                     key={v.id} product={v}/>)}</div>
             </section>
         </div>
