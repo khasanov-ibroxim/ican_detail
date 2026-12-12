@@ -2703,30 +2703,7 @@ export const products: Product[] = [
                     featured: false,
                     isNew: true
                 },
-    {
-        id: 'ican-mikrofibra-14',
-        name: {
-            uz: "Polirovka uchun aplikator gubka",
-            ru: "Аппликатор-губка для полировки"
-        },
-        brand: 'iCan Detail',
-        category: 'mikrofibra',
-        image: "/images/microfiber_gubka/mikrofibra_16.png",
-        images: ["/images/microfiber_gubka/mikrofibra_16.png"],
-        description: {
-            uz: "Avtomobil yuzalariga parvarish vositalari va polirovka mahsulotlarini bir tekis surtish uchun mo‘ljallangan aplikator.",
-            ru: "Аппликатор для равномерного нанесения средств по уходу и полировочных составов на поверхности автомобиля."
-        },
-        size: "—",
-        features: [
-            {uz: "Bir tekis surtish imkoniyati", ru: "Равномерное нанесение средств"},
-            {uz: "Qulay ergonomik shakl", ru: "Удобная эргономичная форма"},
-            {uz: "Parvarish vositalari uchun mos", ru: "Подходит для средств по уходу"},
-            {uz: "Qayta foydalanish mumkin", ru: "Можно использовать повторно"}
-        ],
-        featured: false,
-        isNew: true
-    },
+
     {
         id: 'ican-mikrofibra-15',
         name: {
