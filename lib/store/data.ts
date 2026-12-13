@@ -73,8 +73,8 @@ export const products: Product[] = [
         name: {uz: "UNION — Terini tozalagich", ru: "UNION — Очиститель кожи"},
         brand: 'UNION',
         category: 'avtokimyo',
-        image: "/images/autoximiya/autoximiya_1.png",
-        images: ["/images/autoximiya/autoximiya_1.png"],
+        image: "/images/autoximiya/autoximiya_1.jpg",
+        images: ["/images/autoximiya/autoximiya_1.jpg"],
         description: {
             uz: "Teri yuzalarini chuqur va xavfsiz tozalash, kir va yog‘ izlarini ketkazish uchun vosita.",
             ru: "Средство для глубокого и безопасного очищения кожи, удаления грязи и жирных следов."
@@ -92,8 +92,8 @@ export const products: Product[] = [
         name: {uz: "VENUS — Kislotali shampun", ru: "VENUS — Кислотный шампунь"},
         brand: 'VENUS',
         category: 'avtokimyo',
-        image: "/images/autoximiya/autoximiya_2.png",
-        images: ["/images/autoximiya/autoximiya_2.png"],
+        image: "/images/autoximiya/autoximiya_2.jpg",
+        images: ["/images/autoximiya/autoximiya_2.jpg"],
         description: {
             uz: "Qo‘lda yuvish uchun kislotali shampun. Mineral qoldiqlarni kamaytirish va kuzovni tozalash uchun.",
             ru: "Кислотный шампунь для ручной мойки автомобиля и удаления минеральных отложений."
@@ -111,8 +111,8 @@ export const products: Product[] = [
         name: {uz: "SABRE — Salon tozalovchisi", ru: "SABRE — Очиститель салона"},
         brand: 'SABRE',
         category: 'avtokimyo',
-        image: "/images/autoximiya/autoximiya_3.png",
-        images: ["/images/autoximiya/autoximiya_3.png"],
+        image: "/images/autoximiya/autoximiya_3.jpg",
+        images: ["/images/autoximiya/autoximiya_3.jpg"],
         description: {
             uz: "Salon, panel va plastik yuzalarni chuqur tozalash uchun vosita.",
             ru: "Средство для глубокой очистки салона, панелей и пластиковых поверхностей."
@@ -130,8 +130,8 @@ export const products: Product[] = [
         name: {uz: "NEBULA — Plastik himoyasi", ru: "NEBULA — Защита пластика"},
         brand: 'NEBULA',
         category: 'avtokimyo',
-        image: "/images/autoximiya/autoximiya_4.png",
-        images: ["/images/autoximiya/autoximiya_4.png"],
+        image: "/images/autoximiya/autoximiya_4.jpg",
+        images: ["/images/autoximiya/autoximiya_4.jpg"],
         description: {
             uz: "Avtomobilning tashqi plastik qismlarini parvarishlash va himoyalash vositasi.",
             ru: "Средство для ухода и защиты наружных пластиковых деталей автомобиля."
@@ -152,8 +152,8 @@ export const products: Product[] = [
         },
         brand: 'FIREBALL',
         category: 'avtokimyo',
-        image: "/images/autoximiya/autoximiya_5.png",
-        images: ["/images/autoximiya/autoximiya_5.png"],
+        image: "/images/autoximiya/autoximiya_5.jpg",
+        images: ["/images/autoximiya/autoximiya_5.jpg"],
         description: {
             uz: "Avtomobil kuzovini yuvish uchun yuqori konsentratsiyali shampun. Kuchli va zich ko‘pik hosil qilib, avtomobil yuzasini samarali tozalaydi.",
             ru: "Высококонцентрированный шампунь для мойки кузова автомобиля. Образует обильную плотную пену и эффективно очищает поверхность."
@@ -188,8 +188,8 @@ export const products: Product[] = [
         },
         brand: 'FIREBALL',
         category: 'avtokimyo',
-        image: "/images/autoximiya/autoximiya_6.png",
-        images: ["/images/autoximiya/autoximiya_6.png"],
+        image: "/images/autoximiya/autoximiya_6.jpg",
+        images: ["/images/autoximiya/autoximiya_6.jpg"],
         description: {
             uz: "Grafen texnologiyasi asosidagi avtomobil kuzovi uchun himoya qoplamasi. Yuzaga gidrofob xususiyat beradi, rangni boyitadi va tashqi ta’sirlardan himoya qilishga yordam beradi.",
             ru: "Защитное покрытие для кузова автомобиля на основе графеновой технологии. Придаёт поверхности гидрофобные свойства, усиливает насыщенность цвета и помогает защитить кузов от внешних воздействий."
@@ -224,8 +224,8 @@ export const products: Product[] = [
         },
         brand: 'FIREBALL',
         category: 'avtokimyo',
-        image: "/images/autoximiya/autoximiya_7.png",
-        images: ["/images/autoximiya/autoximiya_7.png"],
+        image: "/images/autoximiya/autoximiya_7.jpg",
+        images: ["/images/autoximiya/autoximiya_7.jpg"],
         description: {
             uz: "Avtomobil kuzovi uchun yuqori sifatli keramik himoya qoplamasi. Yuzaga chuqur, oynadek yaltirash beradi, suv va kirni itaradi hamda tashqi ta’sirlardan himoya qiladi.",
             ru: "Высококачественное керамическое защитное покрытие для кузова автомобиля. Придаёт поверхности глубокий зеркальный блеск, отталкивает воду и грязь, защищает от внешних воздействий."
@@ -264,10 +264,10 @@ export const products: Product[] = [
         },
         brand: 'iCan Detail',
         category: 'avtokimyo',
-        image: "/images/autoximiya/autoximiya_9.png",
+        image: "/images/autoximiya/autoximiya_9.jpg",
         images: [
-            "/images/autoximiya/autoximiya_9.png",
-            "/images/autoximiya/autoximiya_9_1.png"
+            "/images/autoximiya/autoximiya_9.jpg",
+            "/images/autoximiya/autoximiya_9_1.jpg"
         ],
         description: {
             uz: "Tonirovka va PPF plyonkalarini o‘rnatish uchun mo‘ljallangan ko‘p funksiyali tozalash eritmasi. Yuzalarni chang va kirdan tozalaydi, plyonkani o‘rnatish jarayonida yaxshi sirpanish va tekis joylashishni ta’minlaydi.",
@@ -307,8 +307,8 @@ export const products: Product[] = [
         },
         brand: 'iCan Detail',
         category: 'avtokimyo',
-        image: "/images/autoximiya/autoximiya_10.png",
-        images: ["/images/autoximiya/autoximiya_10.png"],
+        image: "/images/autoximiya/autoximiya_10.jpg",
+        images: ["/images/autoximiya/autoximiya_10.jpg"],
         description: {
             uz: "PPF va avtomobil plyonkalaridan yelim qoldiqlarini ketkazish uchun maxsus vosita. Chuqur ta’sir qiluvchi formulasi plyonka yuzasidagi yopishqoq qoldiqlarni tez va samarali tozalashga yordam beradi.",
             ru: "Специальное средство для удаления клеевых остатков с PPF и автомобильных плёнок. Благодаря глубоко проникающей формуле помогает быстро и эффективно очищать поверхность от остатков клея."
@@ -344,8 +344,8 @@ export const products: Product[] = [
         name: {uz: "Fiber Shampoo — Mikrofibra shampuni", ru: "Fiber Shampoo — Шампунь для микрофибры"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
-        image: "/images/autoximiya/autoximiya_11.png",
-        images: ["/images/autoximiya/autoximiya_11.png"],
+        image: "/images/autoximiya/autoximiya_11.jpg",
+        images: ["/images/autoximiya/autoximiya_11.jpg"],
         description: {
             uz: "Mikrofibra matolarini tozalash uchun maxsus shampun. Kir, yog‘ va kimyoviy qoldiqlarni tolalarga zarar yetkazmasdan tozalaydi.",
             ru: "Специальный шампунь для очистки микрофибры. Удаляет грязь, жир и химические остатки, не повреждая волокна."
@@ -365,8 +365,8 @@ export const products: Product[] = [
         name: {uz: "M440 Ultra Finishing Polish", ru: "M440 Ultra Finishing Polish"},
         brand: 'MACWAG',
         category: 'avtokimyo',
-        image: "/images/autoximiya/autoximiya_12.png",
-        images: ["/images/autoximiya/autoximiya_12.png"],
+        image: "/images/autoximiya/autoximiya_12.jpg",
+        images: ["/images/autoximiya/autoximiya_12.jpg"],
         description: {uz: "Avtokimyo turkumidagi mahsulot. Aniq xususiyatlar va qo‘llash tartibi mahsulot qadoqidagi ma’lumot asosida belgilanadi.", ru: "Товар из категории автохимии. Точные характеристики и способ применения следует уточнять по информации на упаковке."},
         size: "—",
         features: [
@@ -383,8 +383,8 @@ export const products: Product[] = [
         name: {uz: "Nano Shampoo — Avtomobil shampuni", ru: "Nano Shampoo — Автомобильный шампунь"},
         brand: 'MACWAG',
         category: 'avtokimyo',
-        image: "/images/autoximiya/autoximiya_13.png",
-        images: ["/images/autoximiya/autoximiya_13.png"],
+        image: "/images/autoximiya/autoximiya_13.jpg",
+        images: ["/images/autoximiya/autoximiya_13.jpg"],
         description: {
             uz: "Avtomobil kuzovini yuvish uchun mo‘ljallangan kuchli ko‘pik hosil qiluvchi shampun. Kir va yog‘ qoldiqlarini samarali tozalaydi.",
             ru: "Автомобильный шампунь с образованием обильной пены. Эффективно удаляет грязь и жировые загрязнения."
@@ -404,8 +404,8 @@ export const products: Product[] = [
         name: {uz: "METEOR — Salon tozalagichi", ru: "METEOR — Очиститель салона"},
         brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
-        image: "/images/autoximiya/autoximiya_14.png",
-        images: ["/images/autoximiya/autoximiya_14.png"],
+        image: "/images/autoximiya/autoximiya_14.jpg",
+        images: ["/images/autoximiya/autoximiya_14.jpg"],
         description: {
             uz: "Avtomobil salonining ichki qismlarini tozalash uchun vosita. Mato, charm, plastmassa va vinil qoplamalardagi dog‘ hamda kirlarni ketkazishga yordam beradi.",
             ru: "Средство для очистки внутренних поверхностей автомобильного салона. Помогает удалять пятна и загрязнения с ткани, кожи, пластика и виниловых покрытий."
@@ -425,8 +425,8 @@ export const products: Product[] = [
         name: {uz: "LEIA — Kvartsli sut", ru: "LEIA — Кварцевое молочко"},
         brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
-        image: "/images/autoximiya/autoximiya_15.png",
-        images: ["/images/autoximiya/autoximiya_15.png"],
+        image: "/images/autoximiya/autoximiya_15.jpg",
+        images: ["/images/autoximiya/autoximiya_15.jpg"],
         description: {
             uz: "Charm yuzalarni parvarishlash uchun kvartsli sut. Terini oziqlantirish, yumshatish va elastikligini saqlashga yordam beradi.",
             ru: "Кварцевое молочко для ухода за кожей. Помогает питать, смягчать кожу и поддерживать её эластичность."
@@ -446,8 +446,8 @@ export const products: Product[] = [
         name: {uz: "Solar Film Adhesive Remover", ru: "Solar Film Adhesive Remover"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
-        image: "/images/autoximiya/autoximiya_16.png",
-        images: ["/images/autoximiya/autoximiya_16.png"],
+        image: "/images/autoximiya/autoximiya_16.jpg",
+        images: ["/images/autoximiya/autoximiya_16.jpg"],
         description: {
             uz: "Avtomobil oynalaridagi quyoshdan himoya plyonkasi va uning yelim qoldiqlarini olib tashlash uchun maxsus vosita. Neytral formulaga ega.",
             ru: "Специальное средство для удаления солнцезащитной плёнки и остатков клея с автомобильных стёкол. Обладает нейтральной формулой."
@@ -467,8 +467,8 @@ export const products: Product[] = [
         name: {uz: "ALIEN — Antisilikon", ru: "ALIEN — Антисиликон"},
         brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
-        image: "/images/autoximiya/autoximiya_17.png",
-        images: ["/images/autoximiya/autoximiya_17.png"],
+        image: "/images/autoximiya/autoximiya_17.jpg",
+        images: ["/images/autoximiya/autoximiya_17.jpg"],
         description: {
             uz: "Avtomobil yuzalarini silikon va yog‘ qoldiqlaridan tozalash uchun antisilikon vosita. Plyonka va PPF yopishtirishdan oldin yuzani tayyorlashda qo‘llanadi.",
             ru: "Антисиликоновое средство для удаления силикона и жировых остатков с автомобильных поверхностей. Используется для подготовки поверхности перед нанесением плёнки и PPF."
@@ -488,8 +488,8 @@ export const products: Product[] = [
         name: {uz: "ACID GLASS — Kislotali shisha tozalagich", ru: "ACID GLASS — Кислотный очиститель стекла"},
         brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
-        image: "/images/autoximiya/autoximiya_18.png",
-        images: ["/images/autoximiya/autoximiya_18.png"],
+        image: "/images/autoximiya/autoximiya_18.jpg",
+        images: ["/images/autoximiya/autoximiya_18.jpg"],
         description: {
             uz: "Avtomobil oynalaridagi ohak, suv dog‘lari va mineral izlarni ketkazish uchun mo‘ljallangan kislotali tozalagich.",
             ru: "Кислотный очиститель для удаления известкового налёта, водных пятен и минеральных следов с автомобильных стёкол."
@@ -509,8 +509,8 @@ export const products: Product[] = [
         name: {uz: "BELKA — Qo‘l yuvish uchun avto shampun", ru: "BELKA — Автошампунь для ручной мойки"},
         brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
-        image: "/images/autoximiya/autoximiya_20.png",
-        images: ["/images/autoximiya/autoximiya_20.png"],
+        image: "/images/autoximiya/autoximiya_20.jpg",
+        images: ["/images/autoximiya/autoximiya_20.jpg"],
         description: {
             uz: "Avtomobil kuzovini qo‘lda yuvish uchun mo‘ljallangan avto shampun. Ko‘p miqdorda ko‘pik hosil qilib, kirlarni samarali tozalaydi.",
             ru: "Автошампунь для ручной мойки кузова автомобиля. Образует обильную пену и эффективно очищает загрязнения."
@@ -530,8 +530,8 @@ export const products: Product[] = [
         name: { uz: 'CARPRO C.Quartz Lite — Keramik qoplama', ru: 'CARPRO C.Quartz Lite — Керамическое покрытие' },
         brand: 'CARPRO',
         category: 'avtokimyo',
-        image: '/images/autoximiya/autoximiya_31.png',
-        images: ['/images/autoximiya/autoximiya_31.png'],
+        image: '/images/autoximiya/autoximiya_31.jpg',
+        images: ['/images/autoximiya/autoximiya_31.jpg'],
         description: {
             uz: 'Avtomobil kuzovi uchun keramik himoya qoplamasi. Kuchli gidrofob xususiyatga ega va 6 oydan ortiq himoya muddatini ta’minlaydi.',
             ru: 'Керамическое защитное покрытие для кузова автомобиля. Обладает выраженным гидрофобным эффектом и обеспечивает защиту более 6 месяцев.'
@@ -550,8 +550,8 @@ export const products: Product[] = [
         name: { uz: 'MACWAG M210 — Kuchli polirovka pastasi', ru: 'MACWAG M210 — Абразивная полировальная паста' },
         brand: 'MACWAG',
         category: 'avtokimyo',
-        image: '/images/autoximiya/autoximiya_32.png',
-        images: ['/images/autoximiya/autoximiya_32.png'],
+        image: '/images/autoximiya/autoximiya_32.jpg',
+        images: ['/images/autoximiya/autoximiya_32.jpg'],
         description: {
             uz: 'Kuzovdagi chuqur tirnalishlar va nuqsonlarni bartaraf etish uchun professional polirovka pastasi.',
             ru: 'Профессиональная полировальная паста для удаления глубоких царапин и дефектов лакокрасочного покрытия.'
@@ -571,8 +571,8 @@ export const products: Product[] = [
         name: { uz: 'SPACE COSMETICS APOLLO — Teri oziqlantiruvchi essensiya', ru: 'SPACE COSMETICS APOLLO — Питательная эссенция для кожи' },
         brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
-        image: '/images/autoximiya/autoximiya_21.png',
-        images: ['/images/autoximiya/autoximiya_21.png'],
+        image: '/images/autoximiya/autoximiya_21.jpg',
+        images: ['/images/autoximiya/autoximiya_21.jpg'],
         description: {
             uz: 'Avtomobil salonidagi charm yuzalarni oziqlantirish, yumshatish va tashqi ta’sirlardan himoyalash uchun vosita.',
             ru: 'Средство для питания, смягчения и защиты кожаных поверхностей автомобильного салона.'
@@ -592,8 +592,8 @@ export const products: Product[] = [
         name: { uz: 'SPACE COSMETICS HYDRA — Keramik shampun', ru: 'SPACE COSMETICS HYDRA — Керамический шампунь' },
         brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
-        image: '/images/autoximiya/autoximiya_22.png',
-        images: ['/images/autoximiya/autoximiya_22.png'],
+        image: '/images/autoximiya/autoximiya_22.jpg',
+        images: ['/images/autoximiya/autoximiya_22.jpg'],
         description: {
             uz: 'Avtomobil kuzovini chuqur tozalash va keramik himoya qatlamini mustahkamlash uchun ko‘pikli shampun.',
             ru: 'Пенный шампунь для глубокой очистки кузова автомобиля и укрепления керамического защитного слоя.'
@@ -613,8 +613,8 @@ export const products: Product[] = [
         name: { uz: 'SPACE COSMETICS ACID GLASS — Kislotali shisha tozalagich', ru: 'SPACE COSMETICS ACID GLASS — Кислотный очиститель стекла' },
         brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
-        image: '/images/autoximiya/autoximiya_23.png',
-        images: ['/images/autoximiya/autoximiya_23.png'],
+        image: '/images/autoximiya/autoximiya_23.jpg',
+        images: ['/images/autoximiya/autoximiya_23.jpg'],
         description: {
             uz: 'Avtomobil oynalaridagi ohak, suv dog‘lari va mineral qoldiqlarni ketkazish uchun maxsus tozalagich.',
             ru: 'Специальное средство для удаления известкового налёта, водных пятен и минеральных отложений со стёкол автомобиля.'
@@ -634,8 +634,8 @@ export const products: Product[] = [
         name: { uz: 'SPACE COSMETICS SATIN MATTER — Shinalar uchun qoraytiruvchi', ru: 'SPACE COSMETICS SATIN MATTER — Чернение шин' },
         brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
-        image: '/images/autoximiya/autoximiya_24.png',
-        images: ['/images/autoximiya/autoximiya_24.png'],
+        image: '/images/autoximiya/autoximiya_24.jpg',
+        images: ['/images/autoximiya/autoximiya_24.jpg'],
         description: {
             uz: 'Shinalarga chuqur qora rang va satin effekt beruvchi, ularni parvarishlash va himoyalash vositasi.',
             ru: 'Средство для ухода и защиты шин, придающее глубокий чёрный цвет и сатиновый эффект.'
@@ -655,8 +655,8 @@ export const products: Product[] = [
         name: { uz: 'SPACE COSMETICS ORION — PPF o‘rnatish geli', ru: 'SPACE COSMETICS ORION — Гель для установки PPF' },
         brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
-        image: '/images/autoximiya/autoximiya_25.png',
-        images: ['/images/autoximiya/autoximiya_25.png'],
+        image: '/images/autoximiya/autoximiya_25.jpg',
+        images: ['/images/autoximiya/autoximiya_25.jpg'],
         description: {
             uz: 'PPF himoya plyonkasini avtomobil yuzasiga aniq va sifatli o‘rnatishni osonlashtiruvchi gel.',
             ru: 'Гель, облегчающий точную и качественную установку защитной PPF-плёнки на поверхность автомобиля.'
@@ -676,8 +676,8 @@ export const products: Product[] = [
         name: { uz: 'SPACE COSMETICS EMISSION — Salon konservanti', ru: 'SPACE COSMETICS EMISSION — Консервант салона' },
         brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
-        image: '/images/autoximiya/autoximiya_26.png',
-        images: ['/images/autoximiya/autoximiya_26.png'],
+        image: '/images/autoximiya/autoximiya_26.jpg',
+        images: ['/images/autoximiya/autoximiya_26.jpg'],
         description: {
             uz: 'Avtomobil salonidagi plastik, rezina va vinil qismlarni parvarishlash, yangilash va himoyalash vositasi.',
             ru: 'Средство для ухода, обновления и защиты пластиковых, резиновых и виниловых элементов салона автомобиля.'
@@ -697,8 +697,8 @@ export const products: Product[] = [
         name: { uz: 'SPACE COSMETICS MERZISE — Kam ko‘piklanadigan kimyoviy tozalagich', ru: 'SPACE COSMETICS MERZISE — Низкопенное средство для химчистки' },
         brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
-        image: '/images/autoximiya/autoximiya_27.png',
-        images: ['/images/autoximiya/autoximiya_27.png'],
+        image: '/images/autoximiya/autoximiya_27.jpg',
+        images: ['/images/autoximiya/autoximiya_27.jpg'],
         description: {
             uz: 'Avtomobil salonidagi mato va alkantara yuzalarni chuqur tozalash uchun kam ko‘piklanadigan vosita.',
             ru: 'Низкопенное средство для глубокой химчистки тканевых поверхностей и алькантары в салоне автомобиля.'
@@ -718,8 +718,8 @@ export const products: Product[] = [
         name: { uz: 'SPACE COSMETICS ANTI GRAVITY — Yelim va ifloslik tozalagich', ru: 'SPACE COSMETICS ANTI GRAVITY — Очиститель клея и загрязнений' },
         brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
-        image: '/images/autoximiya/autoximiya_30.png',
-        images: ['/images/autoximiya/autoximiya_30.png'],
+        image: '/images/autoximiya/autoximiya_30.jpg',
+        images: ['/images/autoximiya/autoximiya_30.jpg'],
         description: {
             uz: 'Avtomobil yuzalaridagi yelim, skotch, stiker, plyonka, bo‘yoq va siyoh izlarini tozalash uchun vosita.',
             ru: 'Средство для удаления клея, скотча, следов наклеек, плёнки, краски и чернил с автомобильных поверхностей.'
@@ -739,8 +739,8 @@ export const products: Product[] = [
         name: {uz: "APOPHIS", ru: "APOPHIS"},
         brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
-        image: "/images/autoximiya/autoximiya_35.png",
-        images: ["/images/autoximiya/autoximiya_35.png"],
+        image: "/images/autoximiya/autoximiya_35.jpg",
+        images: ["/images/autoximiya/autoximiya_35.jpg"],
         description: {
             uz: "Bitum, smola va yo‘l dog‘larini avtomobil yuzasidan samarali ketkazuvchi vosita.",
             ru: "Средство для эффективного удаления битума, смолы и дорожных загрязнений с поверхности автомобиля."
@@ -759,8 +759,8 @@ export const products: Product[] = [
         name: {uz: "Avtokimyo #37", ru: "Автохимия №37"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
-        image: "/images/autoximiya/autoximiya_37.png",
-        images: ["/images/autoximiya/autoximiya_37.png"],
+        image: "/images/autoximiya/autoximiya_37.jpg",
+        images: ["/images/autoximiya/autoximiya_37.jpg"],
         description: {
             uz: "Avtomobil kuzovi uchun nano-keramik himoya qoplamasi. 10H qattiqlik, kimyoviy va ultrabinafsha nurlariga chidamlilik hamda kristall yaltiroqlik xususiyatlariga ega.",
             ru: "Нанокерамическое защитное покрытие для кузова автомобиля. Обладает твёрдостью 10H, устойчивостью к химическим веществам и ультрафиолету, придаёт поверхности кристальный блеск."
@@ -779,8 +779,8 @@ export const products: Product[] = [
         name: {uz: "UMBRA", ru: "UMBRA"},
         brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
-        image: "/images/autoximiya/autoximiya_38.png",
-        images: ["/images/autoximiya/autoximiya_38.png"],
+        image: "/images/autoximiya/autoximiya_38.jpg",
+        images: ["/images/autoximiya/autoximiya_38.jpg"],
         description: {
             uz: "Salon, plastik, rezina va bo‘yalgan yuzalar uchun universal tozalagich. Kir va yog‘ izlarini samarali tozalaydi.",
             ru: "Универсальный очиститель для салона, пластика, резины и окрашенных поверхностей. Эффективно удаляет грязь и жирные следы."
@@ -799,8 +799,8 @@ export const products: Product[] = [
         name: {uz: "ZOLTAN", ru: "ZOLTAN"},
         brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
-        image: "/images/autoximiya/autoximiya_39.png",
-        images: ["/images/autoximiya/autoximiya_39.png"],
+        image: "/images/autoximiya/autoximiya_39.jpg",
+        images: ["/images/autoximiya/autoximiya_39.jpg"],
         description: {
             uz: "Bitum, smola va yo‘l kirlarini ketkazuvchi maxsus tozalagich. Kuzov, disk va plastik elementlar uchun mo‘ljallangan.",
             ru: "Специальный очиститель для удаления битума, смолы и дорожных загрязнений. Предназначен для кузова, дисков и пластиковых элементов."
@@ -819,8 +819,8 @@ export const products: Product[] = [
         name: {uz: "CHALLENGER", ru: "CHALLENGER"},
         brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
-        image: "/images/autoximiya/autoximiya_40.png",
-        images: ["/images/autoximiya/autoximiya_40.png"],
+        image: "/images/autoximiya/autoximiya_40.jpg",
+        images: ["/images/autoximiya/autoximiya_40.jpg"],
         description: {
             uz: "Avtomobil saloni, mato, tekstil va plastik yuzalardagi dog‘larni ketkazuvchi tozalagich. Matoni yangilab, yumshatishga yordam beradi.",
             ru: "Очиститель пятен для автомобильного салона, ткани, текстиля и пластиковых поверхностей. Помогает освежить и смягчить материал."
@@ -839,8 +839,8 @@ export const products: Product[] = [
         name: {uz: "ADHESIVE REMOVER", ru: "ADHESIVE REMOVER"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
-        image: "/images/autoximiya/autoximiya_42.png",
-        images: ["/images/autoximiya/autoximiya_42.png"],
+        image: "/images/autoximiya/autoximiya_42.jpg",
+        images: ["/images/autoximiya/autoximiya_42.jpg"],
         description: {
             uz: "Yelim va yopishtiruvchi moddalar qoldiqlarini ketkazuvchi maxsus vosita. Bo‘yoq va PPF yuzalaridagi yelim izlarini tozalash uchun mo‘ljallangan.",
             ru: "Специальное средство для удаления остатков клея и клеевых составов. Предназначено для очистки следов клея с лакокрасочных поверхностей и PPF."
@@ -859,10 +859,10 @@ export const products: Product[] = [
         name: {uz: "SPECTRUM", ru: "SPECTRUM"},
         brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
-        image: "/images/autoximiya/autoximiya_43.png",
+        image: "/images/autoximiya/autoximiya_43.jpg",
         images: [
-            "/images/autoximiya/autoximiya_43.png",
-            "/images/autoximiya/autoximiya_33.png"
+            "/images/autoximiya/autoximiya_43.jpg",
+            "/images/autoximiya/autoximiya_33.jpg"
         ],
         description: {
             uz: "Konditsioner effektiga ega kimyoviy tozalagich. Salon matolari, velur va plastik yuzalarni chuqur tozalaydi, yangilaydi va matoga yumshoqlik beradi.",
@@ -882,8 +882,8 @@ export const products: Product[] = [
         name: {uz: "TANOS", ru: "TANOS"},
         brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
-        image: "/images/autoximiya/autoximiya_44.png",
-        images: ["/images/autoximiya/autoximiya_44.png"],
+        image: "/images/autoximiya/autoximiya_44.jpg",
+        images: ["/images/autoximiya/autoximiya_44.jpg"],
         description: {
             uz: "Avtomobil yuzalarida suvdan qolgan mineral dog‘lar va ohak izlarini ketkazuvchi maxsus vosita.",
             ru: "Специальное средство для удаления минеральных пятен и следов водного камня с автомобильных поверхностей."
@@ -902,8 +902,8 @@ export const products: Product[] = [
         name: {uz: "APS", ru: "APS"},
         brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
-        image: "/images/autoximiya/autoximiya_45.png",
-        images: ["/images/autoximiya/autoximiya_45.png"],
+        image: "/images/autoximiya/autoximiya_45.jpg",
+        images: ["/images/autoximiya/autoximiya_45.jpg"],
         description: {
             uz: "Avtomobilni kontaktsiz yuvish uchun universal shampun. Barqaror ko‘pik hosil qilib, turli ifloslanishlarni samarali ketkazadi.",
             ru: "Универсальный шампунь для бесконтактной мойки автомобиля. Образует устойчивую пену и эффективно удаляет различные загрязнения."
@@ -922,8 +922,8 @@ export const products: Product[] = [
         name: {uz: 'Koch Chemie H9 02 Heavy Cut — abraziv pasta', ru: 'Koch Chemie H9 02 Heavy Cut — абразивная паста'},
         brand: 'Koch Chemie',
         category: 'avtokimyo',
-        image: "/images/autoximiya/autoximiya_46.png",
-        images: ["/images/autoximiya/autoximiya_46.png"],
+        image: "/images/autoximiya/autoximiya_46.jpg",
+        images: ["/images/autoximiya/autoximiya_46.jpg"],
         description: {uz: "Kuchli kesish xususiyatiga ega, chuqur tirnalishlarni bartaraf etishga mo‘ljallangan silikon­siz abraziv polirovka pastasi.", ru: "Абразивная полировальная паста без силикона с высокой режущей способностью для удаления глубоких царапин."},
         size: "—",
         features: [{uz: "Kuchli kesish quvvati", ru: "Высокая режущая способность"}, {uz: "Silikonsiz formula", ru: "Формула без силикона"}, {uz: "Turli bo‘yoq turlariga mos", ru: "Подходит для разных типов лакокрасочного покрытия"}],
@@ -935,8 +935,8 @@ export const products: Product[] = [
         name: {uz: 'Space Cosmetics Apophis — bitum dog‘larini tozalagich', ru: 'Space Cosmetics Apophis — очиститель битумных пятен'},
         brand: 'Space Cosmetics',
         category: 'avtokimyo',
-        image: "/images/autoximiya/autoximiya_48.png",
-        images: ["/images/autoximiya/autoximiya_48.png"],
+        image: "/images/autoximiya/autoximiya_48.jpg",
+        images: ["/images/autoximiya/autoximiya_48.jpg"],
         description: {uz: "Kuzov yuzasidagi bitum, smola va yo‘l dog‘larini tozalash uchun mo‘ljallangan vosita.", ru: "Средство для удаления битума, смолы и дорожных загрязнений с кузова автомобиля."},
         size: "500 ml",
         features: [{uz: "Bitum va smola dog‘larini ketkazadi", ru: "Удаляет пятна битума и смолы"}, {uz: "Bo‘yoq va lak qatlamiga ehtiyotkor", ru: "Бережно воздействует на лакокрасочное покрытие"}, {uz: "Qoldiqsiz tozalash", ru: "Очищает без следов"}],
@@ -948,8 +948,8 @@ export const products: Product[] = [
         name: {uz: 'Space Cosmetics Comet — shisha tozalagich', ru: 'Space Cosmetics Comet — очиститель стекол'},
         brand: 'Space Cosmetics',
         category: 'avtokimyo',
-        image: "/images/autoximiya/autoximiya_49.png",
-        images: ["/images/autoximiya/autoximiya_49.png"],
+        image: "/images/autoximiya/autoximiya_49.jpg",
+        images: ["/images/autoximiya/autoximiya_49.jpg"],
         description: {uz: "Avtomobil oynalari va shisha yuzalardagi yog‘, kir hamda dog‘larni tozalash uchun vosita.", ru: "Средство для очистки автомобильных стекол от жира, грязи и различных загрязнений."},
         size: "500 ml",
         features: [{uz: "Shisha yuzalarni samarali tozalaydi", ru: "Эффективно очищает стеклянные поверхности"}, {uz: "Iz qoldirmaydi", ru: "Не оставляет разводов"}, {uz: "Oyna va ko‘zgular uchun mos", ru: "Подходит для стекол и зеркал"}],
@@ -961,8 +961,8 @@ export const products: Product[] = [
         name: {uz: 'Car Guys Tire Shine — shina parvarish vositasi', ru: 'Car Guys Tire Shine — средство для ухода за шинами'},
         brand: 'Car Guys',
         category: 'avtokimyo',
-        image: "/images/autoximiya/autoximiya_53.png",
-        images: ["/images/autoximiya/autoximiya_53.png"],
+        image: "/images/autoximiya/autoximiya_53.jpg",
+        images: ["/images/autoximiya/autoximiya_53.jpg"],
         description: {uz: "Avtomobil shinalariga toza va yaltiroq ko‘rinish berish uchun mo‘ljallangan parvarish vositasi.", ru: "Средство для ухода за автомобильными шинами, придающее им чистый и блестящий вид."},
         size: "—",
         features: [{uz: "Shinalarga yaltiroq ko‘rinish beradi", ru: "Придает шинам блеск"}, {uz: "Qo‘llash qulay", ru: "Удобно в применении"}],
@@ -974,8 +974,8 @@ export const products: Product[] = [
         name: {uz: 'Space Cosmetics Hubble — shisha tozalagich', ru: 'Space Cosmetics Hubble — очиститель стекол'},
         brand: 'Space Cosmetics',
         category: 'avtokimyo',
-        image: "/images/autoximiya/autoximiya_54.png",
-        images: ["/images/autoximiya/autoximiya_54.png"],
+        image: "/images/autoximiya/autoximiya_54.jpg",
+        images: ["/images/autoximiya/autoximiya_54.jpg"],
         description: {uz: "Shisha yuzalarni chuqur tozalash, dog‘ va izlarni kamaytirish uchun mo‘ljallangan vosita.", ru: "Средство для глубокой очистки стеклянных поверхностей от пятен и следов."},
         size: "200 ml",
         features: [{uz: "Shisha yuzalarni chuqur tozalaydi", ru: "Глубоко очищает стеклянные поверхности"}, {uz: "Iz qoldirmaydi", ru: "Не оставляет следов"}, {uz: "Shaffoflikni yaxshilaydi", ru: "Улучшает прозрачность"}],
@@ -987,8 +987,8 @@ export const products: Product[] = [
         name: {uz: 'Space Cosmetics Mars — sitrusli tozalagich', ru: 'Space Cosmetics Mars — цитрусовый очиститель'},
         brand: 'Space Cosmetics',
         category: 'avtokimyo',
-        image: "/images/autoximiya/autoximiya_55.png",
-        images: ["/images/autoximiya/autoximiya_55.png"],
+        image: "/images/autoximiya/autoximiya_55.jpg",
+        images: ["/images/autoximiya/autoximiya_55.jpg"],
         description: {uz: "Sitrus asosidagi tozalagich. Yuzalardagi yog‘ va turli ifloslanishlarni ketkazishga yordam beradi.", ru: "Очиститель на основе цитрусовых компонентов для удаления жира и различных загрязнений с поверхностей."},
         size: "400 ml",
         features: [{uz: "Yog‘ va kirlarni samarali eritadi", ru: "Эффективно растворяет жир и грязь"}, {uz: "Qoldiqsiz tozalash", ru: "Очищает без остатка"}, {uz: "Bo‘yoq va plastik uchun mos", ru: "Подходит для лакокрасочных и пластиковых поверхностей"}],
@@ -1000,8 +1000,8 @@ export const products: Product[] = [
         name: {uz: 'Space Cosmetics Chronos — polirovka pastasi', ru: 'Space Cosmetics Chronos — полировальная паста'},
         brand: 'Space Cosmetics',
         category: 'avtokimyo',
-        image: "/images/autoximiya/autoximiya_56.png",
-        images: ["/images/autoximiya/autoximiya_56.png"],
+        image: "/images/autoximiya/autoximiya_56.jpg",
+        images: ["/images/autoximiya/autoximiya_56.jpg"],
         description: {uz: "Alyuminiy va xrom yuzalarni jilolash, silliq va yaltiroq natija olish uchun polirovka pastasi.", ru: "Полировальная паста для придания гладкости и блеска поверхностям из алюминия и хрома."},
         size: "200 ml",
         features: [{uz: "Alyuminiy va xrom yuzalarni jilolaydi", ru: "Полирует поверхности из алюминия и хрома"}, {uz: "Tekis va yaltiroq sirt hosil qiladi", ru: "Создает ровную блестящую поверхность"}, {uz: "Metall yuzalar uchun", ru: "Для металлических поверхностей"}],
@@ -1013,8 +1013,8 @@ export const products: Product[] = [
         name: {uz: 'MacWag M210 Heavy Cut Compound — polirovka pastasi', ru: 'MacWag M210 Heavy Cut Compound — полировальная паста'},
         brand: 'MacWag',
         category: 'avtokimyo',
-        image: "/images/autoximiya/autoximiya_57.png",
-        images: ["/images/autoximiya/autoximiya_57.png"],
+        image: "/images/autoximiya/autoximiya_57.jpg",
+        images: ["/images/autoximiya/autoximiya_57.jpg"],
         description: {uz: "Chuqur tirnalishlarni kamaytirish va lak-bo‘yoq qoplamasini polirovka qilish uchun kuchli abraziv pasta.", ru: "Абразивная паста для удаления глубоких царапин и полировки лакокрасочного покрытия."},
         size: "—",
         features: [{uz: "Chuqur tirnalishlarni bartaraf etadi", ru: "Устраняет глубокие царапины"}, {uz: "Kuchli kesish quvvati", ru: "Высокая режущая способность"}, {uz: "Bo‘yoq qatlamiga mos", ru: "Подходит для лакокрасочного покрытия"}],
@@ -1026,8 +1026,8 @@ export const products: Product[] = [
         name: {uz: 'Fireball Extreme Show Car Shampoo — avtomobil shampuni', ru: 'Fireball Extreme Show Car Shampoo — автомобильный шампунь'},
         brand: 'Fireball',
         category: 'avtokimyo',
-        image: "/images/autoximiya/autoximiya_59.png",
-        images: ["/images/autoximiya/autoximiya_59.png"],
+        image: "/images/autoximiya/autoximiya_59.jpg",
+        images: ["/images/autoximiya/autoximiya_59.jpg"],
         description: {uz: "Avtomobil kuzovini yuvish uchun kuchli ko‘pik hosil qiluvchi konsentrlangan shampun.", ru: "Концентрированный автомобильный шампунь с обильной пеной для мойки кузова."},
         size: "1 L",
         features: [{uz: "Kuchli va zich ko‘pik hosil qiladi", ru: "Образует обильную плотную пену"}, {uz: "Bo‘yoq qoplamasiga ehtiyotkor", ru: "Бережно относится к лакокрасочному покрытию"}, {uz: "1:1000 gacha suyultirish nisbati", ru: "Разведение до 1:1000"}],
@@ -1039,8 +1039,8 @@ export const products: Product[] = [
         name: {uz: 'MacWag Nano Shampoo — avtomobil shampuni', ru: 'MacWag Nano Shampoo — автомобильный шампунь'},
         brand: 'MacWag',
         category: 'avtokimyo',
-        image: "/images/autoximiya/autoximiya_60.png",
-        images: ["/images/autoximiya/autoximiya_60.png","/images/autoximiya/autoximiya_60_1.png"],
+        image: "/images/autoximiya/autoximiya_60.jpg",
+        images: ["/images/autoximiya/autoximiya_60.jpg","/images/autoximiya/autoximiya_60_1.jpg"],
         description: {uz: "Avtomobil kuzovini yuvish uchun nano shampun. Kir va yog‘ qoldiqlarini tozalashga mo‘ljallangan.", ru: "Нано-шампунь для мойки кузова автомобиля, предназначенный для удаления грязи и жировых загрязнений."},
         size: "—",
         features: [{uz: "Kuchli ko‘pik hosil qiladi", ru: "Образует обильную пену"}, {uz: "Kir va yog‘larni yuvishga yordam beradi", ru: "Помогает удалять грязь и жир"}, {uz: "Qoldiq qoldirmaslikka mo‘ljallangan", ru: "Предназначен для мойки без заметных остатков"}],
@@ -1055,8 +1055,8 @@ export const products: Product[] = [
         },
         brand: 'iCan Detail',
         category: 'avtokimyo',
-        image: "/images/autoximiya/autoximiya_62.png",
-        images: ["/images/autoximiya/autoximiya_62.png"],
+        image: "/images/autoximiya/autoximiya_62.jpg",
+        images: ["/images/autoximiya/autoximiya_62.jpg"],
         description: {
             uz: "Avtokimyo vositalaridan mayin va zich ko‘pik hosil qilish uchun mo‘ljallangan, qayta ishlatiladigan ko‘pik dozatori. Qulay nasos mexanizmi va shaffof korpusga ega.",
             ru: "Многоразовый пенный дозатор для создания мягкой и плотной пены из средств автохимии. Оснащён удобным насосным механизмом и прозрачным корпусом."
@@ -1091,8 +1091,8 @@ export const products: Product[] = [
         },
         brand: 'MACWAG',
         category: 'avtokimyo',
-        image: "/images/autoximiya/autoximiya_65.png",
-        images: ["/images/autoximiya/autoximiya_65.png"],
+        image: "/images/autoximiya/autoximiya_65.jpg",
+        images: ["/images/autoximiya/autoximiya_65.jpg"],
         description: {
             uz: "Avtomobil bo‘yoq qoplamasiga yakuniy ishlov berish uchun mo‘ljallangan yuqori samarali polirovka pastasi. Chuqur tirnalish izlarini kamaytirib, silliq va yaltiroq sirt hosil qiladi.",
             ru: "Высокоэффективная финишная полировальная паста для обработки лакокрасочного покрытия автомобиля. Уменьшает следы глубоких царапин и создаёт гладкую блестящую поверхность."
@@ -1127,8 +1127,8 @@ export const products: Product[] = [
         },
         brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
-        image: "/images/autoximiya/autoximiya_67.png",
-        images: ["/images/autoximiya/autoximiya_67.png"],
+        image: "/images/autoximiya/autoximiya_67.jpg",
+        images: ["/images/autoximiya/autoximiya_67.jpg"],
         description: {
             uz: "Avtomobil yuzalarini tozalash uchun mo‘ljallangan, konditsioner effektiga ega kimyoviy tozalagich.",
             ru: "Химический очиститель для автомобильных поверхностей с кондиционирующим эффектом."
@@ -1155,10 +1155,10 @@ export const products: Product[] = [
         },
         brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
-        image: "/images/autoximiya/autoximiya_68.png",
+        image: "/images/autoximiya/autoximiya_68.jpg",
         images: [
-            "/images/autoximiya/autoximiya_68.png",
-            "/images/autoximiya/autoximiya_68_1.png"
+            "/images/autoximiya/autoximiya_68.jpg",
+            "/images/autoximiya/autoximiya_68_1.jpg"
         ],
         description: {
             uz: "Avtomobil kuzovini himoyalash va unga chuqur yaltiroqlik berish uchun mo‘ljallangan polimerli keramik sprey. Kuchli gidrofob effekt hosil qilib, yuzani uzoq muddat himoya qilishga yordam beradi.",
@@ -1194,8 +1194,8 @@ export const products: Product[] = [
         },
         brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
-        image: "/images/autoximiya/autoximiya_69.png",
-        images: ["/images/autoximiya/autoximiya_69.png"],
+        image: "/images/autoximiya/autoximiya_69.jpg",
+        images: ["/images/autoximiya/autoximiya_69.jpg"],
         description: {
             uz: "Avtomobil kuzovini qo‘lda yuvish uchun mo‘ljallangan kislotali shampun. Avtomobilni yuvish jarayonida foydalaniladi.",
             ru: "Кислотный шампунь, предназначенный для ручной мойки кузова автомобиля."
@@ -1226,8 +1226,8 @@ export const products: Product[] = [
         },
         brand: 'iCan Detail',
         category: 'avtokimyo',
-        image: "/images/autoximiya/autoximiya_70.png",
-        images: ["/images/autoximiya/autoximiya_70.png"],
+        image: "/images/autoximiya/autoximiya_70.jpg",
+        images: ["/images/autoximiya/autoximiya_70.jpg"],
         description: {
             uz: "Avtomobil va mototsikl faralarini tiklash uchun maxsus vosita. Xiralashgan va sarg‘aygan faralarning tiniqligi hamda yaltiroqligini tiklashga yordam beradi. 150 ml.",
             ru: "Специальное средство для восстановления автомобильных и мотоциклетных фар. Помогает вернуть прозрачность и блеск помутневшим и пожелтевшим фарам. Объём — 150 мл."
@@ -1264,8 +1264,8 @@ export const products: Product[] = [
         },
         brand: 'WILLSON',
         category: 'polirovka',
-        image: '/images/polirovka/polirovka_3.png',
-        images: ['/images/polirovka/polirovka_3.png'],
+        image: '/images/polirovka/polirovka_3.jpg',
+        images: ['/images/polirovka/polirovka_3.jpg'],
         description: {
             uz: 'Avtomobil kuzoviga chuqur yaltiroqlik berish va himoya qatlamini hosil qilish uchun qattiq karnauba voskasi.',
             ru: 'Твёрдый карнаубский воск для придания кузову глубокого блеска и создания защитного слоя.'
@@ -1287,8 +1287,8 @@ export const products: Product[] = [
         },
         brand: 'POLYMER',
         category: 'polirovka',
-        image: '/images/polirovka/polirovka_4.png',
-        images: ['/images/polirovka/polirovka_4.png'],
+        image: '/images/polirovka/polirovka_4.jpg',
+        images: ['/images/polirovka/polirovka_4.jpg'],
         description: {
             uz: 'Avtomobil kuzoviga yaltiroqlik berish va suvni qaytaruvchi himoya xususiyatini ta’minlash uchun qattiq avto mum.',
             ru: 'Твёрдый автомобильный воск для придания блеска и водоотталкивающей защиты кузова.'
@@ -1310,8 +1310,8 @@ export const products: Product[] = [
         },
         brand: 'POLYMER',
         category: 'polirovka',
-        image: '/images/polirovka/polirovka_5.png',
-        images: ['/images/polirovka/polirovka_5.png'],
+        image: '/images/polirovka/polirovka_5.jpg',
+        images: ['/images/polirovka/polirovka_5.jpg'],
         description: {
             uz: 'Avtomobil kuzovini parvarishlash, yaltiroqlik berish va himoya qilish uchun qattiq avto mum.',
             ru: 'Твёрдый автомобильный воск для ухода за кузовом, придания блеска и защиты.'
@@ -1335,8 +1335,8 @@ export const products: Product[] = [
         },
         brand: 'TAJIMA',
         category: 'polirovka',
-        image: '/images/polirovka/polirovka_8.png',
-        images: ['/images/polirovka/polirovka_8.png'],
+        image: '/images/polirovka/polirovka_8.jpg',
+        images: ['/images/polirovka/polirovka_8.jpg'],
         description: {
             uz: 'TAJIMA CBE-K10 rusumli kesuvchi asbob uchun maxsus almashtiriladigan tig‘lar.',
             ru: 'Сменные лезвия для режущего инструмента TAJIMA CBE-K10.'
@@ -1358,8 +1358,8 @@ export const products: Product[] = [
         },
         brand: 'iCan Detail',
         category: 'polirovka',
-        image: '/images/polirovka/polirovka_9.png',
-        images: ['/images/polirovka/polirovka_9.png'],
+        image: '/images/polirovka/polirovka_9.jpg',
+        images: ['/images/polirovka/polirovka_9.jpg'],
         description: {
             uz: 'PPF va avtomobil plyonkalari bilan ishlash uchun to‘rtta maxsus detailing asbobidan iborat to‘plam.',
             ru: 'Набор из четырёх специальных инструментов для работы с PPF и автомобильными плёнками.'
@@ -1381,8 +1381,8 @@ export const products: Product[] = [
         },
         brand: 'iCan Detail',
         category: 'polirovka',
-        image: '/images/polirovka/polirovka_10.png',
-        images: ['/images/polirovka/polirovka_10.png'],
+        image: '/images/polirovka/polirovka_10.jpg',
+        images: ['/images/polirovka/polirovka_10.jpg'],
         description: {
             uz: 'PPF plyonkasini o‘rnatish va tekislash uchun uch xil o‘lchamdagi spatulalar to‘plami.',
             ru: 'Набор из трёх шпателей разных размеров для установки и разглаживания PPF-плёнки.'
@@ -1404,8 +1404,8 @@ export const products: Product[] = [
         },
         brand: 'iCan Detail',
         category: 'polirovka',
-        image: '/images/polirovka/polirovka_11.png',
-        images: ['/images/polirovka/polirovka_11.png'],
+        image: '/images/polirovka/polirovka_11.jpg',
+        images: ['/images/polirovka/polirovka_11.jpg'],
         description: {
             uz: 'Detailing va PPF ishlari uchun gaz bilan to‘ldiriladigan ixcham gorelka.',
             ru: 'Компактная газовая горелка для детейлинга и работ с PPF.'
@@ -1427,8 +1427,8 @@ export const products: Product[] = [
         },
         brand: 'iCan Detail',
         category: 'polirovka',
-        image: '/images/polirovka/polirovka_13.png',
-        images: ['/images/polirovka/polirovka_13.png'],
+        image: '/images/polirovka/polirovka_13.jpg',
+        images: ['/images/polirovka/polirovka_13.jpg'],
         description: {
             uz: 'Avtomobil detailing va texnik ishlarida foydalanish uchun kuchli COB LED ishchi chiroq.',
             ru: 'Мощный рабочий COB LED-фонарь для детейлинга и технических работ.'
@@ -1449,8 +1449,8 @@ export const products: Product[] = [
         name: { uz: "PPF uchun dastali rakel", ru: "Ракель с ручкой для PPF" },
         brand: 'iCan Detail',
         category: 'polirovka',
-        image: "/images/polirovka/polirovka_14.png",
-        images: ["/images/polirovka/polirovka_14.png"],
+        image: "/images/polirovka/polirovka_14.jpg",
+        images: ["/images/polirovka/polirovka_14.jpg"],
         description: {
             uz: "PPF va avtomobil plyonkalarini o‘rnatish hamda yuzalarni tekislash uchun dastali plastik rakel.",
             ru: "Пластиковый ракель с ручкой для установки PPF и автомобильных плёнок, а также разглаживания поверхностей."
@@ -1468,8 +1468,8 @@ export const products: Product[] = [
         name: { uz: "Plastik rakel", ru: "Пластиковый ракель" },
         brand: 'iCan Detail',
         category: 'polirovka',
-        image: "/images/polirovka/polirovka_15.png",
-        images: ["/images/polirovka/polirovka_15.png"],
+        image: "/images/polirovka/polirovka_15.jpg",
+        images: ["/images/polirovka/polirovka_15.jpg"],
         description: {
             uz: "Avtomobil plyonkalari va PPF materiallarini tekislash uchun plastik rakel.",
             ru: "Пластиковый ракель для разглаживания автомобильных и PPF-плёнок."
@@ -1487,8 +1487,8 @@ export const products: Product[] = [
         name: { uz: "Maskalovchi sariq lenta", ru: "Жёлтая малярная лента" },
         brand: 'iCan Detail',
         category: 'polirovka',
-        image: "/images/polirovka/polirovka_16.png",
-        images: ["/images/polirovka/polirovka_16.png"],
+        image: "/images/polirovka/polirovka_16.jpg",
+        images: ["/images/polirovka/polirovka_16.jpg"],
         description: {
             uz: "Avtomobil detailing va plyonka o‘rnatish jarayonlarida yuzalarni vaqtincha ajratish va himoyalash uchun lenta.",
             ru: "Лента для временного разделения и защиты поверхностей при детейлинге и установке плёнки."
@@ -1506,8 +1506,8 @@ export const products: Product[] = [
         name: { uz: "Metall ushlagichli qirg‘ich", ru: "Скребок с металлической ручкой" },
         brand: 'iCan Detail',
         category: 'polirovka',
-        image: "/images/polirovka/polirovka_19.png",
-        images: ["/images/polirovka/polirovka_19.png"],
+        image: "/images/polirovka/polirovka_19.jpg",
+        images: ["/images/polirovka/polirovka_19.jpg"],
         description: {
             uz: "Avtomobil plyonkalari bilan ishlash va yuzalarni tozalash uchun metall ushlagichli qirg‘ich.",
             ru: "Скребок с металлической ручкой для работы с автомобильными плёнками и очистки поверхностей."
@@ -1525,8 +1525,8 @@ export const products: Product[] = [
         name: { uz: "PPF ustalari uchun asboblar sumkasi", ru: "Сумка для инструментов PPF-мастера" },
         brand: 'iCan Detail',
         category: 'polirovka',
-        image: "/images/polirovka/polirovka_21.png",
-        images: ["/images/polirovka/polirovka_21.png","/images/polirovka/polirovka_21_1.png"],
+        image: "/images/polirovka/polirovka_21.jpg",
+        images: ["/images/polirovka/polirovka_21.jpg","/images/polirovka/polirovka_21_1.jpg"],
         description: {
             uz: "PPF va avtomobil detailing ustalari uchun rakel, tig‘ va boshqa ish qurollarini saqlashga mo‘ljallangan ko‘p bo‘limli sumka.",
             ru: "Многосекционная сумка для хранения ракелей, лезвий и других инструментов мастера PPF и автомобильного детейлинга."
@@ -1544,8 +1544,8 @@ export const products: Product[] = [
         name: { uz: "SDI K361 — kesuvchi tig‘lar", ru: "SDI K361 — сменные лезвия" },
         brand: 'SDI',
         category: 'polirovka',
-        image: "/images/polirovka/polirovka_22.png",
-        images: ["/images/polirovka/polirovka_22.png"],
+        image: "/images/polirovka/polirovka_22.jpg",
+        images: ["/images/polirovka/polirovka_22.jpg"],
         description: {
             uz: "SDI K361 modelidagi 9 mm segmentli almashtiriladigan kesuvchi tig‘lar. Qadoqda 100 dona.",
             ru: "Сменные сегментированные лезвия SDI K361 шириной 9 мм. В упаковке 100 штук."
@@ -1564,8 +1564,8 @@ export const products: Product[] = [
         name: { uz: "Sariq PPF rakeli", ru: "Жёлтый ракель для PPF" },
         brand: 'iCan Detail',
         category: 'polirovka',
-        image: "/images/polirovka/polirovka_23.png",
-        images: ["/images/polirovka/polirovka_23.png"],
+        image: "/images/polirovka/polirovka_23.jpg",
+        images: ["/images/polirovka/polirovka_23.jpg"],
         description: {
             uz: "PPF va avtomobil himoya plyonkalarini o‘rnatishda suv va havo pufakchalarini chiqarish uchun yumshoq qirrali rakel.",
             ru: "Ракель с мягким краем для удаления воды и воздушных пузырей при установке PPF и защитных автомобильных плёнок."
@@ -1583,8 +1583,8 @@ export const products: Product[] = [
         name: { uz: "PPF magnit ushlagich", ru: "Магнитный держатель для PPF" },
         brand: 'iCan Detail',
         category: 'polirovka',
-        image: "/images/polirovka/polirovka_24.png",
-        images: ["/images/polirovka/polirovka_24.png"],
+        image: "/images/polirovka/polirovka_24.jpg",
+        images: ["/images/polirovka/polirovka_24.jpg"],
         description: {
             uz: "PPF va vinil plyonkalarni o‘rnatish jarayonida plyonkani kerakli holatda ushlab turish uchun magnitli moslama.",
             ru: "Магнитное приспособление для фиксации PPF и виниловой плёнки в нужном положении при установке."
@@ -1603,8 +1603,8 @@ export const products: Product[] = [
         name: { uz: "Oq-ko‘k plastik rakel", ru: "Бело-синий пластиковый ракель" },
         brand: 'iCan Detail',
         category: 'polirovka',
-        image: "/images/polirovka/polirovka_26.png",
-        images: ["/images/polirovka/polirovka_26.png"],
+        image: "/images/polirovka/polirovka_26.jpg",
+        images: ["/images/polirovka/polirovka_26.jpg"],
         description: {
             uz: "Avtomobil plyonkalarini o‘rnatish va tekislash uchun ergonomik shakldagi plastik rakel.",
             ru: "Пластиковый ракель эргономичной формы для установки и разглаживания автомобильных плёнок."
@@ -1622,8 +1622,8 @@ export const products: Product[] = [
         name: { uz: "PPF uchun uch dona shpatel", ru: "Набор из трёх шпателей для PPF" },
         brand: 'iCan Detail',
         category: 'polirovka',
-        image: "/images/polirovka/polirovka_27.png",
-        images: ["/images/polirovka/polirovka_27.png"],
+        image: "/images/polirovka/polirovka_27.jpg",
+        images: ["/images/polirovka/polirovka_27.jpg"],
         description: {
             uz: "PPF va vinil plyonkalarni o‘rnatish hamda turli yuzalarni tekislash uchun uch dona plastik shpatel to‘plami.",
             ru: "Набор из трёх пластиковых шпателей для установки PPF и виниловых плёнок, а также разглаживания различных поверхностей."
@@ -1644,8 +1644,8 @@ export const products: Product[] = [
         },
         brand: 'iCan Detail',
         category: 'polirovka',
-        image: "/images/polirovka/polirovka_28.png",
-        images: ["/images/polirovka/polirovka_28.png"],
+        image: "/images/polirovka/polirovka_28.jpg",
+        images: ["/images/polirovka/polirovka_28.jpg"],
         description: {
             uz: "Avtokimyo va detailing vositalarini aniq o‘lchash hamda aralashtirish uchun 500 ml hajmli shaffof o‘lchov stakani.",
             ru: "Прозрачный мерный стакан объёмом 500 мл для точного измерения и смешивания автохимии и детейлинг-средств."
@@ -1668,8 +1668,8 @@ export const products: Product[] = [
         },
         brand: 'iCan Detail',
         category: 'polirovka',
-        image: "/images/polirovka/polirovka_29.png",
-        images: ["/images/polirovka/polirovka_29.png"],
+        image: "/images/polirovka/polirovka_29.jpg",
+        images: ["/images/polirovka/polirovka_29.jpg"],
         description: {
             uz: "Detailing vositalarini kichik hajmda aniq o‘lchash va aralashtirish uchun 200 ml hajmli shaffof o‘lchov stakani.",
             ru: "Прозрачный мерный стакан объёмом 200 мл для точного измерения и смешивания небольшого количества детейлинг-средств."
@@ -1692,8 +1692,8 @@ export const products: Product[] = [
         },
         brand: 'DELI',
         category: 'polirovka',
-        image: "/images/polirovka/polirovka_30.png",
-        images: ["/images/polirovka/polirovka_30.png"],
+        image: "/images/polirovka/polirovka_30.jpg",
+        images: ["/images/polirovka/polirovka_30.jpg"],
         description: {
             uz: "PPF, vinil va boshqa plyonkalar bilan ishlash uchun mo‘ljallangan 9 mm kesuvchi pichoq. Qulay ushlagichi va ixcham korpusi mavjud.",
             ru: "Режущий нож шириной 9 мм для работы с PPF, винилом и другими плёнками. Оснащён удобной рукояткой и компактным корпусом."
@@ -1716,8 +1716,8 @@ export const products: Product[] = [
         },
         brand: 'TAJIMA',
         category: 'polirovka',
-        image: "/images/polirovka/polirovka_33.png",
-        images: ["/images/polirovka/polirovka_33.png"],
+        image: "/images/polirovka/polirovka_33.jpg",
+        images: ["/images/polirovka/polirovka_33.jpg"],
         description: {
             uz: "TAJIMA LB39H Endura Blade almashtiriladigan tig‘lar to‘plami. 9 mm kenglikdagi va 30° burchakli tig‘lar.",
             ru: "Комплект сменных лезвий TAJIMA LB39H Endura Blade. Лезвия шириной 9 мм с углом заточки 30°."
@@ -1740,8 +1740,8 @@ export const products: Product[] = [
         },
         brand: 'Reliable',
         category: 'polirovka',
-        image: "/images/polirovka/polirovka_34.png",
-        images: ["/images/polirovka/polirovka_34.png"],
+        image: "/images/polirovka/polirovka_34.jpg",
+        images: ["/images/polirovka/polirovka_34.jpg"],
         description: {
             uz: "Kesuvchi asboblar uchun yuqori uglerodli po‘latdan tayyorlangan almashtiriladigan tig‘lar to‘plami.",
             ru: "Комплект сменных лезвий из высокоуглеродистой стали для режущих инструментов."
@@ -1764,8 +1764,8 @@ export const products: Product[] = [
         },
         brand: 'KDS',
         category: 'polirovka',
-        image: "/images/polirovka/polirovka_35.png",
-        images: ["/images/polirovka/polirovka_35.png"],
+        image: "/images/polirovka/polirovka_35.jpg",
+        images: ["/images/polirovka/polirovka_35.jpg"],
         description: {
             uz: "KDS NT Cutter BA-15P uchun mo‘ljallangan o‘tkir almashtiriladigan tig‘lar to‘plami. PPF, vinil va boshqa plyonkalarni kesishda foydalaniladi.",
             ru: "Комплект острых сменных лезвий для KDS NT Cutter BA-15P. Предназначен для резки PPF, винила и других плёнок."
@@ -1788,8 +1788,8 @@ export const products: Product[] = [
         },
         brand: 'iCan Detail',
         category: 'polirovka',
-        image: "/images/polirovka/polirovka_36.png",
-        images: ["/images/polirovka/polirovka_36.png"],
+        image: "/images/polirovka/polirovka_36.jpg",
+        images: ["/images/polirovka/polirovka_36.jpg"],
         description: {
             uz: "Detailing va plyonka o‘rnatish ishlarida aniq o‘lchash uchun 5 metr uzunlikdagi, 16 mm kenglikdagi o‘lchov metri.",
             ru: "Рулетка длиной 5 метров и шириной ленты 16 мм для точных измерений при детейлинге и установке плёнок."
@@ -1812,8 +1812,8 @@ export const products: Product[] = [
         },
         brand: 'SDI',
         category: 'polirovka',
-        image: "/images/polirovka/polirovka_37.png",
-        images: ["/images/polirovka/polirovka_37.png"],
+        image: "/images/polirovka/polirovka_37.jpg",
+        images: ["/images/polirovka/polirovka_37.jpg"],
         description: {
             uz: "SDI K361 kesuvchi asbobi uchun 9 mm kenglikdagi almashtiriladigan tig‘lar to‘plami.",
             ru: "Комплект сменных лезвий шириной 9 мм для режущего инструмента SDI K361."
@@ -1836,8 +1836,8 @@ export const products: Product[] = [
         },
         brand: 'iCan Detail',
         category: 'polirovka',
-        image: "/images/polirovka/polirovka_38.png",
-        images: ["/images/polirovka/polirovka_38.png","/images/polirovka/polirovka_38_1.png"],
+        image: "/images/polirovka/polirovka_38.jpg",
+        images: ["/images/polirovka/polirovka_38.jpg","/images/polirovka/polirovka_38_1.jpg"],
         description: {
             uz: "Detailing va PPF ishlari uchun mo‘ljallangan ixcham gazli gorelka. Olov quvvatini sozlash imkoniyatiga ega.",
             ru: "Компактная газовая горелка для детейлинга и работ с PPF. Предусмотрена регулировка мощности пламени."
@@ -1860,8 +1860,8 @@ export const products: Product[] = [
         },
         brand: 'iCan Professional',
         category: 'polirovka',
-        image: "/images/polirovka/polirovka_41.png",
-        images: ["/images/polirovka/polirovka_41.png"],
+        image: "/images/polirovka/polirovka_41.jpg",
+        images: ["/images/polirovka/polirovka_41.jpg"],
         description: {
             uz: "Avtomobil kuzovini polirovka qilish uchun mo‘ljallangan orbital polirovka mashinasi. Ergonomik korpus va o‘zgaruvchan tezlik funksiyasiga ega.",
             ru: "Орбитальная полировальная машинка для обработки кузова автомобиля. Оснащена эргономичным корпусом и функцией регулировки скорости."
@@ -1885,8 +1885,8 @@ export const products: Product[] = [
         },
         brand: 'iCan Detail',
         category: 'shotkalar',
-        image: "/images/shotka_aksesuarlar/aksesuar_1.png",
-        images: ["/images/shotka_aksesuarlar/aksesuar_1.png"],
+        image: "/images/shotka_aksesuarlar/aksesuar_1.jpg",
+        images: ["/images/shotka_aksesuarlar/aksesuar_1.jpg"],
         description: {
             uz: "Avtomobil saloni uchun zamonaviy robot dizaynidagi aromatizator. Yoqimli hidni salon bo‘ylab tarqatishga mo‘ljallangan.",
             ru: "Автомобильный ароматизатор в современном дизайне робота. Предназначен для распространения приятного аромата в салоне."
@@ -1909,8 +1909,8 @@ export const products: Product[] = [
         },
         brand: 'iCan Detail',
         category: 'shotkalar',
-        image: "/images/shotka_aksesuarlar/aksesuar_5.png",
-        images: ["/images/shotka_aksesuarlar/aksesuar_5.png"],
+        image: "/images/shotka_aksesuarlar/aksesuar_5.jpg",
+        images: ["/images/shotka_aksesuarlar/aksesuar_5.jpg"],
         description: {
             uz: "Avtomobil saloniga mo‘ljallangan simsiz nano purkagich. Suyuqlikni mayda tuman ko‘rinishida tarqatish uchun ishlatiladi.",
             ru: "Беспроводной нано-распылитель для автомобильного салона. Распыляет жидкость в виде мелкодисперсного тумана."
@@ -1933,8 +1933,8 @@ export const products: Product[] = [
         },
         brand: 'iCan Detail',
         category: 'shotkalar',
-        image: "/images/shotka_aksesuarlar/aksesuar_6.png",
-        images: ["/images/shotka_aksesuarlar/aksesuar_6.png"],
+        image: "/images/shotka_aksesuarlar/aksesuar_6.jpg",
+        images: ["/images/shotka_aksesuarlar/aksesuar_6.jpg"],
         description: {
             uz: "Avtomobil kuzovidagi ayrim botiqlarni vakuum yordamida to‘g‘rilash uchun mo‘ljallangan maxsus moslama.",
             ru: "Специальное приспособление для устранения некоторых вмятин на кузове автомобиля с помощью вакуума."
@@ -1956,8 +1956,8 @@ export const products: Product[] = [
         },
         brand: '3M',
         category: 'shotkalar',
-        image: "/images/shotka_aksesuarlar/aksesuar_11_1.png",
-        images: ["/images/shotka_aksesuarlar/aksesuar_11_1.png","/images/shotka_aksesuarlar/aksesuar_11.png"],
+        image: "/images/shotka_aksesuarlar/aksesuar_11_1.jpg",
+        images: ["/images/shotka_aksesuarlar/aksesuar_11_1.jpg","/images/shotka_aksesuarlar/aksesuar_11.jpg"],
         description: {
             uz: "Avtomobil detallari va turli yuzalarni mahkamlash uchun ikki tomonlama yopishqoq lenta.",
             ru: "Двусторонняя клейкая лента для крепления автомобильных деталей и различных поверхностей."
@@ -1979,8 +1979,8 @@ export const products: Product[] = [
         },
         brand: 'iCan Detail',
         category: 'shotkalar',
-        image: "/images/shotka_aksesuarlar/aksesuar_12.png",
-        images: ["/images/shotka_aksesuarlar/aksesuar_12.png"],
+        image: "/images/shotka_aksesuarlar/aksesuar_12.jpg",
+        images: ["/images/shotka_aksesuarlar/aksesuar_12.jpg"],
         description: {
             uz: "Avtomobil salonidagi tor joylar, panellar va nozik yuzalarni tozalash uchun yumshoq tukli cho‘tka.",
             ru: "Щётка с мягкой щетиной для очистки труднодоступных мест, панелей и деликатных поверхностей салона."
@@ -2003,8 +2003,8 @@ export const products: Product[] = [
         },
         brand: 'iCan Detail',
         category: 'shotkalar',
-        image: "/images/shotka_aksesuarlar/aksesuar_14.png",
-        images: ["/images/shotka_aksesuarlar/aksesuar_14.png"],
+        image: "/images/shotka_aksesuarlar/aksesuar_14.jpg",
+        images: ["/images/shotka_aksesuarlar/aksesuar_14.jpg"],
         description: {
             uz: "Avtomobil saloni, panel va boshqa nozik qismlarni tozalash uchun yumshoq tukli cho‘tka. Himoya qopqog‘i bilan birga.",
             ru: "Щётка с мягкой щетиной для очистки салона, панелей и других деликатных деталей автомобиля. В комплекте защитный колпачок."
@@ -2027,8 +2027,8 @@ export const products: Product[] = [
         },
         brand: 'iCan Detail',
         category: 'shotkalar',
-        image: "/images/shotka_aksesuarlar/aksesuar_15.png",
-        images: ["/images/shotka_aksesuarlar/aksesuar_15.png"],
+        image: "/images/shotka_aksesuarlar/aksesuar_15.jpg",
+        images: ["/images/shotka_aksesuarlar/aksesuar_15.jpg"],
         description: {
             uz: "Avtomobil salonida yoqimli hid tarqatish uchun ultrasonik aroma diffuzori. Uch xil rejimda ishlash imkoniyatiga ega.",
             ru: "Ультразвуковой аромадиффузор для распространения приятного аромата в салоне автомобиля. Имеет три режима работы."
@@ -2051,8 +2051,8 @@ export const products: Product[] = [
         },
         brand: 'iCan Detail',
         category: 'shotkalar',
-        image: "/images/shotka_aksesuarlar/aksesuar_17.png",
-        images: ["/images/shotka_aksesuarlar/aksesuar_17.png"],
+        image: "/images/shotka_aksesuarlar/aksesuar_17.jpg",
+        images: ["/images/shotka_aksesuarlar/aksesuar_17.jpg"],
         description: {
             uz: "Avtomobil salonini tozalash uchun tabiiy ko‘rinishdagi yog‘och asosli cho‘tkalar to‘plami.",
             ru: "Набор щёток на деревянной основе для очистки автомобильного салона."
@@ -2075,8 +2075,8 @@ export const products: Product[] = [
         },
         brand: 'iCan Detail',
         category: 'shotkalar',
-        image: "/images/shotka_aksesuarlar/aksesuar_18.png",
-        images: ["/images/shotka_aksesuarlar/aksesuar_18.png"],
+        image: "/images/shotka_aksesuarlar/aksesuar_18.jpg",
+        images: ["/images/shotka_aksesuarlar/aksesuar_18.jpg"],
         description: {
             uz: "Smartfonni avtomobil salonida qulay joylashtirish uchun kuchli magnitli ushlagich. 360° aylanish imkoniyatiga ega.",
             ru: "Магнитный держатель для удобного размещения смартфона в автомобиле. Имеет возможность вращения на 360°."
@@ -2099,8 +2099,8 @@ export const products: Product[] = [
         },
         brand: 'iCan Detail',
         category: 'shotkalar',
-        image: "/images/shotka_aksesuarlar/aksesuar_19.png",
-        images: ["/images/shotka_aksesuarlar/aksesuar_19.png"],
+        image: "/images/shotka_aksesuarlar/aksesuar_19.jpg",
+        images: ["/images/shotka_aksesuarlar/aksesuar_19.jpg"],
         description: {
             uz: "Avtomobil shinalarini tozalash uchun mo‘ljallangan, qulay tutqichli va zich tukli cho‘tka.",
             ru: "Щётка с удобной ручкой и плотной щетиной для очистки автомобильных шин."
@@ -2122,8 +2122,8 @@ export const products: Product[] = [
         },
         brand: 'iCan Detail',
         category: 'shotkalar',
-        image: "/images/shotka_aksesuarlar/aksesuar_20.png",
-        images: ["/images/shotka_aksesuarlar/aksesuar_20.png"],
+        image: "/images/shotka_aksesuarlar/aksesuar_20.jpg",
+        images: ["/images/shotka_aksesuarlar/aksesuar_20.jpg"],
         description: {
             uz: "Avtomobil disklarini ehtiyotkorlik bilan tozalash uchun yumshoq mikrofibrali bosh qismiga ega cho‘tka.",
             ru: "Щётка с мягкой микрофибровой насадкой для бережной очистки автомобильных дисков."
@@ -2145,8 +2145,8 @@ export const products: Product[] = [
         },
         brand: 'iCan Detail',
         category: 'shotkalar',
-        image: "/images/shotka_aksesuarlar/aksesuar_22.png",
-        images: ["/images/shotka_aksesuarlar/aksesuar_22.png"],
+        image: "/images/shotka_aksesuarlar/aksesuar_22.jpg",
+        images: ["/images/shotka_aksesuarlar/aksesuar_22.jpg"],
         description: {
             uz: "Avtomobil saloni, o‘rindiqlar va boshqa ichki yuzalarni tozalash uchun yumshoq tukli ergonomik cho‘tka.",
             ru: "Эргономичная щётка с мягкой щетиной для очистки салона автомобиля, сидений и других внутренних поверхностей."
@@ -2169,8 +2169,8 @@ export const products: Product[] = [
         },
         brand: 'iCan Detail',
         category: 'shotkalar',
-        image: "/images/shotka_aksesuarlar/aksesuar_23.png",
-        images: ["/images/shotka_aksesuarlar/aksesuar_23.png"],
+        image: "/images/shotka_aksesuarlar/aksesuar_23.jpg",
+        images: ["/images/shotka_aksesuarlar/aksesuar_23.jpg"],
         description: {
             uz: "Avtomobil disklari va shinalarini yuvish uchun uzun, egri shaklli tutqich va zich tuklarga ega cho‘tka.",
             ru: "Щётка с длинной изогнутой ручкой и плотной щетиной для мойки автомобильных дисков и шин."
@@ -2193,8 +2193,8 @@ export const products: Product[] = [
         },
         brand: 'iCan Detail',
         category: 'shotkalar',
-        image: "/images/shotka_aksesuarlar/aksesuar_26.png",
-        images: ["/images/shotka_aksesuarlar/aksesuar_26.png"],
+        image: "/images/shotka_aksesuarlar/aksesuar_26.jpg",
+        images: ["/images/shotka_aksesuarlar/aksesuar_26.jpg"],
         description: {
             uz: "Avtomobil disklarini tozalash uchun ikki xil rangdagi zich tuklarga ega maxsus cho‘tka.",
             ru: "Специальная щётка с плотной двухцветной щетиной для очистки автомобильных дисков."
@@ -2217,8 +2217,8 @@ export const products: Product[] = [
         },
         brand: 'iCan Detail',
         category: 'shotkalar',
-        image: "/images/shotka_aksesuarlar/aksesuar_27.png",
-        images: ["/images/shotka_aksesuarlar/aksesuar_27.png"],
+        image: "/images/shotka_aksesuarlar/aksesuar_27.jpg",
+        images: ["/images/shotka_aksesuarlar/aksesuar_27.jpg"],
         description: {
             uz: "Avtomobil kuzovi, oynalari va boshqa tashqi qismlarini tozalash uchun uzun dastakli cho‘tka.",
             ru: "Щётка с длинной ручкой для очистки кузова, стёкол и других внешних частей автомобиля."
@@ -2241,8 +2241,8 @@ export const products: Product[] = [
         },
         brand: 'iCan Detail',
         category: 'shotkalar',
-        image: "/images/shotka_aksesuarlar/aksesuar_31.png",
-        images: ["/images/shotka_aksesuarlar/aksesuar_31.png"],
+        image: "/images/shotka_aksesuarlar/aksesuar_31.jpg",
+        images: ["/images/shotka_aksesuarlar/aksesuar_31.jpg"],
         description: {
             uz: "Avtomobil salonidagi panel, havo chiqarish teshiklari va nozik qismlarni tozalash uchun himoya qopqoqli cho‘tka.",
             ru: "Щётка с защитным колпачком для очистки панели, вентиляционных отверстий и деликатных элементов салона."
@@ -2265,8 +2265,8 @@ export const products: Product[] = [
         },
         brand: 'iCan Detail',
         category: 'shotkalar',
-        image: "/images/shotka_aksesuarlar/aksesuar_35.png",
-        images: ["/images/shotka_aksesuarlar/aksesuar_35.png"],
+        image: "/images/shotka_aksesuarlar/aksesuar_35.jpg",
+        images: ["/images/shotka_aksesuarlar/aksesuar_35.jpg"],
         description: {
             uz: "Avtomobil kuzovi va turli yuzalarni tozalash uchun yumshoq tukli, qulay tutqichga ega detailing cho‘tkasi.",
             ru: "Детейлинговая щётка с мягкой щетиной и удобной ручкой для очистки кузова и различных поверхностей автомобиля."
@@ -2289,8 +2289,8 @@ export const products: Product[] = [
         },
         brand: 'iCan Detail',
         category: 'shotkalar',
-        image: "/images/shotka_aksesuarlar/aksesuar_36.png",
-        images: ["/images/shotka_aksesuarlar/aksesuar_36.png"],
+        image: "/images/shotka_aksesuarlar/aksesuar_36.jpg",
+        images: ["/images/shotka_aksesuarlar/aksesuar_36.jpg"],
         description: {
             uz: "Qadoqlangan, g‘altakka o‘ralgan qora arqon va metall ilgakli avtomobil aksessuari. Aniq vazifasi mahsulot haqida qo‘shimcha ma’lumot asosida belgilanadi.",
             ru: "Автомобильный аксессуар в упаковке с чёрным тросом на катушке и металлическим крючком. Точное назначение следует уточнить по дополнительной информации о товаре."
@@ -2312,8 +2312,8 @@ export const products: Product[] = [
         },
         brand: 'iCan Detail',
         category: 'shotkalar',
-        image: "/images/shotka_aksesuarlar/aksesuar_38.png",
-        images: ["/images/shotka_aksesuarlar/aksesuar_38.png"],
+        image: "/images/shotka_aksesuarlar/aksesuar_38.jpg",
+        images: ["/images/shotka_aksesuarlar/aksesuar_38.jpg"],
         description: {
             uz: "Avtomobil salonini va turli yuzalarni tozalash uchun mo‘ljallangan ergonomik detailing cho‘tkasi. Qalin va yumshoq tuklari kir va changni samarali tozalashga yordam beradi.",
             ru: "Эргономичная щётка для очистки салона автомобиля и различных поверхностей. Густая и мягкая щетина помогает эффективно удалять пыль и загрязнения."
@@ -2348,8 +2348,8 @@ export const products: Product[] = [
         },
         brand: 'iCan Detail',
         category: 'shotkalar',
-        image: "/images/shotka_aksesuarlar/aksesuar_40.png",
-        images: ["/images/shotka_aksesuarlar/aksesuar_40.png"],
+        image: "/images/shotka_aksesuarlar/aksesuar_40.jpg",
+        images: ["/images/shotka_aksesuarlar/aksesuar_40.jpg"],
         description: {
             uz: "Avtomobil shinalari va boshqa buyumlarni havo bilan to‘ldirish uchun mo‘ljallangan portativ elektr kompressor. Raqamli displey orqali bosimni kuzatish va boshqarish imkonini beradi.",
             ru: "Портативный электрический компрессор для накачивания автомобильных шин и других изделий. Позволяет контролировать и регулировать давление с помощью цифрового дисплея."
@@ -2384,8 +2384,8 @@ export const products: Product[] = [
         },
         brand: 'iCan Detail',
         category: 'shotkalar',
-        image: "/images/shotka_aksesuarlar/aksesuar_41.png",
-        images: ["/images/shotka_aksesuarlar/aksesuar_41.png"],
+        image: "/images/shotka_aksesuarlar/aksesuar_41.jpg",
+        images: ["/images/shotka_aksesuarlar/aksesuar_41.jpg"],
         description: {
             uz: "Avtomobil kuzoviga zich va qalin ko‘pik sepish uchun mo‘ljallangan 2 litrli akkumulyatorli elektr purkagich. Bir tugma orqali ishlaydi va keng burchakda purkash imkoniyatiga ega.",
             ru: "Аккумуляторный электрический распылитель объёмом 2 литра для нанесения густой пены на кузов автомобиля. Управляется одной кнопкой и обеспечивает распыление под широким углом."
@@ -2424,8 +2424,8 @@ export const products: Product[] = [
         },
         brand: 'iCan Detail',
         category: 'shotkalar',
-        image: '/images/shotka_aksesuarlar/aksesuar_42.png',
-        images: ['/images/shotka_aksesuarlar/aksesuar_42.png'],
+        image: '/images/shotka_aksesuarlar/aksesuar_42.jpg',
+        images: ['/images/shotka_aksesuarlar/aksesuar_42.jpg'],
         description: {
             uz: 'Katta hajmdagi kanistralardan suyuqlikni qulay quyish uchun mo‘ljallangan adapter.',
             ru: 'Адаптер для удобного розлива жидкости из канистр большого объёма.'
@@ -2446,8 +2446,8 @@ export const products: Product[] = [
             name: { uz: 'Premium Dryer mikrofibra sochiq — ko‘k', ru: 'Микрофибровое полотенце Premium Dryer — синее' },
             brand: 'iCan Detail',
             category: 'mikrofibra',
-            image: '/images/microfiber_gubka/mikrofibra_1.png',
-            images: ['/images/microfiber_gubka/mikrofibra_1.png'],
+            image: '/images/microfiber_gubka/mikrofibra_1.jpg',
+            images: ['/images/microfiber_gubka/mikrofibra_1.jpg'],
             description: { uz: 'Avtomobil kuzovini quritish uchun premium mikrofibra sochiq.', ru: 'Премиальное микрофибровое полотенце для сушки кузова автомобиля.' },
             size: '60 × 90 sm',
             features: [
@@ -2463,8 +2463,8 @@ export const products: Product[] = [
             name: { uz: 'Wash Mitt — jigarrang', ru: 'Wash Mitt — коричневая' },
             brand: 'iCan Detail',
             category: 'mikrofibra',
-            image: '/images/microfiber_gubka/mikrofibra_2.png',
-            images: ['/images/microfiber_gubka/mikrofibra_2.png'],
+            image: '/images/microfiber_gubka/mikrofibra_2.jpg',
+            images: ['/images/microfiber_gubka/mikrofibra_2.jpg'],
             description: { uz: 'Avtomobil yuvish uchun yumshoq mikrofibra qo‘lqop.', ru: 'Мягкая микрофибровая рукавица для мойки автомобиля.' },
             size: '—',
             features: [
@@ -2480,8 +2480,8 @@ export const products: Product[] = [
             name: { uz: 'Premium Dryer mikrofibra sochiq — binafsha', ru: 'Микрофибровое полотенце Premium Dryer — фиолетовое' },
             brand: 'iCan Detail',
             category: 'mikrofibra',
-            image: '/images/microfiber_gubka/mikrofibra_3.png',
-            images: ['/images/microfiber_gubka/mikrofibra_3.png'],
+            image: '/images/microfiber_gubka/mikrofibra_3.jpg',
+            images: ['/images/microfiber_gubka/mikrofibra_3.jpg'],
             description: { uz: 'Ikki tomonlama mikrofibra texnologiyasiga ega quritish sochig‘i.', ru: 'Полотенце для сушки с двусторонней технологией микрофибры.' },
             size: '60 × 90 sm',
             features: [
@@ -2497,8 +2497,8 @@ export const products: Product[] = [
             name: { uz: 'Wash Mitt — moviy', ru: 'Wash Mitt — бирюзовая' },
             brand: 'iCan Detail',
             category: 'mikrofibra',
-            image: '/images/microfiber_gubka/mikrofibra_4.png',
-            images: ['/images/microfiber_gubka/mikrofibra_4.png'],
+            image: '/images/microfiber_gubka/mikrofibra_4.jpg',
+            images: ['/images/microfiber_gubka/mikrofibra_4.jpg'],
             description: { uz: 'Avtomobil yuvish uchun yumshoq mikrofibra qo‘lqop.', ru: 'Мягкая микрофибровая рукавица для мойки автомобиля.' },
             size: '—',
             features: [
@@ -2514,8 +2514,8 @@ export const products: Product[] = [
             name: { uz: 'Wash Mitt — oq-ko‘k', ru: 'Wash Mitt — бело-синяя' },
             brand: 'iCan Detail',
             category: 'mikrofibra',
-            image: '/images/microfiber_gubka/mikrofibra_5.png',
-            images: ['/images/microfiber_gubka/mikrofibra_5.png'],
+            image: '/images/microfiber_gubka/mikrofibra_5.jpg',
+            images: ['/images/microfiber_gubka/mikrofibra_5.jpg'],
             description: { uz: 'Avtomobil kuzovini yuvish uchun mikrofibra qo‘lqop.', ru: 'Микрофибровая рукавица для мойки кузова автомобиля.' },
             size: '—',
             features: [
@@ -2531,8 +2531,8 @@ export const products: Product[] = [
             name: { uz: 'Premium Dryer mikrofibra sochiq — qora', ru: 'Микрофибровое полотенце Premium Dryer — чёрное' },
             brand: 'iCan Detail',
             category: 'mikrofibra',
-            image: '/images/microfiber_gubka/mikrofibra_6.png',
-            images: ['/images/microfiber_gubka/mikrofibra_6.png'],
+            image: '/images/microfiber_gubka/mikrofibra_6.jpg',
+            images: ['/images/microfiber_gubka/mikrofibra_6.jpg'],
             description: { uz: 'Avtomobil kuzovini quritish uchun qora mikrofibra sochiq.', ru: 'Чёрное микрофибровое полотенце для сушки кузова автомобиля.' },
             size: '60 × 90 sm',
             features: [
@@ -2548,8 +2548,8 @@ export const products: Product[] = [
             name: { uz: 'Wash Mitt — ko‘k', ru: 'Wash Mitt — синяя' },
             brand: 'iCan Detail',
             category: 'mikrofibra',
-            image: '/images/microfiber_gubka/mikrofibra_7.png',
-            images: ['/images/microfiber_gubka/mikrofibra_7.png'],
+            image: '/images/microfiber_gubka/mikrofibra_7.jpg',
+            images: ['/images/microfiber_gubka/mikrofibra_7.jpg'],
             description: { uz: 'Avtomobil yuvish uchun ko‘k rangli mikrofibra qo‘lqop.', ru: 'Синяя микрофибровая рукавица для мойки автомобиля.' },
             size: '—',
             features: [
@@ -2565,8 +2565,8 @@ export const products: Product[] = [
             name: { uz: 'Mikrofibra tozalash aplikatori', ru: 'Микрофибровый аппликатор' },
             brand: 'iCan Detail',
             category: 'mikrofibra',
-            image: '/images/microfiber_gubka/mikrofibra_8.png',
-            images: ['/images/microfiber_gubka/mikrofibra_8.png'],
+            image: '/images/microfiber_gubka/mikrofibra_8.jpg',
+            images: ['/images/microfiber_gubka/mikrofibra_8.jpg'],
             description: { uz: 'Avtomobil yuzalarini tozalash uchun ikki tomonlama mikrofibra aplikatori.', ru: 'Двусторонний микрофибровый аппликатор для очистки автомобильных поверхностей.' },
             size: '—',
             features: [
@@ -2582,8 +2582,8 @@ export const products: Product[] = [
             name: { uz: 'Mikrofibra salfetka — oq', ru: 'Микрофибровая салфетка — белая' },
             brand: 'iCan Detail',
             category: 'mikrofibra',
-            image: '/images/microfiber_gubka/mikrofibra_9.png',
-            images: ['/images/microfiber_gubka/mikrofibra_9.png'],
+            image: '/images/microfiber_gubka/mikrofibra_9.jpg',
+            images: ['/images/microfiber_gubka/mikrofibra_9.jpg'],
             description: { uz: 'Avtomobil yuzalarini artish va parvarishlash uchun yumshoq salfetka.', ru: 'Мягкая салфетка для протирки и ухода за автомобильными поверхностями.' },
             size: '—',
             features: [
@@ -2599,8 +2599,8 @@ export const products: Product[] = [
             name: { uz: 'Mikrofibra yuvish gubkasi — ko‘k', ru: 'Микрофибровая губка для мойки — синяя' },
             brand: 'iCan Detail',
             category: 'mikrofibra',
-            image: '/images/microfiber_gubka/mikrofibra_10.png',
-            images: ['/images/microfiber_gubka/mikrofibra_10.png'],
+            image: '/images/microfiber_gubka/mikrofibra_10.jpg',
+            images: ['/images/microfiber_gubka/mikrofibra_10.jpg'],
             description: { uz: 'Avtomobil yuvish uchun yumshoq mikrofibra gubka.', ru: 'Мягкая микрофибровая губка для мойки автомобиля.' },
             size: '—',
             features: [
@@ -2619,8 +2619,8 @@ export const products: Product[] = [
                 },
                 brand: 'iCan Detail',
                 category: 'mikrofibra',
-                image: '/images/microfiber_gubka/mikrofibra_11.png',
-                images: ['/images/microfiber_gubka/mikrofibra_11.png'],
+                image: '/images/microfiber_gubka/mikrofibra_11.jpg',
+                images: ['/images/microfiber_gubka/mikrofibra_11.jpg'],
                 description: {
                     uz: 'Avtomobil oynalari va shisha yuzalarni tozalash uchun mikrofiber sochiq. Iz va dog‘ qoldirmaydi.',
                     ru: 'Микрофибровое полотенце для очистки автомобильных стекол и стеклянных поверхностей. Не оставляет разводов и следов.'
@@ -2642,8 +2642,8 @@ export const products: Product[] = [
                     },
                     brand: 'iCan Detail',
                     category: 'mikrofibra',
-                    image: '/images/microfiber_gubka/mikrofibra_12.png',
-                    images: ['/images/microfiber_gubka/mikrofibra_12.png'],
+                    image: '/images/microfiber_gubka/mikrofibra_12.jpg',
+                    images: ['/images/microfiber_gubka/mikrofibra_12.jpg'],
                     description: {
                         uz: 'Shinalarga parvarish vositalarini bir tekis surtish uchun maxsus gubkali aplikator.',
                         ru: 'Специальный аппликатор с губкой для равномерного нанесения средств по уходу за шинами.'
@@ -2665,8 +2665,8 @@ export const products: Product[] = [
                     },
                     brand: 'iCan Detail',
                     category: 'mikrofibra',
-                    image: '/images/microfiber_gubka/mikrofibra_13.png',
-                    images: ['/images/microfiber_gubka/mikrofibra_13.png'],
+                    image: '/images/microfiber_gubka/mikrofibra_13.jpg',
+                    images: ['/images/microfiber_gubka/mikrofibra_13.jpg'],
                     description: {
                         uz: 'Yuqori shimuvchanlikka ega, avtomobilni quritish va parvarishlash uchun yumshoq mikrofiber sochiq.',
                         ru: 'Мягкое микрофибровое полотенце с высокой впитываемостью для сушки и ухода за автомобилем.'
@@ -2688,8 +2688,8 @@ export const products: Product[] = [
                     },
                     brand: 'iCan Detail',
                     category: 'mikrofibra',
-                    image: '/images/microfiber_gubka/mikrofibra_14.png',
-                    images: ['/images/microfiber_gubka/mikrofibra_14.png'],
+                    image: '/images/microfiber_gubka/mikrofibra_14.jpg',
+                    images: ['/images/microfiber_gubka/mikrofibra_14.jpg'],
                     description: {
                         uz: 'Shinalarga maxsus parvarish vositalarini bir tekis surtish uchun ergonomik tutqichli gubkali aplikator.',
                         ru: 'Аппликатор с эргономичной ручкой и губкой для равномерного нанесения средств по уходу за шинами.'
@@ -2712,8 +2712,8 @@ export const products: Product[] = [
         },
         brand: 'iCan Detail',
         category: 'mikrofibra',
-        image: '/images/microfiber_gubka/mikrofibra_15.png',
-        images: ['/images/microfiber_gubka/mikrofibra_15.png'],
+        image: '/images/microfiber_gubka/mikrofibra_15.jpg',
+        images: ['/images/microfiber_gubka/mikrofibra_15.jpg'],
         description: {
             uz: 'Avtomobil kuzovi, oyna, salon va boshqa yuzalarni tozalash uchun mo‘ljallangan yuqori sifatli DryFlex mikrofibra mato ruloni. Yuqori shimuvchanlikka ega, tuk qoldirmaydi va yuzalarni tirnamaydi.',
             ru: 'Высококачественная рулонная микрофибра DryFlex для очистки кузова автомобиля, стекол, салона и других поверхностей. Обладает высокой впитываемостью, не оставляет ворса и не царапает поверхности.'
@@ -2756,8 +2756,8 @@ export const products: Product[] = [
                     },
                     brand: 'iCan Detail',
                     category: 'mikrofibra',
-                    image: '/images/microfiber_gubka/mikrofibra_17.png',
-                    images: ['/images/microfiber_gubka/mikrofibra_17.png'],
+                    image: '/images/microfiber_gubka/mikrofibra_17.jpg',
+                    images: ['/images/microfiber_gubka/mikrofibra_17.jpg'],
                     description: {
                         uz: 'Plenka, kuzov va keramika ishlari uchun vaks, sealant va boshqa parvarish vositalarini qulay surtishga mo‘ljallangan profil shaklidagi gubka.',
                         ru: 'Профилированная губка для удобного нанесения воска, силанта и других составов при работе с пленкой, кузовом и керамикой.'
