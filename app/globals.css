@@ -114,7 +114,7 @@ body { font-family: 'Manrope', sans-serif; letter-spacing: 0; }
 button, a, input, select { -webkit-tap-highlight-color: transparent; }
 button, a { touch-action: manipulation; }
 .shell { width: min(1280px, calc(100% - 96px)); margin-inline: auto; }
-.site-header { position: sticky; top: 0; z-index: 40; background: var(--brand-deep); border-bottom: 1px solid var(--border); }
+.site-header { position: sticky; top: 0; z-index: 40; background: linear-gradient(105deg, #101B13 0%, #1B3020 58%, #243D27 100%); border-bottom: 1px solid rgb(159 237 114 / 42%); box-shadow: 0 8px 28px rgb(8 18 10 / 24%); }
 .header-row { min-height: 88px; display: grid; grid-template-columns: 180px 1fr auto; gap: 30px; align-items: center; }
 .brand-logo { display: inline-flex; flex-direction: column; line-height: .85; color: var(--foreground); width: fit-content; }
 .brand-word { font-weight: 800; font-size: 44px; }
@@ -204,7 +204,7 @@ button, a { touch-action: manipulation; }
 .promo .shell { position: relative; z-index: 1; padding-block: 46px; }
 .promo h2 { font-size: 30px; line-height: 1.2; font-weight: 800; max-width: 450px; }
 .promo p { font-size: 12px; color: var(--muted); margin: 14px 0 20px; }
-.site-footer { background: var(--brand-deep); padding: 47px 0 0; }
+.site-footer { background: linear-gradient(115deg, #101B13 0%, #192B1C 58%, #213923 100%); border-top: 1px solid rgb(159 237 114 / 38%); padding: 47px 0 0; }
 .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 40px; padding-bottom: 35px; }
 .footer-grid p { font-size: 12px; line-height: 1.8; color: var(--muted-foreground); margin-top: 20px; max-width: 260px; }
 .footer-grid h3 { font-size: 12px; font-weight: 800; margin-bottom: 18px; }
@@ -393,3 +393,20 @@ a.contact-card:hover { border-color:var(--primary); transform:translateY(-2px); 
     background: #82C65A;
     opacity: 1;
 }
+
+
+/* Header and footer brand finish: #9FED72 */
+.site-header .brand-detail { color: #9FED72; }
+.desktop-nav a[data-status=active],
+.desktop-nav a:hover,
+.nav-dropdown-content a:hover,
+.mobile-menu a:hover { color: #9FED72; }
+.site-header .header-actions a:hover,
+.site-header .header-actions button:hover { border-color: #9FED72; color: #9FED72; }
+.nav-dropdown-content { background: #17281A; border-color: rgb(159 237 114 / 35%); }
+.mobile-menu { background: #142319; border-top-color: rgb(159 237 114 / 28%); }
+.site-footer .brand-detail { color: #9FED72; }
+.footer-grid h3 { color: #9FED72; }
+.footer-grid a:not(.brand-logo):hover,
+.footer-contact a:hover { color: #9FED72 !important; }
+.footer-bottom { border-top-color: rgb(159 237 114 / 30%); }
