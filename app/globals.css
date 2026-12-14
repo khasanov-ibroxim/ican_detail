@@ -97,7 +97,7 @@
     --surface-muted: oklch(0.97 0.012 135);
     --brand-deep: #263B20;
     --brand-gradient: linear-gradient(125deg, #111827 0%, #263B20 58%, #7FBF63 100%);
-    --hero-shade: linear-gradient(90deg, rgb(17 24 39 / 96%) 0%, rgb(64 25 29 / 76%) 36%, rgb(17 24 39 / 10%) 76%);
+    --hero-shade: linear-gradient(90deg, rgb(17 24 39 / 97%) 0%, rgb(38 59 32 / 84%) 36%, rgb(38 59 32 / 18%) 76%, transparent 100%);
     --card-shadow: 0 12px 30px rgb(38 59 32 / 15%);
     --content-background: oklch(0.982 0.008 135);
     --content-ink: oklch(0.25 0.025 135);
