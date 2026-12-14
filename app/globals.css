@@ -12,7 +12,7 @@
     --card-foreground: oklch(0.15 0.03 20);
     --popover: oklch(1 0 0);
     --popover-foreground: oklch(0.15 0.03 20);
-    --primary: #7FBF63;
+    --primary: #9FED72;
     --primary-foreground: oklch(1 0 0);
     --secondary: oklch(1 0 0 / 0.1);
     --secondary-foreground: oklch(1 0 0);
@@ -22,9 +22,9 @@
     --accent-foreground: oklch(1 0 0);
     --destructive: oklch(0.577 0.245 27.325);
     --destructive-foreground: oklch(0.985 0.005 20);
-    --border: rgb(127 191 99 / 28%);
-    --input: rgb(127 191 99 / 42%);
-    --ring: #7FBF63;
+    --border: rgb(159 237 114 / 28%);
+    --input: rgb(159 237 114 / 42%);
+    --ring: #9FED72;
     --chart-1: oklch(0.646 0.222 41.116);
     --chart-2: oklch(0.6 0.118 184.704);
     --chart-3: oklch(0.398 0.07 227.392);
@@ -32,12 +32,12 @@
     --chart-5: oklch(0.769 0.188 70.08);
     --sidebar: oklch(0.984 0.003 15);
     --sidebar-foreground: oklch(0.129 0.042 15);
-    --sidebar-primary: #7FBF63;
+    --sidebar-primary: #9FED72;
     --sidebar-primary-foreground: oklch(0.984 0.003 15);
     --sidebar-accent: oklch(0.968 0.007 15);
     --sidebar-accent-foreground: oklch(0.208 0.042 15);
     --sidebar-border: oklch(0.929 0.013 15);
-    --sidebar-ring: #7FBF63;
+    --sidebar-ring: #9FED72;
 }
 
 .dark {
@@ -47,7 +47,7 @@
     --card-foreground: oklch(0.985 0.005 20);
     --popover: oklch(0.23 0.035 15);
     --popover-foreground: oklch(0.985 0.005 20);
-    --primary: #7FBF63;
+    --primary: #9FED72;
     --primary-foreground: oklch(0.23 0.035 15);
     --secondary: oklch(0.29 0.04 15);
     --secondary-foreground: oklch(0.985 0.005 20);
@@ -57,9 +57,9 @@
     --accent-foreground: oklch(0.985 0.005 20);
     --destructive: oklch(0.704 0.191 22.216);
     --destructive-foreground: oklch(0.985 0.005 20);
-    --border: rgb(127 191 99 / 22%);
-    --input: rgb(127 191 99 / 34%);
-    --ring: #7FBF63;
+    --border: rgb(159 237 114 / 22%);
+    --input: rgb(159 237 114 / 34%);
+    --ring: #9FED72;
     --chart-1: oklch(0.488 0.243 15);
     --chart-2: oklch(0.696 0.17 162.48);
     --chart-3: oklch(0.769 0.188 70.08);
@@ -67,7 +67,7 @@
     --chart-5: oklch(0.645 0.246 16.439);
     --sidebar: oklch(0.208 0.042 15);
     --sidebar-foreground: oklch(0.984 0.003 15);
-    --sidebar-primary: #7FBF63;
+    --sidebar-primary: #9FED72;
     --sidebar-primary-foreground: oklch(0.984 0.003 15);
     --sidebar-accent: oklch(0.279 0.041 15);
     --sidebar-accent-foreground: oklch(0.984 0.003 15);
@@ -96,19 +96,19 @@
     --surface: oklch(1 0 0);
     --surface-muted: oklch(0.97 0.012 135);
     --brand-deep: #263B20;
-    --brand-gradient: linear-gradient(125deg, #111827 0%, #263B20 58%, #7FBF63 100%);
+    --brand-gradient: linear-gradient(125deg, #111827 0%, #263B20 58%, #9FED72 100%);
     --hero-shade: linear-gradient(90deg, rgb(17 24 39 / 97%) 0%, rgb(38 59 32 / 84%) 36%, rgb(38 59 32 / 18%) 76%, transparent 100%);
     --card-shadow: 0 12px 30px rgb(38 59 32 / 15%);
     --content-background: oklch(0.982 0.008 135);
     --content-ink: oklch(0.25 0.025 135);
     --content-muted: oklch(0.50 0.025 135);
-    --content-border: #D5E7CC;
-    --content-accent: #EDF5E9;
-    --content-texture: repeating-linear-gradient(135deg, transparent 0 39px, rgb(127 191 99 / 7%) 39px 40px);
+    --content-border: #DDF2D1;
+    --content-accent: #F0FAEA;
+    --content-texture: repeating-linear-gradient(135deg, transparent 0 39px, rgb(159 237 114 / 7%) 39px 40px);
     --surface-shadow: 0 5px 22px oklch(0.35 0.03 15 / 0.055);
     --hero-button: var(--surface);
     --hero-button-ink: var(--primary);
-    --hero-button-hover: #EDF5E9;
+    --hero-button-hover: #F0FAEA;
 }
 body { font-family: 'Manrope', sans-serif; letter-spacing: 0; }
 button, a, input, select { -webkit-tap-highlight-color: transparent; }
@@ -160,7 +160,7 @@ button, a { touch-action: manipulation; }
     --input: var(--content-border);
     --hero-button: var(--primary);
     --hero-button-ink: var(--primary-foreground);
-    --hero-button-hover: #689E50;
+    --hero-button-hover: #82C65A;
     color: var(--foreground);
     background-color: var(--content-background);
     background-image: var(--content-texture);
@@ -272,7 +272,7 @@ button, a { touch-action: manipulation; }
 @media(max-width:374px) { .hero h1 { font-size:30px; } .hero-buttons a { padding-inline:11px; font-size:10px; } .hero { min-height:685px; } .section-heading h2 {font-size:19px;} .section-heading a {font-size:8px;} .header-actions {gap:2px;} .product-info h3 {font-size:11px;} }
 @media(prefers-reduced-motion:reduce) { *,*:before,*:after { animation:none!important; transition:none!important; scroll-behavior:auto!important; } }
 /* Accessibility and responsive navigation refinements */
-:where(a,button,input,select,summary):focus-visible { outline: 3px solid #7FBF63; outline-offset: 3px; }
+:where(a,button,input,select,summary):focus-visible { outline: 3px solid #9FED72; outline-offset: 3px; }
 @media(max-width:767px) {
  .mobile-menu .nav-dropdown-content { display:grid; position:static; width:auto; padding:5px 0 8px 14px; border:0; border-radius:0; box-shadow:none; background:transparent; }
  .mobile-menu .nav-dropdown-content a { font-size:12px; padding:8px 10px; opacity:.85; }
@@ -333,7 +333,7 @@ a.contact-card:hover { border-color:var(--primary); transform:translateY(-2px); 
 
 /* Unified green interaction states and borders */
 :root {
-    --brand-blue: #7FBF63;
+    --brand-blue: #9FED72;
     --brand-blue-deep: #426B32;
     --brand-warm: #263B20;
 }
@@ -348,7 +348,7 @@ a.contact-card:hover { border-color:var(--primary); transform:translateY(-2px); 
 .product-card:hover,
 .category-card:hover,
 .contact-card:hover {
-    border-color: #7FBF63;
+    border-color: #9FED72;
     box-shadow: 0 14px 34px rgb(38 59 32 / 14%);
 }
 .product-brand,
@@ -356,7 +356,7 @@ a.contact-card:hover { border-color:var(--primary); transform:translateY(-2px); 
 .product-card .product-action-secondary,
 .brand-tile:hover,
 .category-card:hover .category-arrow {
-    color: #5E9847;
+    color: #619B43;
 }
 .product-badge {
     background: #EAF4E4;
@@ -364,32 +364,32 @@ a.contact-card:hover { border-color:var(--primary); transform:translateY(-2px); 
 }
 .product-tabs button[aria-pressed="true"],
 .product-tabs button[data-active="true"] {
-    border-color: #7FBF63;
+    border-color: #9FED72;
     background: #EAF4E4;
     color: #426B32;
 }
 .detail-thumb:hover,
 .detail-thumb.active {
-    border-color: #7FBF63;
+    border-color: #9FED72;
 }
 .site-header .brand-detail {
     color: #DCEBD4;
 }
 .hero-eyebrow {
-    border-color: rgb(127 191 99 / 55%);
+    border-color: rgb(159 237 114 / 55%);
 }
 .search-field:focus-within,
 .contact-form input:focus,
 .contact-form textarea:focus {
-    border-color: #7FBF63;
-    box-shadow: 0 0 0 3px rgb(127 191 99 / 16%);
+    border-color: #9FED72;
+    box-shadow: 0 0 0 3px rgb(159 237 114 / 16%);
 }
 .nav-dropdown-content a:hover,
 .desktop-nav a:hover,
 .footer-grid a:not(.brand-logo):hover {
-    color: #7FBF63;
+    color: #9FED72;
 }
 .contact-form-submit:hover {
-    background: #689E50;
+    background: #82C65A;
     opacity: 1;
 }
