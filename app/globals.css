@@ -6,7 +6,7 @@
 
 :root {
     --radius: 0.5rem;
-    --background: #7FBF63;
+    --background: #111827;
     --foreground: oklch(1 0 0);
     --card: oklch(1 0 0);
     --card-foreground: oklch(0.15 0.03 20);
@@ -87,12 +87,17 @@
 }
 
 :root {
+    /* iCan Detail palette: green identity + product blues + premium studio charcoal */
+    --brand-blue: #1769D2;
+    --brand-blue-deep: #123B78;
+    --brand-night: #111827;
+    --brand-warm: #64252B;
     --ink: #20301B;
     --surface: oklch(1 0 0);
     --surface-muted: oklch(0.97 0.012 135);
     --brand-deep: #263B20;
-    --brand-gradient: linear-gradient(125deg, #263B20, #7FBF63);
-    --hero-shade: linear-gradient(90deg, rgb(25 43 21 / 95%) 0%, rgb(38 59 32 / 78%) 29%, transparent 65%);
+    --brand-gradient: linear-gradient(125deg, #111827 0%, #263B20 58%, #7FBF63 100%);
+    --hero-shade: linear-gradient(90deg, rgb(17 24 39 / 96%) 0%, rgb(64 25 29 / 76%) 36%, rgb(17 24 39 / 10%) 76%);
     --card-shadow: 0 12px 30px rgb(38 59 32 / 15%);
     --content-background: oklch(0.982 0.008 135);
     --content-ink: oklch(0.25 0.025 135);
@@ -324,3 +329,35 @@ a.contact-card:hover { border-color:var(--primary); transform:translateY(-2px); 
 .contact-form-status.success { color:#17643a; background:#eaf7ef; border:1px solid #b8e2c7; }
 .contact-form-status.error { color:#9b2929; background:#fff0f0; border:1px solid #efc2c2; }
 @media(max-width:767px) { .contact-form-status { grid-column:1; } }
+
+
+/* Product imagery harmony: blue details echo the brushes, microfiber and packaging;
+   the warm dark hero treatment complements the studio photography. */
+.product-card:hover {
+    border-color: rgb(23 105 210 / 42%);
+    box-shadow: 0 14px 34px rgb(17 24 39 / 10%);
+}
+.product-brand,
+.product-card .product-link,
+.product-card .product-action-secondary {
+    color: var(--brand-blue);
+}
+.product-badge {
+    background: #EAF2FF;
+    color: var(--brand-blue-deep);
+}
+.product-tabs button[aria-pressed="true"],
+.product-tabs button[data-active="true"] {
+    border-color: var(--brand-blue);
+    color: var(--brand-blue-deep);
+}
+.brand-tile:hover,
+.category-card:hover .category-arrow {
+    color: var(--brand-blue);
+}
+.site-header .brand-detail {
+    color: #DCEBFF;
+}
+.hero-eyebrow {
+    border-color: rgb(127 191 99 / 45%);
+}
