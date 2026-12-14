@@ -99,12 +99,12 @@
     --brand-gradient: linear-gradient(125deg, #111827 0%, #1F4969 58%, #2F8CDC 100%);
     --hero-shade: linear-gradient(90deg, rgb(15 35 55 / 96%) 0%, rgb(25 76 116 / 86%) 34%, rgb(47 140 220 / 48%) 62%, rgb(47 140 220 / 15%) 100%);
     --card-shadow: 0 12px 30px rgb(31 73 105 / 15%);
-    --content-background: oklch(0.982 0.008 135);
+    --content-background: #F0F7FD;
     --content-ink: oklch(0.25 0.025 135);
     --content-muted: oklch(0.50 0.025 135);
     --content-border: #D2E8F8;
     --content-accent: #EAF4FC;
-    --content-texture: repeating-linear-gradient(135deg, transparent 0 39px, rgb(47 140 220 / 7%) 39px 40px);
+    --content-texture: repeating-linear-gradient(135deg, transparent 0 39px, rgb(47 140 220 / 5%) 39px 40px);
     --surface-shadow: 0 5px 22px oklch(0.35 0.03 15 / 0.055);
     --hero-button: var(--surface);
     --hero-button-ink: var(--primary);
