@@ -22,8 +22,8 @@
     --accent-foreground: oklch(1 0 0);
     --destructive: oklch(0.577 0.245 27.325);
     --destructive-foreground: oklch(0.985 0.005 20);
-    --border: oklch(1 0 0 / 0.2);
-    --input: oklch(1 0 0 / 0.3);
+    --border: rgb(127 191 99 / 28%);
+    --input: rgb(127 191 99 / 42%);
     --ring: #7FBF63;
     --chart-1: oklch(0.646 0.222 41.116);
     --chart-2: oklch(0.6 0.118 184.704);
@@ -57,8 +57,8 @@
     --accent-foreground: oklch(0.985 0.005 20);
     --destructive: oklch(0.704 0.191 22.216);
     --destructive-foreground: oklch(0.985 0.005 20);
-    --border: oklch(1 0 0 / 10%);
-    --input: oklch(1 0 0 / 15%);
+    --border: rgb(127 191 99 / 22%);
+    --input: rgb(127 191 99 / 34%);
     --ring: #7FBF63;
     --chart-1: oklch(0.488 0.243 15);
     --chart-2: oklch(0.696 0.17 162.48);
@@ -102,7 +102,7 @@
     --content-background: oklch(0.982 0.008 135);
     --content-ink: oklch(0.25 0.025 135);
     --content-muted: oklch(0.50 0.025 135);
-    --content-border: oklch(0.90 0.018 135);
+    --content-border: #D5E7CC;
     --content-accent: #EDF5E9;
     --content-texture: repeating-linear-gradient(135deg, transparent 0 39px, rgb(127 191 99 / 7%) 39px 40px);
     --surface-shadow: 0 5px 22px oklch(0.35 0.03 15 / 0.055);
@@ -272,7 +272,7 @@ button, a { touch-action: manipulation; }
 @media(max-width:374px) { .hero h1 { font-size:30px; } .hero-buttons a { padding-inline:11px; font-size:10px; } .hero { min-height:685px; } .section-heading h2 {font-size:19px;} .section-heading a {font-size:8px;} .header-actions {gap:2px;} .product-info h3 {font-size:11px;} }
 @media(prefers-reduced-motion:reduce) { *,*:before,*:after { animation:none!important; transition:none!important; scroll-behavior:auto!important; } }
 /* Accessibility and responsive navigation refinements */
-:where(a,button,input,select,summary):focus-visible { outline: 3px solid oklch(0.78 0.12 245); outline-offset: 3px; }
+:where(a,button,input,select,summary):focus-visible { outline: 3px solid #7FBF63; outline-offset: 3px; }
 @media(max-width:767px) {
  .mobile-menu .nav-dropdown-content { display:grid; position:static; width:auto; padding:5px 0 8px 14px; border:0; border-radius:0; box-shadow:none; background:transparent; }
  .mobile-menu .nav-dropdown-content a { font-size:12px; padding:8px 10px; opacity:.85; }
@@ -331,33 +331,65 @@ a.contact-card:hover { border-color:var(--primary); transform:translateY(-2px); 
 @media(max-width:767px) { .contact-form-status { grid-column:1; } }
 
 
-/* Product imagery harmony: blue details echo the brushes, microfiber and packaging;
-   the warm dark hero treatment complements the studio photography. */
-.product-card:hover {
-    border-color: rgb(23 105 210 / 42%);
-    box-shadow: 0 14px 34px rgb(17 24 39 / 10%);
+/* Unified green interaction states and borders */
+:root {
+    --brand-blue: #7FBF63;
+    --brand-blue-deep: #426B32;
+    --brand-warm: #263B20;
+}
+.product-card,
+.category-card,
+.brand-tile,
+.detail-thumb,
+.contact-card,
+.contact-form-section {
+    transition: border-color .22s ease, box-shadow .22s ease, transform .22s ease, background-color .22s ease;
+}
+.product-card:hover,
+.category-card:hover,
+.contact-card:hover {
+    border-color: #7FBF63;
+    box-shadow: 0 14px 34px rgb(38 59 32 / 14%);
 }
 .product-brand,
 .product-card .product-link,
-.product-card .product-action-secondary {
-    color: var(--brand-blue);
+.product-card .product-action-secondary,
+.brand-tile:hover,
+.category-card:hover .category-arrow {
+    color: #5E9847;
 }
 .product-badge {
-    background: #EAF2FF;
-    color: var(--brand-blue-deep);
+    background: #EAF4E4;
+    color: #426B32;
 }
 .product-tabs button[aria-pressed="true"],
 .product-tabs button[data-active="true"] {
-    border-color: var(--brand-blue);
-    color: var(--brand-blue-deep);
+    border-color: #7FBF63;
+    background: #EAF4E4;
+    color: #426B32;
 }
-.brand-tile:hover,
-.category-card:hover .category-arrow {
-    color: var(--brand-blue);
+.detail-thumb:hover,
+.detail-thumb.active {
+    border-color: #7FBF63;
 }
 .site-header .brand-detail {
-    color: #DCEBFF;
+    color: #DCEBD4;
 }
 .hero-eyebrow {
-    border-color: rgb(127 191 99 / 45%);
+    border-color: rgb(127 191 99 / 55%);
+}
+.search-field:focus-within,
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #7FBF63;
+    box-shadow: 0 0 0 3px rgb(127 191 99 / 16%);
+}
+.nav-dropdown-content a:hover,
+.desktop-nav a:hover,
+.footer-grid a:not(.brand-logo):hover {
+    color: #7FBF63;
+}
+.contact-form-submit:hover {
+    background: #689E50;
+    opacity: 1;
 }
