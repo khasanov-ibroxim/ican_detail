@@ -8,7 +8,7 @@ const variants = {
   default: 'bg-primary text-primary-foreground shadow hover:bg-primary/90',
   hero: 'bg-hero-button text-hero-button-ink shadow-sm hover:bg-hero-button-hover',
   glass: 'border border-input bg-secondary text-foreground hover:bg-accent',
-  detail: 'border border-primary/20 bg-detail-button text-primary hover:bg-detail-button/70',
+  detail: 'border border-transparent bg-[#0177FF] text-white shadow-sm hover:bg-[#0069E6] hover:shadow-md',
   ghost: 'hover:bg-accent hover:text-accent-foreground',
   link: 'text-primary underline-offset-4 hover:underline',
 };
