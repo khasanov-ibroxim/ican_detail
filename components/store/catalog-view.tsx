@@ -8,6 +8,8 @@ import { ProductCard } from './product-card';
 import { useStore } from './store-context';
 import { products, categories, brands, filterProducts } from '@/lib/store/data';
 
+const CATALOG_SCROLL_KEY = 'ican-detail-catalog-scroll';
+
 export function CatalogView({ category = '', brand = '', searchMode = false }: { category?: string; brand?: string; searchMode?: boolean }) {
     const { t, local } = useStore();
     const [query, setQuery] = useState('');
@@ -17,12 +19,8 @@ export function CatalogView({ category = '', brand = '', searchMode = false }: {
     const [showFilters, setShowFilters] = useState(false);
     const [onlyNew, setOnlyNew] = useState(false);
     const [ready, setReady] = useState(false);
-    const [randomizedProducts, setRandomizedProducts] = useState(products);
 
     useEffect(() => {
-        // Shuffle once per page visit; filtering then preserves this mixed order.
-        setRandomizedProducts([...products].sort(() => Math.random() - 0.5));
-
         const params = new URLSearchParams(window.location.search);
         setQuery(params.get('q') || '');
         setCategory(params.get('category') || category);
@@ -31,6 +29,32 @@ export function CatalogView({ category = '', brand = '', searchMode = false }: {
         setOnlyNew(params.get('new') === '1');
         setReady(true);
     }, [category, brand]);
+
+    // Restore the exact catalog position when returning from a product page.
+    useEffect(() => {
+        const restoreCatalogPosition = () => {
+            try {
+                const saved = sessionStorage.getItem(CATALOG_SCROLL_KEY);
+                if (!saved) return;
+                const position = JSON.parse(saved) as { url?: string; y?: number };
+                if (position.url !== window.location.pathname + window.location.search || typeof position.y !== 'number') return;
+                const y = position.y;
+                requestAnimationFrame(() => {
+                    window.scrollTo(0, y);
+                    requestAnimationFrame(() => window.scrollTo(0, y));
+                });
+                window.setTimeout(() => window.scrollTo(0, y), 120);
+            } catch {
+                // Ignore unavailable session storage or invalid saved positions.
+            }
+        };
+        window.addEventListener('popstate', restoreCatalogPosition);
+        window.addEventListener('pageshow', restoreCatalogPosition);
+        return () => {
+            window.removeEventListener('popstate', restoreCatalogPosition);
+            window.removeEventListener('pageshow', restoreCatalogPosition);
+        };
+    }, []);
 
     useEffect(() => {
         if (!ready) return;
@@ -49,7 +73,8 @@ export function CatalogView({ category = '', brand = '', searchMode = false }: {
         ? local(cat.name)
         : brand || t(searchMode ? 'Qidirish' : 'Mahsulotlar katalogi', searchMode ? 'Поиск' : 'Каталог товаров');
 
-    const result = filterProducts(randomizedProducts, query, selectedCategory, selectedBrand, sort)
+    // Keep the source array order stable; never shuffle products during render or page visits.
+    const result = filterProducts(products, query, selectedCategory, selectedBrand, sort)
         .filter(p => !onlyNew || p.isNew);
 
     const reset = () => {
