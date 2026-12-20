@@ -7,8 +7,8 @@ import {useStore} from './store-context';
 import {categories} from '@/lib/store/data';
 import {contactInfo} from '@/lib/store/contact-info';
 import Image from 'next/image';
-import logo from '@/public/images/logo.png';
-export function Logo(){return <Link to="/" className="brand-logo" aria-label="iCan Detail"><Image src={logo} alt="iCan Detail logotipi" width={180}/></Link>}
+
+export function Logo(){return <Link to="/" className="brand-logo" aria-label="iCan Detail"><Image src="/images/ican-detail-logo.svg" alt="iCan Detail logotipi" width={180} height={76} priority className="brand-logo-image"/></Link>}
 export function StoreHeader(){
  const {lang,setLang,t,local}=useStore();const [open,setOpen]=useState(false);const close=()=>setOpen(false);
  const nav=<><Link to="/" activeOptions={{exact:true}} onClick={close}>{t('Bosh sahifa','Главная')}</Link><div className="nav-dropdown"><Link to="/catalog" className="inline-flex items-center gap-1" onClick={close}>{t('Katalog','Каталог')}<ChevronDown size={12}/></Link><div className="nav-dropdown-content" aria-label={t('Katalog kategoriyalari','Категории каталога')}>{categories.map(c=><Link key={c.slug} to="/categories/$category" params={{category:c.slug}} onClick={close}>{local(c.name)}</Link>)}</div></div><Link to="/brands" onClick={close}>{t('Brendlar','Бренды')}</Link><Link to="/about" onClick={close}>{t('Biz haqimizda','О нас')}</Link><Link to="/delivery" onClick={close}>{t('Yetkazib berish','Доставка')}</Link><Link to="/contact" onClick={close}>{t('Aloqa','Контакты')}</Link></>;
