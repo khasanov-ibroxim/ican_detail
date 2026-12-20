@@ -1,14 +1,14 @@
 'use client';
 import {useState} from 'react';
 import {Link} from '@/components/link';
-import {Check, ArrowRight} from 'lucide-react';
+import {Check, ArrowRight, ShoppingCart} from 'lucide-react';
 import {Button} from '@/components/ui/button';
 import {products, categories, type Product as ProductType} from '@/lib/store/data';
 import {useStore} from '@/components/store/store-context';
 import {ProductCard} from '@/components/store/product-card';
 
 export default function Product({p}: { p: ProductType }) {
-    const {t, local} = useStore();
+    const {t, local, addToCart} = useStore();
     const cat = categories.find(c => c.slug === p.category);
     const gallery = p.images?.length ? p.images : [p.image];
     const [activeImage, setActiveImage] = useState(gallery[0]);
@@ -40,6 +40,7 @@ export default function Product({p}: { p: ProductType }) {
                     <p className="eyebrow">{p.brand}</p>
                     <h1>{local(p.name)}</h1>
                     <p>{local(p.description)}</p>
+                    <p className="mt-5 text-2xl font-extrabold text-[#0177FF]">{new Intl.NumberFormat('uz-UZ').format(Number(String(p.price).replace(/[^0-9.]/g,''))||0)} so‘m</p>
                     <ul>
                         {features.map((feature, index) => <li key={index}><Check size={17}/>{local(feature)}</li>)}
                     </ul>
@@ -47,8 +48,7 @@ export default function Product({p}: { p: ProductType }) {
                     <div className="spec-row"><span>{t('Kategoriya', 'Категория')}</span><strong>{cat ? local(cat.name) : p.category}</strong></div>
                     <div className="spec-row"><span>{t('Hajm / o‘lcham', 'Объём / размер')}</span><strong>{p.size || '—'}</strong></div>
                     <div className="spec-row"><span>{t('Mahsulot kodi', 'Код товара')}</span><strong>{p.id}</strong></div>
-                    <Button variant="hero" asChild className="mt-7"><Link
-                        to={`/contact?product=${encodeURIComponent(local(p.name))}`}>{t('Mahsulot haqida so‘rash', 'Узнать о товаре')}<ArrowRight/></Link></Button>
+                    <div className="mt-7 flex flex-wrap gap-3"><Button type="button" variant="detail" onClick={()=>addToCart(p)}><ShoppingCart/>{t('Savatchaga qo‘shish','Добавить в корзину')}</Button><Button variant="glass" asChild><Link to={`/contact?product=${encodeURIComponent(local(p.name))}`}>{t('Savol berish','Задать вопрос')}<ArrowRight/></Link></Button></div>
                 </div>
             </div>
             <details className="faq-item" open>
