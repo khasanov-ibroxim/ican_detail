@@ -7,7 +7,7 @@ import { useStore } from './store-context';
 const money=(value:number)=>new Intl.NumberFormat('uz-UZ').format(value)+' so‘m';
 
 export function CartCheckout(){
- const {t,local,cart,cartCount,cartTotal,addToCart,setCartQuantity,removeFromCart,clearCart}=useStore();
+ const {t,local,cart,cartCount,cartTotal,setCartQuantity,removeFromCart,clearCart}=useStore();
  const [open,setOpen]=useState(false);
  const [submitting,setSubmitting]=useState(false);
  const [status,setStatus]=useState<'success'|'error'|null>(null);
