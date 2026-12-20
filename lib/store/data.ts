@@ -16,6 +16,7 @@ export type Product = {
     features?: LocalText[];
     description: LocalText;
     size: string;
+    price:string;
     featured: boolean;
     isNew: boolean
 };
@@ -70,6 +71,7 @@ export const products: Product[] = [
 
     {
         id: 'ican-avtokimyo-01',
+        price:"1000",
         name: {uz: "UNION — Terini tozalagich", ru: "UNION — Очиститель кожи"},
         brand: 'UNION',
         category: 'avtokimyo',
@@ -89,6 +91,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-02',
+        price:"1000",
         name: {uz: "VENUS — Kislotali shampun", ru: "VENUS — Кислотный шампунь"},
         brand: 'VENUS',
         category: 'avtokimyo',
@@ -108,6 +111,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-03',
+        price:"1000",
         name: {uz: "SABRE — Salon tozalovchisi", ru: "SABRE — Очиститель салона"},
         brand: 'SABRE',
         category: 'avtokimyo',
@@ -127,6 +131,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-04',
+        price:"1000",
         name: {uz: "NEBULA — Plastik himoyasi", ru: "NEBULA — Защита пластика"},
         brand: 'NEBULA',
         category: 'avtokimyo',
@@ -146,6 +151,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-05',
+        price:"1000",
         name: {
             uz: "FIREBALL — Extreme Show Car Shampoo",
             ru: "FIREBALL — Extreme Show Car Shampoo"
@@ -182,6 +188,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-06',
+        price:"1000",
         name: {
             uz: "FIREBALL — FX88 Graphene himoya qoplamasi",
             ru: "FIREBALL — Защитное покрытие FX88 Graphene"
@@ -218,6 +225,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-07',
+        price:"1000",
         name: {
             uz: "FIREBALL — HERA Keramik himoya qoplamasi",
             ru: "FIREBALL — HERA Керамическое защитное покрытие"
@@ -258,6 +266,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-09',
+        price:"1000",
         name: {
             uz: "iCan Detail — FILMON Plyonka o‘rnatish eritmasi",
             ru: "iCan Detail — FILMON Раствор для установки плёнки"
@@ -301,6 +310,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-10',
+        price:"1000",
         name: {
             uz: "iCan Detail — PPF Wrap Adhesive Remover",
             ru: "iCan Detail — Средство для удаления клея с PPF-плёнки"
@@ -341,6 +351,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-11',
+        price:"1000",
         name: {uz: "Fiber Shampoo — Mikrofibra shampuni", ru: "Fiber Shampoo — Шампунь для микрофибры"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
@@ -362,6 +373,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-12',
+        price:"1000",
         name: {uz: "M440 Ultra Finishing Polish", ru: "M440 Ultra Finishing Polish"},
         brand: 'MACWAG',
         category: 'avtokimyo',
@@ -379,7 +391,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-avtokimyo-13',
+        id: 'ican-avtokimyo-13',  price:"1000",
         name: {uz: "Nano Shampoo — Avtomobil shampuni", ru: "Nano Shampoo — Автомобильный шампунь"},
         brand: 'MACWAG',
         category: 'avtokimyo',
@@ -400,7 +412,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-avtokimyo-14',
+        id: 'ican-avtokimyo-14',  price:"1000",
         name: {uz: "METEOR — Salon tozalagichi", ru: "METEOR — Очиститель салона"},
         brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
@@ -421,7 +433,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-avtokimyo-15',
+        id: 'ican-avtokimyo-15',  price:"1000",
         name: {uz: "LEIA — Kvartsli sut", ru: "LEIA — Кварцевое молочко"},
         brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
@@ -442,7 +454,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-avtokimyo-16',
+        id: 'ican-avtokimyo-16',  price:"1000",
         name: {uz: "Solar Film Adhesive Remover", ru: "Solar Film Adhesive Remover"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
@@ -463,7 +475,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-avtokimyo-17',
+        id: 'ican-avtokimyo-17',  price:"1000",
         name: {uz: "ALIEN — Antisilikon", ru: "ALIEN — Антисиликон"},
         brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
@@ -484,7 +496,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-avtokimyo-18',
+        id: 'ican-avtokimyo-18',  price:"1000",
         name: {uz: "ACID GLASS — Kislotali shisha tozalagich", ru: "ACID GLASS — Кислотный очиститель стекла"},
         brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
@@ -505,7 +517,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-avtokimyo-20',
+        id: 'ican-avtokimyo-20',  price:"1000",
         name: {uz: "BELKA — Qo‘l yuvish uchun avto shampun", ru: "BELKA — Автошампунь для ручной мойки"},
         brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
@@ -526,7 +538,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-avtokimyo-31',
+        id: 'ican-avtokimyo-31',  price:"1000",
         name: { uz: 'CARPRO C.Quartz Lite — Keramik qoplama', ru: 'CARPRO C.Quartz Lite — Керамическое покрытие' },
         brand: 'CARPRO',
         category: 'avtokimyo',
@@ -546,7 +558,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-avtokimyo-32',
+        id: 'ican-avtokimyo-32',  price:"1000",
         name: { uz: 'MACWAG M210 — Kuchli polirovka pastasi', ru: 'MACWAG M210 — Абразивная полировальная паста' },
         brand: 'MACWAG',
         category: 'avtokimyo',
@@ -567,7 +579,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-avtokimyo-21',
+        id: 'ican-avtokimyo-21',  price:"1000",
         name: { uz: 'SPACE COSMETICS APOLLO — Teri oziqlantiruvchi essensiya', ru: 'SPACE COSMETICS APOLLO — Питательная эссенция для кожи' },
         brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
@@ -588,7 +600,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-avtokimyo-22',
+        id: 'ican-avtokimyo-22',  price:"1000",
         name: { uz: 'SPACE COSMETICS HYDRA — Keramik shampun', ru: 'SPACE COSMETICS HYDRA — Керамический шампунь' },
         brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
@@ -609,7 +621,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-avtokimyo-23',
+        id: 'ican-avtokimyo-23',  price:"1000",
         name: { uz: 'SPACE COSMETICS ACID GLASS — Kislotali shisha tozalagich', ru: 'SPACE COSMETICS ACID GLASS — Кислотный очиститель стекла' },
         brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
@@ -630,7 +642,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-avtokimyo-24',
+        id: 'ican-avtokimyo-24',  price:"1000",
         name: { uz: 'SPACE COSMETICS SATIN MATTER — Shinalar uchun qoraytiruvchi', ru: 'SPACE COSMETICS SATIN MATTER — Чернение шин' },
         brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
@@ -651,7 +663,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-avtokimyo-25',
+        id: 'ican-avtokimyo-25',  price:"1000",
         name: { uz: 'SPACE COSMETICS ORION — PPF o‘rnatish geli', ru: 'SPACE COSMETICS ORION — Гель для установки PPF' },
         brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
@@ -672,7 +684,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-avtokimyo-26',
+        id: 'ican-avtokimyo-26',  price:"1000",
         name: { uz: 'SPACE COSMETICS EMISSION — Salon konservanti', ru: 'SPACE COSMETICS EMISSION — Консервант салона' },
         brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
@@ -693,7 +705,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-avtokimyo-27',
+        id: 'ican-avtokimyo-27',  price:"1000",
         name: { uz: 'SPACE COSMETICS MERZISE — Kam ko‘piklanadigan kimyoviy tozalagich', ru: 'SPACE COSMETICS MERZISE — Низкопенное средство для химчистки' },
         brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
@@ -714,7 +726,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-avtokimyo-30',
+        id: 'ican-avtokimyo-30',  price:"1000",
         name: { uz: 'SPACE COSMETICS ANTI GRAVITY — Yelim va ifloslik tozalagich', ru: 'SPACE COSMETICS ANTI GRAVITY — Очиститель клея и загрязнений' },
         brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
@@ -735,7 +747,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-avtokimyo-35',
+        id: 'ican-avtokimyo-35',  price:"1000",
         name: {uz: "APOPHIS", ru: "APOPHIS"},
         brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
@@ -755,7 +767,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-avtokimyo-37',
+        id: 'ican-avtokimyo-37',  price:"1000",
         name: {uz: "Avtokimyo #37", ru: "Автохимия №37"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
@@ -775,7 +787,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-avtokimyo-38',
+        id: 'ican-avtokimyo-38',  price:"1000",
         name: {uz: "UMBRA", ru: "UMBRA"},
         brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
@@ -795,7 +807,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-avtokimyo-39',
+        id: 'ican-avtokimyo-39',  price:"1000",
         name: {uz: "ZOLTAN", ru: "ZOLTAN"},
         brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
@@ -815,7 +827,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-avtokimyo-40',
+        id: 'ican-avtokimyo-40',  price:"1000",
         name: {uz: "CHALLENGER", ru: "CHALLENGER"},
         brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
@@ -835,7 +847,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-avtokimyo-42',
+        id: 'ican-avtokimyo-42',  price:"1000",
         name: {uz: "ADHESIVE REMOVER", ru: "ADHESIVE REMOVER"},
         brand: 'iCan Detail',
         category: 'avtokimyo',
@@ -855,7 +867,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-avtokimyo-43',
+        id: 'ican-avtokimyo-43',  price:"1000",
         name: {uz: "SPECTRUM", ru: "SPECTRUM"},
         brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
@@ -878,7 +890,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-avtokimyo-44',
+        id: 'ican-avtokimyo-44',  price:"1000",
         name: {uz: "TANOS", ru: "TANOS"},
         brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
@@ -898,7 +910,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-avtokimyo-45',
+        id: 'ican-avtokimyo-45',  price:"1000",
         name: {uz: "APS", ru: "APS"},
         brand: 'SPACE COSMETICS',
         category: 'avtokimyo',
@@ -918,7 +930,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-avtokimyo-46',
+        id: 'ican-avtokimyo-46',  price:"1000",
         name: {uz: 'Koch Chemie H9 02 Heavy Cut — abraziv pasta', ru: 'Koch Chemie H9 02 Heavy Cut — абразивная паста'},
         brand: 'Koch Chemie',
         category: 'avtokimyo',
@@ -931,7 +943,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-avtokimyo-48',
+        id: 'ican-avtokimyo-48',  price:"1000",
         name: {uz: 'Space Cosmetics Apophis — bitum dog‘larini tozalagich', ru: 'Space Cosmetics Apophis — очиститель битумных пятен'},
         brand: 'Space Cosmetics',
         category: 'avtokimyo',
@@ -944,7 +956,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-avtokimyo-49',
+        id: 'ican-avtokimyo-49',  price:"1000",
         name: {uz: 'Space Cosmetics Comet — shisha tozalagich', ru: 'Space Cosmetics Comet — очиститель стекол'},
         brand: 'Space Cosmetics',
         category: 'avtokimyo',
@@ -957,7 +969,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-avtokimyo-53',
+        id: 'ican-avtokimyo-53',  price:"1000",
         name: {uz: 'Car Guys Tire Shine — shina parvarish vositasi', ru: 'Car Guys Tire Shine — средство для ухода за шинами'},
         brand: 'Car Guys',
         category: 'avtokimyo',
@@ -970,7 +982,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-avtokimyo-54',
+        id: 'ican-avtokimyo-54',  price:"1000",
         name: {uz: 'Space Cosmetics Hubble — shisha tozalagich', ru: 'Space Cosmetics Hubble — очиститель стекол'},
         brand: 'Space Cosmetics',
         category: 'avtokimyo',
@@ -983,7 +995,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-avtokimyo-55',
+        id: 'ican-avtokimyo-55',  price:"1000",
         name: {uz: 'Space Cosmetics Mars — sitrusli tozalagich', ru: 'Space Cosmetics Mars — цитрусовый очиститель'},
         brand: 'Space Cosmetics',
         category: 'avtokimyo',
@@ -996,7 +1008,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-avtokimyo-56',
+        id: 'ican-avtokimyo-56',  price:"1000",
         name: {uz: 'Space Cosmetics Chronos — polirovka pastasi', ru: 'Space Cosmetics Chronos — полировальная паста'},
         brand: 'Space Cosmetics',
         category: 'avtokimyo',
@@ -1009,7 +1021,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-avtokimyo-57',
+        id: 'ican-avtokimyo-57',  price:"1000",
         name: {uz: 'MacWag M210 Heavy Cut Compound — polirovka pastasi', ru: 'MacWag M210 Heavy Cut Compound — полировальная паста'},
         brand: 'MacWag',
         category: 'avtokimyo',
@@ -1022,7 +1034,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-avtokimyo-59',
+        id: 'ican-avtokimyo-59',  price:"1000",
         name: {uz: 'Fireball Extreme Show Car Shampoo — avtomobil shampuni', ru: 'Fireball Extreme Show Car Shampoo — автомобильный шампунь'},
         brand: 'Fireball',
         category: 'avtokimyo',
@@ -1035,7 +1047,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-avtokimyo-60',
+        id: 'ican-avtokimyo-60',  price:"1000",
         name: {uz: 'MacWag Nano Shampoo — avtomobil shampuni', ru: 'MacWag Nano Shampoo — автомобильный шампунь'},
         brand: 'MacWag',
         category: 'avtokimyo',
@@ -1048,7 +1060,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-avtokimyo-62',
+        id: 'ican-avtokimyo-62',  price:"1000",
         name: {
             uz: 'FOAM DISPENSER — Ko‘pik dozatori',
             ru: 'FOAM DISPENSER — Пенный дозатор'
@@ -1084,7 +1096,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-avtokimyo-65',
+        id: 'ican-avtokimyo-65',  price:"1000",
         name: {
             uz: 'M440 — Yakuniy polirovka pastasi',
             ru: 'M440 — Финишная полировальная паста'
@@ -1120,7 +1132,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-avtokimyo-67',
+        id: 'ican-avtokimyo-67',  price:"1000",
         name: {
             uz: 'SPECTRUM — Konditsioner effektli tozalagich',
             ru: 'SPECTRUM — Очиститель с кондиционирующим эффектом'
@@ -1148,7 +1160,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-avtokimyo-68',
+        id: 'ican-avtokimyo-68',  price:"1000",
         name: {
             uz: 'PULSAR — Polimerli keramik sprey',
             ru: 'PULSAR — Полимерный керамический спрей'
@@ -1187,7 +1199,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-avtokimyo-69',
+        id: 'ican-avtokimyo-69',  price:"1000",
         name: {
             uz: 'VENUS — Qo‘lda yuvish uchun kislotali shampun',
             ru: 'VENUS — Кислотный шампунь для ручной мойки'
@@ -1219,7 +1231,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-avtokimyo-70',
+        id: 'ican-avtokimyo-70',  price:"1000",
         name: {
             uz: "Headlight Renovation — Fara tiklovchi vosita",
             ru: "Headlight Renovation — Средство для восстановления фар"
@@ -1257,7 +1269,7 @@ export const products: Product[] = [
 
 
     {
-        id: 'ican-polirovka-03',
+        id: 'ican-polirovka-03',  price:"1000",
         name: {
             uz: 'WILLSON PRX Super — qattiq karnauba voskasi',
             ru: 'WILLSON PRX Super — твёрдый карнаубский воск'
@@ -1280,7 +1292,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-polirovka-04',
+        id: 'ican-polirovka-04',  price:"1000",
         name: {
             uz: 'POLYMER Gold — qora idishdagi qattiq avto mum',
             ru: 'POLYMER Gold — твёрдый воск в чёрной банке'
@@ -1303,7 +1315,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-polirovka-05',
+        id: 'ican-polirovka-05',  price:"1000",
         name: {
             uz: 'POLYMER Gold — kumush idishdagi qattiq avto mum',
             ru: 'POLYMER Gold — твёрдый воск в серебристой банке'
@@ -1325,10 +1337,8 @@ export const products: Product[] = [
         featured: false,
         isNew: true
     },
-
-
     {
-        id: 'ican-polirovka-08',
+        id: 'ican-polirovka-08',  price:"1000",
         name: {
             uz: 'TAJIMA CBE-K10 — tig‘lar to‘plami',
             ru: 'TAJIMA CBE-K10 — комплект лезвий'
@@ -1351,7 +1361,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-polirovka-09',
+        id: 'ican-polirovka-09',  price:"1000",
         name: {
             uz: 'Detailing Tool Set — 4 dona asbob',
             ru: 'Detailing Tool Set — набор из 4 инструментов'
@@ -1374,7 +1384,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-polirovka-10',
+        id: 'ican-polirovka-10',  price:"1000",
         name: {
             uz: 'PPF Spatula Set — 3 dona',
             ru: 'PPF Spatula Set — 3 шпателя'
@@ -1397,7 +1407,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-polirovka-11',
+        id: 'ican-polirovka-11',  price:"1000",
         name: {
             uz: 'Gazli gorelka — iCan Detail',
             ru: 'Газовая горелка — iCan Detail'
@@ -1420,7 +1430,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-polirovka-13',
+        id: 'ican-polirovka-13',  price:"1000",
         name: {
             uz: 'COB Working Light — LED ishchi chiroq',
             ru: 'COB Working Light — светодиодный рабочий фонарь'
@@ -1445,7 +1455,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-polirovka-14',
+        id: 'ican-polirovka-14',  price:"1000",
         name: { uz: "PPF uchun dastali rakel", ru: "Ракель с ручкой для PPF" },
         brand: 'iCan Detail',
         category: 'polirovka',
@@ -1464,7 +1474,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-polirovka-15',
+        id: 'ican-polirovka-15',  price:"1000",
         name: { uz: "Plastik rakel", ru: "Пластиковый ракель" },
         brand: 'iCan Detail',
         category: 'polirovka',
@@ -1483,7 +1493,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-polirovka-16',
+        id: 'ican-polirovka-16',  price:"1000",
         name: { uz: "Maskalovchi sariq lenta", ru: "Жёлтая малярная лента" },
         brand: 'iCan Detail',
         category: 'polirovka',
@@ -1502,7 +1512,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-polirovka-19',
+        id: 'ican-polirovka-19',  price:"1000",
         name: { uz: "Metall ushlagichli qirg‘ich", ru: "Скребок с металлической ручкой" },
         brand: 'iCan Detail',
         category: 'polirovka',
@@ -1521,7 +1531,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-polirovka-21',
+        id: 'ican-polirovka-21',  price:"1000",
         name: { uz: "PPF ustalari uchun asboblar sumkasi", ru: "Сумка для инструментов PPF-мастера" },
         brand: 'iCan Detail',
         category: 'polirovka',
@@ -1540,7 +1550,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-polirovka-22',
+        id: 'ican-polirovka-22',  price:"1000",
         name: { uz: "SDI K361 — kesuvchi tig‘lar", ru: "SDI K361 — сменные лезвия" },
         brand: 'SDI',
         category: 'polirovka',
@@ -1560,7 +1570,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-polirovka-23',
+        id: 'ican-polirovka-23',  price:"1000",
         name: { uz: "Sariq PPF rakeli", ru: "Жёлтый ракель для PPF" },
         brand: 'iCan Detail',
         category: 'polirovka',
@@ -1579,7 +1589,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-polirovka-24',
+        id: 'ican-polirovka-24',  price:"1000",
         name: { uz: "PPF magnit ushlagich", ru: "Магнитный держатель для PPF" },
         brand: 'iCan Detail',
         category: 'polirovka',
@@ -1599,7 +1609,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-polirovka-26',
+        id: 'ican-polirovka-26',  price:"1000",
         name: { uz: "Oq-ko‘k plastik rakel", ru: "Бело-синий пластиковый ракель" },
         brand: 'iCan Detail',
         category: 'polirovka',
@@ -1618,7 +1628,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-polirovka-27',
+        id: 'ican-polirovka-27',  price:"1000",
         name: { uz: "PPF uchun uch dona shpatel", ru: "Набор из трёх шпателей для PPF" },
         brand: 'iCan Detail',
         category: 'polirovka',
@@ -1637,7 +1647,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-polirovka-28',
+        id: 'ican-polirovka-28',  price:"1000",
         name: {
             uz: "iCan Detail — Mixing Cup 500 ml",
             ru: "iCan Detail — Мерный стакан 500 мл"
@@ -1661,7 +1671,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-polirovka-29',
+        id: 'ican-polirovka-29',  price:"1000",
         name: {
             uz: "iCan Detail — Mixing Cup 200 ml",
             ru: "iCan Detail — Мерный стакан 200 мл"
@@ -1685,7 +1695,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-polirovka-30',
+        id: 'ican-polirovka-30',  price:"1000",
         name: {
             uz: "DELI 320 — 9 mm kesuvchi pichoq",
             ru: "DELI 320 — Нож 9 мм"
@@ -1709,7 +1719,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-polirovka-33',
+        id: 'ican-polirovka-33',  price:"1000",
         name: {
             uz: "TAJIMA Endura Blade LB39H — tig‘lar",
             ru: "TAJIMA Endura Blade LB39H — лезвия"
@@ -1733,7 +1743,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-polirovka-34',
+        id: 'ican-polirovka-34',  price:"1000",
         name: {
             uz: "Reliable — almashtiriladigan tig‘lar",
             ru: "Reliable — сменные лезвия"
@@ -1757,7 +1767,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-polirovka-35',
+        id: 'ican-polirovka-35',  price:"1000",
         name: {
             uz: "KDS BA-15P — Extra Sharp almashtiriladigan tig‘lar",
             ru: "KDS BA-15P — сменные лезвия Extra Sharp"
@@ -1781,7 +1791,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-polirovka-36',
+        id: 'ican-polirovka-36',  price:"1000",
         name: {
             uz: "iCan Detail — O‘lchov metri 5 m",
             ru: "iCan Detail — Рулетка 5 м"
@@ -1805,7 +1815,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-polirovka-37',
+        id: 'ican-polirovka-37',  price:"1000",
         name: {
             uz: "SDI K361 — 9 mm almashtiriladigan tig‘lar",
             ru: "SDI K361 — сменные лезвия 9 мм"
@@ -1829,7 +1839,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-polirovka-38',
+        id: 'ican-polirovka-38',  price:"1000",
         name: {
             uz: "iCan Detail — Gazli gorelka",
             ru: "iCan Detail — Газовая горелка"
@@ -1853,7 +1863,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-polirovka-41',
+        id: 'ican-polirovka-41',  price:"1000",
         name: {
             uz: "iCan Professional — Orbital polirovka mashinasi",
             ru: "iCan Professional — Орбитальная полировальная машинка"
@@ -1878,7 +1888,7 @@ export const products: Product[] = [
     },
 
     {
-        id: 'ican-shotkalar-01',
+        id: 'ican-shotkalar-01',  price:"1000",
         name: {
             uz: "Avtomobil aromatizatori — Robot",
             ru: "Автомобильный ароматизатор — Робот"
@@ -1902,7 +1912,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-shotkalar-05',
+        id: 'ican-shotkalar-05',  price:"1000",
         name: {
             uz: "Avto salon dezinfektori — Nano purkagich",
             ru: "Дезинфектор салона — Нано-распылитель"
@@ -1926,7 +1936,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-shotkalar-06',
+        id: 'ican-shotkalar-06',  price:"1000",
         name: {
             uz: "Kuzovdagi botiqlarni chiqaruvchi vakuum pistolet",
             ru: "Вакуумный съёмник вмятин"
@@ -1949,7 +1959,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-shotkalar-11',
+        id: 'ican-shotkalar-11',  price:"1000",
         name: {
             uz: "3M Ikki tomonlama yopishqoq lenta",
             ru: "Двусторонняя клейкая лента 3M"
@@ -1972,7 +1982,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-shotkalar-12',
+        id: 'ican-shotkalar-12',  price:"1000",
         name: {
             uz: "Salon tozalash uchun detailing cho‘tkasi",
             ru: "Детейлинговая щётка для салона"
@@ -1996,7 +2006,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-shotkalar-14',
+        id: 'ican-shotkalar-14',  price:"1000",
         name: {
             uz: "Salon tozalash cho‘tkasi — Himoya qopqoqli",
             ru: "Щётка для салона с защитным колпачком"
@@ -2020,7 +2030,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-shotkalar-15',
+        id: 'ican-shotkalar-15',  price:"1000",
         name: {
             uz: "Ultrasonik avtomobil aroma diffuzori",
             ru: "Ультразвуковой автомобильный аромадиффузор"
@@ -2044,7 +2054,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-shotkalar-17',
+        id: 'ican-shotkalar-17',  price:"1000",
         name: {
             uz: "Salon tozalash uchun yog‘och cho‘tkalar to‘plami",
             ru: "Набор деревянных щёток для салона"
@@ -2068,7 +2078,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-shotkalar-18',
+        id: 'ican-shotkalar-18',  price:"1000",
         name: {
             uz: "Magnitli telefon ushlagich",
             ru: "Магнитный держатель для телефона"
@@ -2092,7 +2102,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-shotkalar-19',
+        id: 'ican-shotkalar-19',  price:"1000",
         name: {
             uz: "Shina tozalash uchun cho‘tka",
             ru: "Щётка для очистки шин"
@@ -2115,7 +2125,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-shotkalar-20',
+        id: 'ican-shotkalar-20',  price:"1000",
         name: {
             uz: "Disk yuvish uchun mikrofibrali cho‘tka",
             ru: "Микрофибровая щётка для мойки дисков"
@@ -2138,7 +2148,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-shotkalar-22',
+        id: 'ican-shotkalar-22',  price:"1000",
         name: {
             uz: "Salon tozalash uchun yumaloq cho‘tka",
             ru: "Круглая щётка для чистки салона"
@@ -2162,7 +2172,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-shotkalar-23',
+        id: 'ican-shotkalar-23',  price:"1000",
         name: {
             uz: "Disk va shina yuvish cho‘tkasi",
             ru: "Щётка для мойки дисков и шин"
@@ -2186,7 +2196,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-shotkalar-26',
+        id: 'ican-shotkalar-26',  price:"1000",
         name: {
             uz: "Ikki rangli disk tozalash cho‘tkasi",
             ru: "Двухцветная щётка для чистки дисков"
@@ -2210,7 +2220,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-shotkalar-27',
+        id: 'ican-shotkalar-27',  price:"1000",
         name: {
             uz: "Uzun dastakli avtomobil tozalash cho‘tkasi",
             ru: "Щётка для автомобиля с длинной ручкой"
@@ -2234,7 +2244,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-shotkalar-31',
+        id: 'ican-shotkalar-31',  price:"1000",
         name: {
             uz: "Salon uchun detailing cho‘tkasi",
             ru: "Детейлинговая щётка для салона"
@@ -2258,7 +2268,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-shotkalar-35',
+        id: 'ican-shotkalar-35',  price:"1000",
         name: {
             uz: "Avtomobil uchun detailing cho‘tkasi",
             ru: "Детейлинговая щётка для автомобиля"
@@ -2282,7 +2292,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-shotkalar-36',
+        id: 'ican-shotkalar-36',  price:"1000",
         name: {
             uz: "Arqonli avtomobil aksessuari",
             ru: "Автомобильный аксессуар с тросом"
@@ -2305,7 +2315,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-shotkalar-38',
+        id: 'ican-shotkalar-38',  price:"1000",
         name: {
             uz: "iCan Detail — Universal detailing cho‘tkasi",
             ru: "iCan Detail — Универсальная щётка для детейлинга"
@@ -2341,7 +2351,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-shotkalar-40',
+        id: 'ican-shotkalar-40',  price:"1000",
         name: {
             uz: "iCan Detail — Raqamli havo kompressori",
             ru: "iCan Detail — Цифровой воздушный компрессор"
@@ -2377,7 +2387,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-shotkalar-41',
+        id: 'ican-shotkalar-41',  price:"1000",
         name: {
             uz: "iCan Detail — Elektrik ko‘pik purkagich 2L",
             ru: "iCan Detail — Электрический пенный распылитель 2L"
@@ -2417,7 +2427,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-shotkalar-42',
+        id: 'ican-shotkalar-42',  price:"1000",
         name: {
             uz: 'Drum Cap Adapter — kanistra adapteri',
             ru: 'Drum Cap Adapter — адаптер для канистры'
@@ -2442,7 +2452,7 @@ export const products: Product[] = [
 
 
     {
-            id: 'ican-mikrofibra-1',
+            id: 'ican-mikrofibra-1',  price:"1000",
             name: { uz: 'Premium Dryer mikrofibra sochiq — ko‘k', ru: 'Микрофибровое полотенце Premium Dryer — синее' },
             brand: 'iCan Detail',
             category: 'mikrofibra',
@@ -2459,7 +2469,7 @@ export const products: Product[] = [
             isNew: true
         },
     {
-            id: 'ican-mikrofibra-2',
+            id: 'ican-mikrofibra-2',  price:"1000",
             name: { uz: 'Wash Mitt — jigarrang', ru: 'Wash Mitt — коричневая' },
             brand: 'iCan Detail',
             category: 'mikrofibra',
@@ -2476,7 +2486,7 @@ export const products: Product[] = [
             isNew: true
         },
     {
-            id: 'ican-mikrofibra-3',
+            id: 'ican-mikrofibra-3',  price:"1000",
             name: { uz: 'Premium Dryer mikrofibra sochiq — binafsha', ru: 'Микрофибровое полотенце Premium Dryer — фиолетовое' },
             brand: 'iCan Detail',
             category: 'mikrofibra',
@@ -2493,7 +2503,7 @@ export const products: Product[] = [
             isNew: true
         },
     {
-            id: 'ican-mikrofibra-4',
+            id: 'ican-mikrofibra-4',  price:"1000",
             name: { uz: 'Wash Mitt — moviy', ru: 'Wash Mitt — бирюзовая' },
             brand: 'iCan Detail',
             category: 'mikrofibra',
@@ -2510,7 +2520,7 @@ export const products: Product[] = [
             isNew: true
         },
     {
-            id: 'ican-mikrofibra-5',
+            id: 'ican-mikrofibra-5',  price:"1000",
             name: { uz: 'Wash Mitt — oq-ko‘k', ru: 'Wash Mitt — бело-синяя' },
             brand: 'iCan Detail',
             category: 'mikrofibra',
@@ -2527,7 +2537,7 @@ export const products: Product[] = [
             isNew: true
         },
     {
-            id: 'ican-mikrofibra-6',
+            id: 'ican-mikrofibra-6',  price:"1000",
             name: { uz: 'Premium Dryer mikrofibra sochiq — qora', ru: 'Микрофибровое полотенце Premium Dryer — чёрное' },
             brand: 'iCan Detail',
             category: 'mikrofibra',
@@ -2544,7 +2554,7 @@ export const products: Product[] = [
             isNew: true
         },
     {
-            id: 'ican-mikrofibra-7',
+            id: 'ican-mikrofibra-7',  price:"1000",
             name: { uz: 'Wash Mitt — ko‘k', ru: 'Wash Mitt — синяя' },
             brand: 'iCan Detail',
             category: 'mikrofibra',
@@ -2561,7 +2571,7 @@ export const products: Product[] = [
             isNew: true
         },
     {
-            id: 'ican-mikrofibra-8',
+            id: 'ican-mikrofibra-8',  price:"1000",
             name: { uz: 'Mikrofibra tozalash aplikatori', ru: 'Микрофибровый аппликатор' },
             brand: 'iCan Detail',
             category: 'mikrofibra',
@@ -2578,7 +2588,7 @@ export const products: Product[] = [
             isNew: true
         },
     {
-            id: 'ican-mikrofibra-9',
+            id: 'ican-mikrofibra-9',  price:"1000",
             name: { uz: 'Mikrofibra salfetka — oq', ru: 'Микрофибровая салфетка — белая' },
             brand: 'iCan Detail',
             category: 'mikrofibra',
@@ -2595,7 +2605,7 @@ export const products: Product[] = [
             isNew: true
         },
     {
-            id: 'ican-mikrofibra-10',
+            id: 'ican-mikrofibra-10',  price:"1000",
             name: { uz: 'Mikrofibra yuvish gubkasi — ko‘k', ru: 'Микрофибровая губка для мойки — синяя' },
             brand: 'iCan Detail',
             category: 'mikrofibra',
@@ -2612,7 +2622,7 @@ export const products: Product[] = [
             isNew: true
         },
     {
-                id: 'ican-mikrofibra-11',
+                id: 'ican-mikrofibra-11',  price:"1000",
                 name: {
                     uz: 'Glass Towel — Oyna sochiq',
                     ru: 'Glass Towel — Салфетка для стекол'
@@ -2635,7 +2645,7 @@ export const products: Product[] = [
                 isNew: true
             },
     {
-                    id: 'ican-mikrofibra-12',
+                    id: 'ican-mikrofibra-12',  price:"1000",
                     name: {
                         uz: 'Tire Shine Applicator — Shina gubkasi',
                         ru: 'Tire Shine Applicator — Аппликатор для шин'
@@ -2658,7 +2668,7 @@ export const products: Product[] = [
                     isNew: true
                 },
     {
-                    id: 'ican-mikrofibra-13',
+                    id: 'ican-mikrofibra-13',  price:"1000",
                     name: {
                         uz: 'Fleece Towel — Mikrofiber sochiq',
                         ru: 'Fleece Towel — Микрофибровое полотенце'
@@ -2681,7 +2691,7 @@ export const products: Product[] = [
                     isNew: true
                 },
     {
-                    id: 'ican-mikrofibra-14',
+                    id: 'ican-mikrofibra-14',  price:"1000",
                     name: {
                         uz: 'Tire Shine Applicator — Shina aplikatori',
                         ru: 'Tire Shine Applicator — Аппликатор для шин'
@@ -2705,7 +2715,7 @@ export const products: Product[] = [
                 },
 
     {
-        id: 'ican-mikrofibra-15',
+        id: 'ican-mikrofibra-15',  price:"1000",
         name: {
             uz: 'DryFlex Mikrofibra Rulon',
             ru: 'Рулонная микрофибра DryFlex'
@@ -2749,7 +2759,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-                    id: 'ican-mikrofibra-17',
+                    id: 'ican-mikrofibra-17',  price:"1000",
                     name: {
                         uz: 'Applicator Gubka',
                         ru: 'Губка-аппликатор'
