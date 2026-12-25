@@ -1759,7 +1759,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-shotkalar-05',  price:"1000",
+        id: 'ican-shotkalar-05',  price:"150000",
         name: {
             uz: "Avto salon dezinfektori — Nano purkagich",
             ru: "Дезинфектор салона — Нано-распылитель"
@@ -1806,7 +1806,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-shotkalar-11',  price:"1000",
+        id: 'ican-shotkalar-11',  price:"96000",
         name: {
             uz: "3M Ikki tomonlama yopishqoq lenta",
             ru: "Двусторонняя клейкая лента 3M"
@@ -1831,8 +1831,8 @@ export const products: Product[] = [
     {
         id: 'ican-shotkalar-12',  price:"1000",
         name: {
-            uz: "Salon tozalash uchun detailing cho‘tkasi",
-            ru: "Детейлинговая щётка для салона"
+            uz: "Balon tozalash uchun detailing cho‘tkasi",
+            ru: "Детейлинговая щётка для Балона"
         },
         brand: 'iCan Detail',
         category: 'shotkalar',
@@ -1853,7 +1853,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-shotkalar-14',  price:"1000",
+        id: 'ican-shotkalar-14',  price:"35000",
         name: {
             uz: "Salon tozalash cho‘tkasi — Himoya qopqoqli",
             ru: "Щётка для салона с защитным колпачком"
@@ -1877,7 +1877,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-shotkalar-15',  price:"1000",
+        id: 'ican-shotkalar-15',  price:"120000",
         name: {
             uz: "Ultrasonik avtomobil aroma diffuzori",
             ru: "Ультразвуковой автомобильный аромадиффузор"
@@ -1901,7 +1901,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-shotkalar-17',  price:"1000",
+        id: 'ican-shotkalar-17',  price:"25000",
         name: {
             uz: "Salon tozalash uchun yog‘och cho‘tkalar to‘plami",
             ru: "Набор деревянных щёток для салона"
@@ -1972,7 +1972,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-shotkalar-20',  price:"1000",
+        id: 'ican-shotkalar-20',  price:"65000",
         name: {
             uz: "Disk yuvish uchun mikrofibrali cho‘tka",
             ru: "Микрофибровая щётка для мойки дисков"
@@ -1995,7 +1995,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-shotkalar-22',  price:"1000",
+        id: 'ican-shotkalar-22',  price:"100000",
         name: {
             uz: "Salon tozalash uchun yumaloq cho‘tka",
             ru: "Круглая щётка для чистки салона"
@@ -2019,7 +2019,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-shotkalar-23',  price:"1000",
+        id: 'ican-shotkalar-23',  price:"45000",
         name: {
             uz: "Disk va shina yuvish cho‘tkasi",
             ru: "Щётка для мойки дисков и шин"
@@ -2043,7 +2043,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-shotkalar-26',  price:"1000",
+        id: 'ican-shotkalar-26',  price:"30000",
         name: {
             uz: "Ikki rangli disk tozalash cho‘tkasi",
             ru: "Двухцветная щётка для чистки дисков"
@@ -2067,7 +2067,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-shotkalar-27',  price:"1000",
+        id: 'ican-shotkalar-27',  price:"55000",
         name: {
             uz: "Uzun dastakli avtomobil tozalash cho‘tkasi",
             ru: "Щётка для автомобиля с длинной ручкой"
@@ -2091,7 +2091,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-shotkalar-31',  price:"1000",
+        id: 'ican-shotkalar-31',  price:"35000",
         name: {
             uz: "Salon uchun detailing cho‘tkasi",
             ru: "Детейлинговая щётка для салона"
@@ -2115,7 +2115,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-shotkalar-35',  price:"1000",
+        id: 'ican-shotkalar-35',  price:"100000",
         name: {
             uz: "Avtomobil uchun detailing cho‘tkasi",
             ru: "Детейлинговая щётка для автомобиля"
@@ -2139,18 +2139,18 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-shotkalar-36',  price:"1000",
+        id: 'ican-shotkalar-36',  price:"17000",
         name: {
-            uz: "Arqonli avtomobil aksessuari",
-            ru: "Автомобильный аксессуар с тросом"
+            uz: "Ruletka PPF uchun",
+            ru: "Рулетка для PPF"
         },
         brand: 'iCan Detail',
         category: 'shotkalar',
         image: "/images/shotka_aksesuarlar/aksesuar_36.jpg",
         images: ["/images/shotka_aksesuarlar/aksesuar_36.jpg"],
         description: {
-            uz: "Qadoqlangan, g‘altakka o‘ralgan qora arqon va metall ilgakli avtomobil aksessuari. Aniq vazifasi mahsulot haqida qo‘shimcha ma’lumot asosida belgilanadi.",
-            ru: "Автомобильный аксессуар в упаковке с чёрным тросом на катушке и металлическим крючком. Точное назначение следует уточнить по дополнительной информации о товаре."
+            uz: "Qadoqlangan, g‘altakka o‘ralgan qora arqon va metall ilgakli avtomobil aksessuari. ",
+            ru: "Автомобильный аксессуар в упаковке с чёрным тросом на катушке и металлическим крючком."
         },
         size: "—",
         features: [
@@ -2162,7 +2162,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-shotkalar-38',  price:"1000",
+        id: 'ican-shotkalar-38',  price:"43000",
         name: {
             uz: "iCan Detail — Universal detailing cho‘tkasi",
             ru: "iCan Detail — Универсальная щётка для детейлинга"
@@ -2198,7 +2198,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-shotkalar-40',  price:"1000",
+        id: 'ican-shotkalar-40',  price:"250000",
         name: {
             uz: "iCan Detail — Raqamli havo kompressori",
             ru: "iCan Detail — Цифровой воздушный компрессор"
@@ -2234,7 +2234,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-shotkalar-41',  price:"1000",
+        id: 'ican-shotkalar-41',  price:"250000",
         name: {
             uz: "iCan Detail — Elektrik ko‘pik purkagich 2L",
             ru: "iCan Detail — Электрический пенный распылитель 2L"
@@ -2274,7 +2274,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-shotkalar-42',  price:"1000",
+        id: 'ican-shotkalar-42',  price:"36000",
         name: {
             uz: 'Drum Cap Adapter — kanistra adapteri',
             ru: 'Drum Cap Adapter — адаптер для канистры'
@@ -2299,7 +2299,7 @@ export const products: Product[] = [
 
 
     {
-            id: 'ican-mikrofibra-1',  price:"1000",
+            id: 'ican-mikrofibra-1',  price:"75000",
             name: { uz: 'Premium Dryer mikrofibra sochiq — ko‘k', ru: 'Микрофибровое полотенце Premium Dryer — синее' },
             brand: 'iCan Detail',
             category: 'mikrofibra',
@@ -2333,7 +2333,7 @@ export const products: Product[] = [
             isNew: true
         },
     {
-            id: 'ican-mikrofibra-3',  price:"1000",
+            id: 'ican-mikrofibra-3',  price:"120000",
             name: { uz: 'Premium Dryer mikrofibra sochiq — binafsha', ru: 'Микрофибровое полотенце Premium Dryer — фиолетовое' },
             brand: 'iCan Detail',
             category: 'mikrofibra',
@@ -2384,7 +2384,7 @@ export const products: Product[] = [
             isNew: true
         },
     {
-            id: 'ican-mikrofibra-6',  price:"1000",
+            id: 'ican-mikrofibra-6',  price:"75000",
             name: { uz: 'Premium Dryer mikrofibra sochiq — qora', ru: 'Микрофибровое полотенце Premium Dryer — чёрное' },
             brand: 'iCan Detail',
             category: 'mikrofibra',
@@ -2435,7 +2435,7 @@ export const products: Product[] = [
             isNew: true
         },
     {
-            id: 'ican-mikrofibra-9',  price:"1000",
+            id: 'ican-mikrofibra-9',  price:"68000",
             name: { uz: 'Mikrofibra salfetka — oq', ru: 'Микрофибровая салфетка — белая' },
             brand: 'iCan Detail',
             category: 'mikrofibra',
@@ -2452,7 +2452,7 @@ export const products: Product[] = [
             isNew: true
         },
     {
-            id: 'ican-mikrofibra-10',  price:"1000",
+            id: 'ican-mikrofibra-10',  price:"20000",
             name: { uz: 'Mikrofibra yuvish gubkasi — ko‘k', ru: 'Микрофибровая губка для мойки — синяя' },
             brand: 'iCan Detail',
             category: 'mikrofibra',
@@ -2469,7 +2469,7 @@ export const products: Product[] = [
             isNew: true
         },
     {
-                id: 'ican-mikrofibra-11',  price:"1000",
+                id: 'ican-mikrofibra-11',  price:"18000",
                 name: {
                     uz: 'Glass Towel — Oyna sochiq',
                     ru: 'Glass Towel — Салфетка для стекол'
@@ -2492,7 +2492,7 @@ export const products: Product[] = [
                 isNew: true
             },
     {
-                    id: 'ican-mikrofibra-12',  price:"1000",
+                    id: 'ican-mikrofibra-12',  price:"35000",
                     name: {
                         uz: 'Tire Shine Applicator — Shina gubkasi',
                         ru: 'Tire Shine Applicator — Аппликатор для шин'
@@ -2515,7 +2515,7 @@ export const products: Product[] = [
                     isNew: true
                 },
     {
-                    id: 'ican-mikrofibra-13',  price:"1000",
+                    id: 'ican-mikrofibra-13',  price:"13000",
                     name: {
                         uz: 'Fleece Towel — Mikrofiber sochiq',
                         ru: 'Fleece Towel — Микрофибровое полотенце'
@@ -2538,7 +2538,7 @@ export const products: Product[] = [
                     isNew: true
                 },
     {
-                    id: 'ican-mikrofibra-14',  price:"1000",
+                    id: 'ican-mikrofibra-14',  price:"28000",
                     name: {
                         uz: 'Tire Shine Applicator — Shina aplikatori',
                         ru: 'Tire Shine Applicator — Аппликатор для шин'
@@ -2562,7 +2562,7 @@ export const products: Product[] = [
                 },
 
     {
-        id: 'ican-mikrofibra-15',  price:"1000",
+        id: 'ican-mikrofibra-15',  price:"130000",
         name: {
             uz: 'DryFlex Mikrofibra Rulon',
             ru: 'Рулонная микрофибра DryFlex'
@@ -2606,7 +2606,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-                    id: 'ican-mikrofibra-17',  price:"1000",
+                    id: 'ican-mikrofibra-17',  price:"30000",
                     name: {
                         uz: 'Applicator Gubka',
                         ru: 'Губка-аппликатор'
