@@ -151,7 +151,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-05',
-        price:"1000",
+        price:"225000",
         name: {
             uz: "FIREBALL — Extreme Show Car Shampoo",
             ru: "FIREBALL — Extreme Show Car Shampoo"
@@ -310,7 +310,7 @@ export const products: Product[] = [
     },
     {
         id: 'ican-avtokimyo-10',
-        price:"1000",
+        price:"60000",
         name: {
             uz: "iCan Detail — PPF Wrap Adhesive Remover",
             ru: "iCan Detail — Средство для удаления клея с PPF-плёнки"
@@ -1015,7 +1015,7 @@ export const products: Product[] = [
     },
 
     {
-        id: 'ican-avtokimyo-62',  price:"1000",
+        id: 'ican-avtokimyo-62',  price:"35000",
         name: {
             uz: 'FOAM DISPENSER — Ko‘pik dozatori',
             ru: 'FOAM DISPENSER — Пенный дозатор'
@@ -1273,7 +1273,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-polirovka-10',  price:"1000",
+        id: 'ican-polirovka-10',  price:"35000",
         name: {
             uz: 'PPF Spatula Set — 3 dona',
             ru: 'PPF Spatula Set — 3 шпателя'
@@ -1500,16 +1500,16 @@ export const products: Product[] = [
     },
     {
         id: 'ican-polirovka-27',  price:"1000",
-        name: { uz: "PPF uchun uch dona shpatel", ru: "Набор из трёх шпателей для PPF" },
+        name: { uz: "PPF uchun shpatel", ru: "Шпател для PPF" },
         brand: 'iCan Detail',
         category: 'polirovka',
         image: "/images/polirovka/polirovka_27.jpg",
         images: ["/images/polirovka/polirovka_27.jpg"],
         description: {
-            uz: "PPF va vinil plyonkalarni o‘rnatish hamda turli yuzalarni tekislash uchun uch dona plastik shpatel to‘plami.",
-            ru: "Набор из трёх пластиковых шпателей для установки PPF и виниловых плёнок, а также разглаживания различных поверхностей."
+            uz: "PPF va vinil plyonkalarni o‘rnatish hamda turli yuzalarni tekislash uchun  plastik shpatel .",
+            ru: "пластиковый шпател для установки PPF и виниловых плёнок, а также разглаживания различных поверхностей."
         },
-        size: "3 dona",
+        size: "-",
         features: [
             { uz: "Uch xil o‘lchamdagi shpatel", ru: "Три шпателя разных размеров" },
             { uz: "Plyonka bilan ishlash uchun", ru: "Для работы с плёнкой" }
@@ -1735,7 +1735,7 @@ export const products: Product[] = [
     },
 
     {
-        id: 'ican-shotkalar-01',  price:"1000",
+        id: 'ican-shotkalar-01',  price:"75000",
         name: {
             uz: "Avtomobil aromatizatori — Robot",
             ru: "Автомобильный ароматизатор — Робот"
@@ -1783,7 +1783,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-shotkalar-06',  price:"1000",
+        id: 'ican-shotkalar-06',  price:"85000",
         name: {
             uz: "Kuzovdagi botiqlarni chiqaruvchi vakuum pistolet",
             ru: "Вакуумный съёмник вмятин"
@@ -1829,7 +1829,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-shotkalar-12',  price:"1000",
+        id: 'ican-shotkalar-12',  price:"50000",
         name: {
             uz: "Balon tozalash uchun detailing cho‘tkasi",
             ru: "Детейлинговая щётка для Балона"
@@ -1925,7 +1925,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-shotkalar-18',  price:"1000",
+        id: 'ican-shotkalar-18',  price:"18000",
         name: {
             uz: "Magnitli telefon ushlagich",
             ru: "Магнитный держатель для телефона"
@@ -1949,7 +1949,7 @@ export const products: Product[] = [
         isNew: true
     },
     {
-        id: 'ican-shotkalar-19',  price:"1000",
+        id: 'ican-shotkalar-19',  price:"50000",
         name: {
             uz: "Shina tozalash uchun cho‘tka",
             ru: "Щётка для очистки шин"
@@ -2316,7 +2316,7 @@ export const products: Product[] = [
             isNew: true
         },
     {
-            id: 'ican-mikrofibra-2',  price:"1000",
+            id: 'ican-mikrofibra-2',  price:"45000",
             name: { uz: 'Wash Mitt — jigarrang', ru: 'Wash Mitt — коричневая' },
             brand: 'iCan Detail',
             category: 'mikrofibra',
@@ -2350,7 +2350,7 @@ export const products: Product[] = [
             isNew: true
         },
     {
-            id: 'ican-mikrofibra-4',  price:"1000",
+            id: 'ican-mikrofibra-4',  price:"45000",
             name: { uz: 'Wash Mitt — moviy', ru: 'Wash Mitt — бирюзовая' },
             brand: 'iCan Detail',
             category: 'mikrofibra',
@@ -2367,7 +2367,7 @@ export const products: Product[] = [
             isNew: true
         },
     {
-            id: 'ican-mikrofibra-5',  price:"1000",
+            id: 'ican-mikrofibra-5',  price:"45000",
             name: { uz: 'Wash Mitt — oq-ko‘k', ru: 'Wash Mitt — бело-синяя' },
             brand: 'iCan Detail',
             category: 'mikrofibra',
@@ -2401,7 +2401,7 @@ export const products: Product[] = [
             isNew: true
         },
     {
-            id: 'ican-mikrofibra-7',  price:"1000",
+            id: 'ican-mikrofibra-7',  price:"45000",
             name: { uz: 'Wash Mitt — ko‘k', ru: 'Wash Mitt — синяя' },
             brand: 'iCan Detail',
             category: 'mikrofibra',
@@ -2418,7 +2418,7 @@ export const products: Product[] = [
             isNew: true
         },
     {
-            id: 'ican-mikrofibra-8',  price:"1000",
+            id: 'ican-mikrofibra-8',  price:"42000",
             name: { uz: 'Mikrofibra tozalash aplikatori', ru: 'Микрофибровый аппликатор' },
             brand: 'iCan Detail',
             category: 'mikrofibra',
